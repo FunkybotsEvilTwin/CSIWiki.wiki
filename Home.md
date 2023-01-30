@@ -1,177 +1,52 @@
-## CSI Actions
+The Control Surface Integrator (CSI) is a Reaper plugin that aims to let you integrate your hardware control surfaces into Reaper with a much higher level of control than is possible out of the box. If you're prepared to put in the effort to customize your configuration, you will be able to integrate one or more MIDI, MCU, or OSC, control surfaces into a single virtual surface.
 
-### Transport and Timeline
-* [[Rewind|Transport Actions#Rewind]]
-* [[FastForward|Transport Actions#FastForward]]
-* [[Play|Transport Actions#Play]]
-* [[Stop|Transport Actions#Stop]]
-* [[Record|Transport Actions#Record]]
-* [[CycleTimeline|Transport Actions#CycleTimeline]]
-* [[MCUTimeDisplay|Transport Actions#MCUTimeDisplay]]
-* [[OSCTimeDisplay|Transport Actions#OSCTimeDisplay]]
-* [[CycleTimeDisplayModes|Transport Actions#CycleTimeDisplayModes]]
+This wiki serves as the official documentation for the [CSI project for Reaper](https://forum.cockos.com/showthread.php?t=183143).
 
-### Tracks
-* [[TrackVolume|Track-Actions#trackvolume-trackvolumedisplay]]
-* [[SoftTakeover7BitTrackVolume|Track-Actions#softtakeover7bittrackvolume]]
-* [[SoftTakeover14BitTrackVolume|Track-Actions#softtakeover14bittrackvolume]]
-* [[TrackPanAutoLeft|Track-Actions#trackpanautoleft-trackpanautoright-trackpanautoleftdisplay-trackpanautorightdisplay]]
-* [[TrackPanAutoRight|Track-Actions#trackpanautoleft-trackpanautoright-trackpanautoleftdisplay-trackpanautorightdisplay]]
-* [[TrackPan|Track-Actions#trackpan-trackpandisplay]]
-* [[TrackPanWidth|Track-Actions#trackpanwidth-trackpanwidthdisplay]]
-* [[TrackPanL|Track-Actions#trackpanl-trackpanldisplay]]
-* [[TrackPanR|Track-Actions#trackpanr-trackpanrdisplay]]
-* [[TrackSelect|Track-Actions#trackselect]]
-* [[TrackUniqueSelect|Track-Actions#trackuniqueselect]]
-* [[TrackRangeSelect|Track-Actions#trackrangeselect]]
-* [[TrackSolo|Track-Actions#tracksolo]]
-* [[TrackMute|Track-Actions#trackmute]]
-* [[TrackRecordArm|Track-Actions#trackrecordarm]]
-* [[TrackInvertPolarity|Track-Actions#trackinvertpolarity]]
-* [[CycleTrackInputMonitor|Track-Actions#cycletrackinputmonitor]]
-* [[TrackInputMonitorDisplay|Track-Actions#trackinputmonitordisplay]]
-* [[TrackNameDisplay|Track-Actions#tracknamedisplay]]
-* [[TrackNumberDisplay|Track-Actions#tracknumberdisplay]]
-* [[TrackVolumeDisplay|Track-Actions#trackvolume-trackvolumedisplay]]
-* [[TrackPanAutoLeftDisplay|Track-Actions#trackpanautoleft-trackpanautoright-trackpanautoleftdisplay-trackpanautorightdisplay]]
-* [[TrackPanAutoRightDisplay|Track-Actions#trackpanautoleft-trackpanautoright-trackpanautoleftdisplay-trackpanautorightdisplay]]
-* [[TrackPanDisplay|Track-Actions#TrackPan-trackpandisplay]]
-* [[TrackPanWidthDisplay|Track-Actions#trackpanwidth-trackpanwidthdisplay]]
-* [[TrackPanLeftDisplay|Track-Actions#trackpanl-trackpanleftdisplay]]
-* [[TrackPanRightDisplay|Track-Actions#trackpanr-trackpanrightdisplay]]
-* [[TrackOutputMeter|Track-Actions#trackoutputmeter]]
-* [[TrackOutputMeterAverageLR|Track-Actions#trackoutputmeteraveragelr]]
-* [[TrackOutputMeterMaxPeakLR|Track-Actions#trackoutputmetermaxpeaklr]]
+This started out as a wiki project by Malcolm Groves, but [Funkybot](https://forum.cockos.com/member.php?u=5889) is now the major contributor, with a little help from [Geoff, the developer of CSI](https://forum.cockos.com/member.php?u=12770). 
+ 
+If you find something out of date, either comment to let us know. Comments, corrections, additions are very welcome. 
 
-### Track Sends
-* [[TrackSendVolume|Send-Zones#send-actions]]
-* [[TrackSendPan|Send-Zones#send-actions]]
-* [[TrackSendMute|Send-Zones#send-actions]]
-* [[TrackSendPrePost|Send-Zones#send-actions]]
-* [[TrackSendStereoMonoToggle|Send-Zones#send-actions]]
-* [[TrackSendInvertPolarity|Send-Zones#send-actions]]
-* [[TrackSendNameDisplay|Send-Zones#send-actions]]
-* [[TrackSendVolumeDisplay|Send-Zones#send-actions]]
-* [[TrackSendPanDisplay|Send-Zones#send-actions]]
-* [[TrackSendPrePostDisplay|Send-Zones#send-actions]]
+CSI supports MIDI, MCU and OSC.
 
-### Track Receives
-* [[TrackReceiveVolume|Receive-Zones#receive-actions]]
-* [[TrackReceivePan|Receive-Zones#receive-actions]]
-* [[TrackReceiveMute|Receive-Zones#receive-actions]]
-* [[TrackReceivePrePost|Receive-Zones#receive-actions]] 
-* [[TrackReceiveInvertPolarity|Receive-Zones#receive-actions]] 
-* [[TrackReceiveNameDisplay|Receive-Zones#receive-actions]] 
-* [[TrackReceiveVolumeDisplay|Receive-Zones#receive-actions]]
-* [[TrackReceivePanDisplay|Receive-Zones#receive-actions]]
-* [[TrackReceivePrePostDisplay|Receive-Zones#receive-actions]]
+PC (64 bit) and Mac systems(Catalina or later, including Apple Silicon) are supported.
 
-### FX
-* [[FXParam|FX Parameter Mapping Actions#FXParam]] 
-* [[FXNameDisplay|FX Parameter Mapping Actions#FXParamValueDisplay]] 
-* [[FXParamNameDisplay|FX Parameter Mapping Actions#FXParamNameDisplay]] 
-* [[FXParamValueDisplay|FX Parameter Mapping Actions#FXParamValueDisplay]] 
-* [[FXMenuNameDisplay|FX-Parameter-Mapping-Actions#fxmenunamedisplay]]
-* [[FocusedFXParam|FX Parameter Mapping Actions#focusedfxparam]]
-* [[FocusedFXParamNameDisplay|FX Parameter Mapping Actions#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
-* [[FocusedFXParamValueDisplay|FX Parameter Mapping Actions#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
-* [[ToggleEnableFocusedFXMapping|FX Parameter Mapping Actions#ToggleEnableFocusedFXMapping]]
-* [[ToggleEnableFocusedFXParamMapping|FX Parameter Mapping Actions#ToggleEnableFocusedFXParamMapping]]
-* [[ToggleFXBypass|FX Parameter Mapping Actions#ToggleFXBypass]]
-* [[FXBypassDisplay|FX Parameter Mapping Actions#FXBypassDisplay]]
-* [[ToggleFXOffline|FX Parameter Mapping Actions#togglefxoffline]]
-* [[FXOfflineDisplay|FX Parameter Mapping Actions#togglefxoffline-fxofflinedisplay]]
-* [[FXGainReductionMeter|FX Parameter Mapping Actions#FXGainReductionMeter]]
-* [[GoFXSlot|FX-Parameter-Mapping-Actions#gofxslot]]
 
-### Navigation
-* [[TrackBank|Navigation Actions#trackbank]]
-* [[SelectedTrackBank|Navigation Actions#selectedtrackbank]]
-* [[TrackSendBank|Navigation Actions#tracksendbank]]
-* [[TrackReceiveBank|Navigation Actions#trackreceivebank]]
-* [[TrackFXMenuBank|Navigation Actions#trackfxmenubank]]
-* [[SelectedTrackSendBank|Navigation Actions#selectedtracksendbank]]
-* [[SelectedTrackReceiveBank|Navigation Actions#selectedtrackreceivebank]]
-* [[SelectedTrackFXMenuBank|Navigation Actions#selectedtrackfxmenubank]]
-* [[ToggleSynchPageBanking|Navigation Actions#togglesynchpagebanking]]
-* [[ToggleScrollLink|Navigation Actions#togglescrolllink]]
-* [[GoHome|Navigation Actions#gohome]]
-* [[GoSubZone|Navigation Actions#gosubzone-leavesubzone]]
-* [[LeaveSubZone|Navigation Actions#gosubzone-leavesubzone]]
-* [[GoTrackSend|Navigation Actions#gotracksend]]
-* [[GoTrackReceive|Navigation Actions#gotrackreceive]]
-* [[GoTrackFXMenu|Navigation Actions#gotrackfxmenu]]
-* [[GoSelectedTrackSend|Navigation Actions#goselectedtracksend]]
-* [[GoSelectedTrackReceive|Navigation Actions#goselectedtrackreceive]]
-* [[GoSelectedTrackFXMenu|Navigation Actions#goselectedtrackfxmenu]]
-* [[GoSelectedTrackFX|Navigation Actions#goselectedtrackfx]]
-* [[GoMasterTrack|Navigation Actions#gomastertrack]]
-* [[GoPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
-* [[NextPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
-* [[PageNameDisplay|Navigation Actions#gopage-nextpage-pagenamedisplay]]
-
-### Project Actions
-* [[SaveProject|Project Actions#SaveProject]]
-* [[Undo|Project Actions#Undo]]
-* [[Redo|Project Actions#Redo]]
-
-### VCA
-* [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
-* [[CycleTrackVCAFolderModes|VCA's-and-VCA-Spill#cycletrackvcafoldermodes-trackvcafoldermodedisplay]]
-* [[TrackVCAFolderModeDisplay|VCA's-and-VCA-Spill#cycletrackvcafoldermodes-trackvcafoldermodedisplay]]
-
-### Automation
-* [[TrackAutoMode|Automation-Actions#trackautomode-trackautomodedisplay]]
-* [[TrackAutoModeDisplay|Automation-Actions#trackautomode-trackautomodedisplay]]
-* [[GlobalAutoMode|Automation-Actions#globalautomode-globalautomodedisplay]]
-* [[GlobalAutoModeDisplay|Automation-Actions#globalautomode-globalautomodedisplay]]
-* [[CycleTrackAutoMode|Automation-Actions#cycletrackautomode]]
-
-### Other
-* [[NoAction|Other Actions#NoAction]]
-* [[FixedTextDisplay|Other Actions#FixedTextDisplay]]
-* [[FixedRGBColorDisplay|Other Actions#FixedRGBColorDisplay]]
-* [[ClearAllSolo|Other Actions|ClearAllSolo]]
-* [[Broadcast|Broadcast and Receive]]
-* [[Receive|Broadcast and Receive]]
-* [[ToggleChannel|Other Actions#togglechannel]]
-* [[SendMIDIMessage|Other Actions#sendmidimessage]]
-* [[SendOSCMessage|Other Actions#sendoscmessage]]
-* [[SetXTouchDisplayColors|Other Actions#SetXTouchDisplayColors]]
-* [[RestoreXTouchDisplayColors|Other Actions#restorextouchdisplaycolors]]
-* [[Speak|Other Actions#speak]]
-* [[SpeakFXMenuName|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
-* [[SpeakTrackSendDestination|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
-* [[SpeakTrackReceiveSource|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
-
-### Modifiers
-* [[Shift|Modifiers#global-modifiers]]
-* [[Option|Modifiers#global-modifiers]]
-* [[Control|Modifiers#global-modifiers]]
-* [[Alt|Modifiers#global-modifiers]]
-* [[Touch|Modifiers#Touch]]
-* [[InvertFB|Modifiers#InvertFB]]
-* [[Hold|Modifiers#Hold]]
-* [[Flip|Modifiers#Flip]]
-* [[Marker|Modifiers#Marker]]
-* [[Nudge|Modifiers#Nudge]]
-* [[Scrub|Modifiers#Scrub]]
-* [[Zoom|Modifiers#Zoom]]
-* [[Toggle|Other Actions#togglechannel]]
-* [[Increase|Modifiers#Increase-Decrease]]
-* [[Decrease|Modifiers#Increase-Decrease]]
-
-## Reaper Actions
-If you want to trigger Reaper actions from CSI, use the syntax shown below:
-```    
-Button1 Reaper 40454 
-Button2 Reaper _0e5b196e7f67994bab6de09c49f05926    
-Button3 Reaper _SWSTL_SHOWALL    
-```
-Invokes the Reaper Action (custom or built in) specified by the Reaper Command ID in the argument. The syntax is the Widbet name, followed by the word Reaper, followed by the Command ID. How do you get the Command ID? Open the Reaper Action List, right-click on the action name, and select "Copy selected action command ID" which copies it to your clipboard. Paste the Command ID into the .zon file at the appropriate location. 
-
-As a best practice, you can label the command ID in your .zon using two forward slashes to leave trailing comments like this:
-```    
-Button1 _S&M_FXBYPLAST     // Bypasses last touched FX on the selected track
-```
-
+* [[CSI Overview]]
+* [[Installation and Setup|Installation-and-Setup]]
+  * [[Updating CSI|Installation-and-Setup#Installing CSI Updates]]
+  * [[CSI.INI]]
+* [[CSI Changelog]]
+* [[Defining Control Surface Capabilities]]
+  * [[Message Generators]]
+  * [[Feedback Processors]]
+  * [[Virtual Widgets]]
+* [[Defining Control Surface Behavior]]
+  * [[Pages]]
+  * [[Zones]]
+  * [[Send Zones]]
+  * [[Receive Zones|Receive-Zones]]
+  * [[FX Zone Activation Methods|FX-Zone-Activation-(FocusedFX,-TrackFXMenu,-SelectedTrackFXMenu,-SelectedTrackFX)]]
+  * [[FX and Instrument Zones|FX-and-Instrument-Mapping]]
+  * [[Stepped Parameters and Toggles|Stepped Parameters and Toggles]]
+  * [[Action Reference]]
+  * [[Modifiers]]
+  * [[Invoking Multiple Actions (Macro Actions)]]
+  * [[Broadcast and Receive|Broadcast-and-Receive]]
+* [[Troubleshooting]]
+* [[Tips and Tricks|Tips-and-Tricks]]
+* Step By Step Guides
+  * [[Setting Up Your Phone or Tablet as an OSC Device in CSI ]]
+  * [[How To: Creating a Touch OSC Template, .ost File, and Zone for Use in CSI]]
+* Examples
+  * [Examples that come with the beta download](https://stash.reaper.fm/v/44740/CSI%20Support%20Files.zip)
+  * [poetnprophet's Getting Started Video](https://youtu.be/T5IC-fuI0E8)
+  * [poetnprophet's Workflow Video](https://www.youtube.com/watch?v=CRU6hBRXnUQ)  
+  * [EpicSound's BCF 2000 Video](https://youtu.be/aFIC9A_MwY0)
+  * [Navelpluisje's BCF 2000 config files](https://navelpluisje.github.io/reapinger-bcf2000/)
+  * [UNdark's "CSI From Install to Understand" video](https://www.youtube.com/watch?v=mP75PTZuMPM)
+  * [UNdark's FX video](https://www.youtube.com/watch?v=dOyxuHGOuS4)
+  * [Another great UNdark FX video](https://www.youtube.com/watch?v=7Rt-iAnuP9o)
+  * [UNdark's latest install and configure video](https://www.youtube.com/watch?v=mP75PTZuMPM)
+  * [My configuration](https://github.com/malcolmgroves/reaper_csi)
+  * [Some config files courtesy siniarch](https://siniarch.wixsite.com/csiconfigfiles)
+  * [Recent Doc Changes](https://github.com/GeoffAWaddington/CSIWiki/wiki/_history)
