@@ -111,6 +111,9 @@
 * [[GoPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[NextPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[PageNameDisplay|Navigation Actions#gopage-nextpage-pagenamedisplay]]
+* [[GoAssociatedZone]]
+* [[AllSurfacesGoHome]]
+* [[Bank]]
 
 ### Project Actions
 * [[SaveProject|Project Actions#SaveProject]]
@@ -183,19 +186,11 @@ Button1 _S&M_FXBYPLAST     // Bypasses last touched FX on the selected track
 * [[MetronomePrimaryVolume]]
 * [[MetronomeSecondaryVolume]]
 
+* [[GlobalModeDisplay]]
+* [[Global]]
 
 * [[FolderModeActivated]]
 * [[FolderModeDeactivated]]
-* [[GlobalModeDisplay]]
-
-
-* [[GoAssociatedZone]]
-* [[AllSurfacesGoHome]]
-
-* [[Bank]]
-* [[Global]]
-
-
 * [[TrackToggleFolderSpill]]
 * [[TrackFolderParentDisplay]]
 
