@@ -132,8 +132,6 @@
 * [[FixedTextDisplay|Other Actions#FixedTextDisplay]]
 * [[FixedRGBColorDisplay|Other Actions#FixedRGBColorDisplay]]
 * [[ClearAllSolo|Other Actions|ClearAllSolo]]
-* [[Broadcast|Broadcast and Receive]]
-* [[Receive|Broadcast and Receive]]
 * [[ToggleChannel|Other Actions#togglechannel]]
 * [[SendMIDIMessage|Other Actions#sendmidimessage]]
 * [[SendOSCMessage|Other Actions#sendoscmessage]]
