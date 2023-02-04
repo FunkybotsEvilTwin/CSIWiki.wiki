@@ -43,6 +43,13 @@
 * [[TrackOutputMeterAverageLR|Track-Actions#trackoutputmeteraveragelr]]
 * [[TrackOutputMeterMaxPeakLR|Track-Actions#trackoutputmetermaxpeaklr]]
 
+* [[TrackVolumeDB]]
+* [[TrackPanPercent]]
+* [[TrackPanWidthPercent]]
+* [[TrackPanLPercent]]
+* [[TrackPanRPercent]]
+* [[TrackRecordInputDisplay]]
+
 ### Track Sends
 * [[TrackSendVolume|Send-Zones#send-actions]]
 * [[TrackSendPan|Send-Zones#send-actions]]
@@ -54,6 +61,9 @@
 * [[TrackSendVolumeDisplay|Send-Zones#send-actions]]
 * [[TrackSendPanDisplay|Send-Zones#send-actions]]
 * [[TrackSendPrePostDisplay|Send-Zones#send-actions]]
+* [[TrackSendVolumeDB]]
+* [[TrackSendPanPercent]]
+* [[TrackSendStereoMonoToggle]]
 
 ### Track Receives
 * [[TrackReceiveVolume|Receive-Zones#receive-actions]]
@@ -65,6 +75,9 @@
 * [[TrackReceiveVolumeDisplay|Receive-Zones#receive-actions]]
 * [[TrackReceivePanDisplay|Receive-Zones#receive-actions]]
 * [[TrackReceivePrePostDisplay|Receive-Zones#receive-actions]]
+* [[TrackReceiveVolumeDB]]
+* [[TrackReceivePanPercent]]
+* [[TrackReceiveStereoMonoToggle]]
 
 ### FX
 * [[FXParam|FX Parameter Mapping Actions#FXParam]] 
@@ -176,17 +189,6 @@ Button1 _S&M_FXBYPLAST     // Bypasses last touched FX on the selected track
 * [[TrackVCALeaderDisplay]]
 * [[TrackToggleFolderSpill]]
 * [[TrackFolderParentDisplay]]
-* [[TrackVolumeDB]]
-* [[TrackPanPercent]]
-* [[TrackPanWidthPercent]]
-* [[TrackPanLPercent]]
-* [[TrackPanRPercent]]
-* [[TrackRecordInputDisplay]]
+
 * [[TCPFXParamNameDisplay]]
 * [[TCPFXParamValueDisplay]]
-* [[TrackSendVolumeDB]]
-* [[TrackSendPanPercent]]
-* [[TrackSendStereoMonoToggle]]
-* [[TrackReceiveVolumeDB]]
-* [[TrackReceivePanPercent]]
-* [[TrackReceiveStereoMonoToggle]]
