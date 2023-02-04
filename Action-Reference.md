@@ -96,6 +96,10 @@
 * [[FXOfflineDisplay|FX Parameter Mapping Actions#togglefxoffline-fxofflinedisplay]]
 * [[FXGainReductionMeter|FX Parameter Mapping Actions#FXGainReductionMeter]]
 * [[GoFXSlot|FX-Parameter-Mapping-Actions#gofxslot]]
+* [[ToggleAutoFocusedFXMapping]]
+* [[ToggleAutoFXMapping]]
+* [[TCPFXParamNameDisplay]]
+* [[TCPFXParamValueDisplay]]
 
 ### Navigation
 * [[ToggleSynchPageBanking|Navigation Actions#togglesynchpagebanking]]
@@ -115,6 +119,9 @@
 
 ### VCA
 * [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
+* [[TrackVCALeaderDisplay]]
+* [[VCAModeActivated]]
+* [[VCAModeDeactivated]]
 
 ### Automation
 * [[TrackAutoMode|Automation-Actions#trackautomode-trackautomodedisplay]]
@@ -154,6 +161,7 @@
 * [[Toggle|Other Actions#togglechannel]]
 * [[Increase|Modifiers#Increase-Decrease]]
 * [[Decrease|Modifiers#Increase-Decrease]]
+* [[ClearModifiers]]
 
 ## Reaper Actions
 If you want to trigger Reaper actions from CSI, use the syntax shown below:
@@ -174,21 +182,21 @@ Button1 _S&M_FXBYPLAST     // Bypasses last touched FX on the selected track
 * [[MetronomeSecondaryVolumeDisplay]]
 * [[MetronomePrimaryVolume]]
 * [[MetronomeSecondaryVolume]]
-* [[VCAModeActivated]]
-* [[VCAModeDeactivated]]
+
+
 * [[FolderModeActivated]]
 * [[FolderModeDeactivated]]
 * [[GlobalModeDisplay]]
-* [[AllSurfacesGoHome]]
-* [[ToggleAutoFocusedFXMapping]]
-* [[ToggleAutoFXMapping]]
+
+
 * [[GoAssociatedZone]]
+* [[AllSurfacesGoHome]]
+
 * [[Bank]]
 * [[Global]]
-* [[ClearModifiers]]
-* [[TrackVCALeaderDisplay]]
+
+
 * [[TrackToggleFolderSpill]]
 * [[TrackFolderParentDisplay]]
 
-* [[TCPFXParamNameDisplay]]
-* [[TCPFXParamValueDisplay]]
+
