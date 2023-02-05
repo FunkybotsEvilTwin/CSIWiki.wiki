@@ -10,6 +10,11 @@ CSI utilizes some new zone types to facilitate the automatic creation of FX maps
 
 See the X-Touch zone folder in the CSI support files for an example of how this all ties together as the wiki gets updated. 
 
+## New Zone Type: SelectedTrackTCPFX 
+CSI now has a new zone type that allows it to automatically map widgets to the TCP fx on the selected track. This has the benefit of allowing a single zone to control multiple FX on the same channel and automatically update as you navigate from track to track. If you've ever used Cubase's Quick Controls, this is a very similar workflow.
+
+See the SelectedTrackTCPFX zone files in the X-Touch folder [CSI Support Files] as an example.
+
 ## Sends, Receives, FXMenus Now Can Span Multiple Surfaces
 Now, Sends, Receive, FXMenu zones can span multiple surfaces. Example: if you have two 8-channel surfaces and activate the SelectedTrackSend zone, you will see Sends1-8 on surface 1, and sends 9-16 on surface 2 and they will bank together.
 
