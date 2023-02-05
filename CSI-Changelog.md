@@ -12,6 +12,17 @@ CSI utilizes some new zone types to facilitate the automatic creation of FX maps
 
 See the X-Touch zone folder in the CSI support files for an example of how this all ties together as the wiki gets updated. 
 
+## New Actions: ToggleAutoFXMapping, and ToggleAutoFocusedFXMapping
+ToggleAutoFXMapping will toggle auto-FX mapping. AutoFXMapping is on by default. You can assign this to a button or run this OnInitialization in your home zone to disable AutoFXMapping.
+
+ToggleAutoFocusedFXMapping will toggle automatic FX mapping for Focused FX. ToggleAutoFocusedFXMapping is on by default. You can assign this to a button or run this OnInitialization in your home zone to disable Automatic FX Mapping on focus.
+
+```
+Zone "Home"
+OnInitialization ToggleAutoFXMapping             // Turns off auto fx mapping
+OnIntializiation ToggleAutoFocusedFXMapping      // Turns off auto FX mapping on focused FX
+```
+
 ## New Zone Type: SelectedTrackTCPFX 
 CSI now has a new zone type that allows it to automatically map widgets to the TCP fx on the selected track. This has the benefit of allowing a single zone to control multiple FX on the same channel and automatically update as you navigate from track to track. If you've ever used Cubase's Quick Controls, this is a very similar workflow.
 
