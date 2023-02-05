@@ -122,7 +122,7 @@ The new AllSurfacesGoHome option is meant to tell all surfaces in the page to re
 ```
 
 ## CSI Now Speaks When Modifiers are Latched and Unlatched
-CSI now OSARA Speaks modifier latching and unlatching -- e.g. "Shift Latched" and "Shift Unlatched".
+CSI now OSARA speaks modifier latching and unlatching -- e.g., it will speak "Shift locked" and "Shift unlocked".
 
 # December 13th, 2022
 
