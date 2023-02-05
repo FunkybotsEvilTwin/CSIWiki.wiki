@@ -6,6 +6,43 @@ CSI utilizes some new zone types to facilitate the automatic creation of FX maps
 
 See the X-Touch zone folder in the CSI support files for an example of how this all ties together as the wiki gets updated. 
 
+## Sends, Receives, FXMenus Now Can Span Multiple Surfaces
+Now, Sends, Receive, FXMenu zones can span multiple surfaces. Example: if you have two 8-channel surfaces and activate the SelectedTrackSend zone, you will see Sends1-8 on surface 1, and sends 9-16 on surface 2 and they will bank together.
+
+## New Zone Activation Method (GoAssociatedZone), No More Go[ZoneName]
+To activate an associated zone, CSI now uses a single GoAssociatedZone action, followed by the name of the zone rather than distinct actions for each zone type.
+
+Removed these...
+```
+    GoMasterTrack
+    GoTrackSend
+    GoTrackReceive
+    GoTrackFXMenu
+    GoSelectedTrack
+    GoSelectedTrackSend
+    GoSelectedTrackReceive
+    GoSelectedTrackFXMenu
+    GoMasterTrackFXMenu
+    GoSelectedTrackTCPFX
+```
+
+Replaced with (just an example)...
+```
+    GoAssociatedZone MasterTrack
+    GoAssociatedZone TrackSend
+    GoAssociatedZone TrackReceive
+    GoAssociatedZone TrackFXMenu
+    GoAssociatedZone SelectedTrack
+    GoAssociatedZone SelectedTrackSend
+    GoAssociatedZone SelectedTrackReceive
+    GoAssociatedZone SelectedTrackFXMenu
+    GoAssociatedZone MasterTrackFXMenu
+    GoAssociatedZone SelectedTrackTCPFX
+```
+
+## MasterFXTrackMenu and FocusedFX for MasterTrackFX
+CSI now has a MasterTrackFXMenu zone and FocusedFX mapping for Master Track fx. Note: monitor fx are still not supported at this time.
+
 ## Shared FX Zone Folders
 CSI now asks for a specific FX Zone folder location. This is particularly useful if you have more than one surface sharing the same FX Zone folder.
 
@@ -23,6 +60,41 @@ Checking this option will always insure that the selected track is visible on yo
 
 ## New CSI Page Option: Surface and Reaper Mixer Scroll Together
 This option will ensure that the surface and Reaper's MCP are in sync when one is being scrolled/banked.
+
+## Banking Action Syntax Changes
+Similarly, there's now a single "Bank" action, and you enter the zone name afterwards followed by the number of channels you want to bank.
+
+Here's the new syntax in a typical Track zone...
+```
+     BankLeft                   Bank Track -8
+     BankRight                  Bank Track 8
+     ChannelLeft                Bank Track -1
+     ChannelRight               Bank Track 1 
+```
+
+And here's the full list of supported Bank zones/types...
+```
+    Bank Track
+    Bank VCA
+    Bank Folder
+    Bank TrackSend
+    Bank TrackReceive
+    Bank TrackFXMenu
+    Bank SelectedTrack
+    Bank SelectedTrackSend
+    Bank SelectedTrackReceive
+    Bank SelectedTrackFXMenu
+    Bank MasterTrackFXMenu
+```
+
+## New Action: TrackRecordInputDisplay
+This display action will show the current input assigned in a track.zon.
+```
+SomeDisplay TrackRecordInputDisplay
+```
+
+## CSI Now Speaks When Modifiers are Latched and Unlatched
+CSI now OSARA Speaks modifier latching and unlatching -- e.g. "Shift Latched" and "Shift Unlatched".
 
 # December 13th, 2022
 
