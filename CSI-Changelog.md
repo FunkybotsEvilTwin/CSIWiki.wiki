@@ -1,5 +1,5 @@
 # CSI 3.0 Changes - As of February 5, 2023
-CSI version 3 is still in an experimental state, but I'm documenting the features as of February 5th as a starting point. 
+CSI version 3 is still in an experimental state, but I'm documenting the current-state of features and changes here.
 
 The biggest changes with CSI version 3 have to do with FX mapping including: automatic FX mapping and zone creation, TCP FX mapping, MasterFX mapping, JS FX mapping improvements, and shared FX Zone Folders.
 
