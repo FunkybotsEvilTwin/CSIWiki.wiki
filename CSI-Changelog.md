@@ -40,29 +40,8 @@ Replaced with (just an example)...
     GoAssociatedZone SelectedTrackTCPFX
 ```
 
-## MasterFXTrackMenu and FocusedFX for MasterTrackFX
-CSI now has a MasterTrackFXMenu zone and FocusedFX mapping for Master Track fx. Note: monitor fx are still not supported at this time.
-
-## Shared FX Zone Folders
-CSI now asks for a specific FX Zone folder location. This is particularly useful if you have more than one surface sharing the same FX Zone folder.
-
-## JXFXParam for Mapping of JS FX
-There is a new JSFXParam type that's meant to help improve the mapping of JS FX. Note: some JS FX parameters still give CSI trouble, but most work just out of the box.
-
-## FXParamAliasesCache.txt File for FX Parameter Aliases
-If you have a SelectedTrackTCPFXTemplate zone and create a parameter alias for a particular FX, it will be written to the FXParamAliasesCache.txt file and saved for future use in any zones. 
-
-## FXParamStepValuesCache.txt File for Stepped FX Params
-To help facilitate easier use of stepped parameters with encoders, CSI includes a FXParamStepValuesCache.txt file which includes the parameter step values for approximately 1,000 common fx. You can manually add to this file if you run into trouble with stepped parameters mapped to endless rotary encoders.
-
-## New CSI Page Option: Ensure Selected Track Visible in Both CSI and Reaper
-Checking this option will always insure that the selected track is visible on your CSI surface when selected from within Reaper and vice-versa.
-
-## New CSI Page Option: Surface and Reaper Mixer Scroll Together
-This option will ensure that the surface and Reaper's MCP are in sync when one is being scrolled/banked.
-
 ## Banking Action Syntax Changes
-Similarly, there's now a single "Bank" action, and you enter the zone name afterwards followed by the number of channels you want to bank.
+Similar to the above GoAssociatedZone action, there is now a single "Bank" action, and you enter the zone name afterwards followed by the number of channels you want to bank.
 
 Here's the new syntax in a typical Track zone...
 ```
@@ -87,10 +66,37 @@ And here's the full list of supported Bank zones/types...
     Bank MasterTrackFXMenu
 ```
 
+## MasterFXTrackMenu and FocusedFX for MasterTrackFX
+CSI now has a MasterTrackFXMenu zone and FocusedFX mapping for Master Track fx. Note: monitor fx are still not supported at this time.
+
+## Shared FX Zone Folders
+CSI now asks for a specific FX Zone folder location. This is particularly useful if you have more than one surface sharing the same FX Zone folder.
+
+## JXFXParam for Mapping of JS FX
+There is a new JSFXParam type that's meant to help improve the mapping of JS FX. Note: some JS FX parameters still give CSI trouble, but most work just out of the box.
+
+## FXParamAliasesCache.txt File for FX Parameter Aliases
+If you have a SelectedTrackTCPFXTemplate zone and create a parameter alias for a particular FX, it will be written to the FXParamAliasesCache.txt file and saved for future use in any zones. 
+
+## FXParamStepValuesCache.txt File for Stepped FX Params
+To help facilitate easier use of stepped parameters with encoders, CSI includes a FXParamStepValuesCache.txt file which includes the parameter step values for approximately 1,000 common fx. You can manually add to this file if you run into trouble with stepped parameters mapped to endless rotary encoders.
+
+## New CSI Page Option: Ensure Selected Track Visible in Both CSI and Reaper
+Checking this option will always insure that the selected track is visible on your CSI surface when selected from within Reaper and vice-versa.
+
+## New CSI Page Option: Surface and Reaper Mixer Scroll Together
+This option will ensure that the surface and Reaper's MCP are in sync when one is being scrolled/banked.
+
 ## New Action: TrackRecordInputDisplay
 This display action will show the current input assigned in a track.zon.
 ```
 SomeDisplay TrackRecordInputDisplay
+```
+
+## New Action: AllSurfacesGoHome
+The new AllSurfacesGoHome option is meant to tell all surfaces in the page to return to the Home zone. 
+```
+   SomeButton                         AllSurfacesGoHome
 ```
 
 ## CSI Now Speaks When Modifiers are Latched and Unlatched
