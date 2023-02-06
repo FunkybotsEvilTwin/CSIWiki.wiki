@@ -151,7 +151,46 @@ OnIntializiation ToggleAutoFocusedFXMapping      // Turns off auto FX mapping on
 ## New Zone Type: SelectedTrackTCPFX 
 CSI now has a new zone type that allows it to automatically map widgets to the TCP fx on the selected track. This has the benefit of allowing a single zone to control multiple FX on the same channel and automatically update as you navigate from track to track. If you've ever used Cubase's Quick Controls, this is a very similar workflow.
 
-See the SelectedTrackTCPFX zone files in the X-Touch folder [CSI Support Files] as an example.
+See the SelectedTrackTCPFX.zon below for an example of the new zone type and new actions. Note: the first two lines pertain specifically to an X-Touch universal.
+```
+Zone "SelectedTrackTCPFX"
+     OnZoneActivation    SetXTouchDisplayColors Cyan
+     OnZoneDeactivation  RestoreXTouchDisplayColors
+
+     DisplayUpper1       TCPFXParamNameDisplay 0
+     DisplayLower1       TCPFXParamValueDisplay 0
+     Rotary1             TCPFXParam 0
+
+     DisplayUpper2       TCPFXParamNameDisplay 1
+     DisplayLower2       TCPFXParamValueDisplay 1
+     Rotary2             TCPFXParam 1
+
+     DisplayUpper3       TCPFXParamNameDisplay 2
+     DisplayLower3       TCPFXParamValueDisplay 2
+     Rotary3             TCPFXParam 2
+
+     DisplayUpper4       TCPFXParamNameDisplay 3
+     DisplayLower4       TCPFXParamValueDisplay 3
+     Rotary4             TCPFXParam 3
+
+     DisplayUpper5       TCPFXParamNameDisplay 4
+     DisplayLower5       TCPFXParamValueDisplay 4
+     Rotary5             TCPFXParam 4
+
+     DisplayUpper6       TCPFXParamNameDisplay 5
+     DisplayLower6       TCPFXParamValueDisplay 5
+     Rotary6             TCPFXParam 5
+
+     DisplayUpper7       TCPFXParamNameDisplay 6
+     DisplayLower7       TCPFXParamValueDisplay 6
+     Rotary7             TCPFXParam 6
+
+     DisplayUpper8       TCPFXParamNameDisplay 7
+     DisplayLower8       TCPFXParamValueDisplay 7
+     Rotary8             TCPFXParam 7
+
+ZoneEnd
+```
 
 ## Sends, Receives, FXMenus Now Can Span Multiple Surfaces
 Now, Sends, Receive, FXMenu zones can span multiple surfaces. Example: if you have two 8-channel surfaces and activate the SelectedTrackSend zone, you will see Sends1-8 on surface 1, and sends 9-16 on surface 2 and they will bank together.
