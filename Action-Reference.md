@@ -173,7 +173,7 @@
 * [[Toggle|Other Actions#togglechannel]]
 * [[Increase|Modifiers#Increase-Decrease]]
 * [[Decrease|Modifiers#Increase-Decrease]]
-* [[ClearModifiers]]
+* [[ClearAllModifiers|Modifiers#clearallmodifiers]]
 
 ## Reaper Actions
 If you want to trigger Reaper actions from CSI, use the syntax shown below:
