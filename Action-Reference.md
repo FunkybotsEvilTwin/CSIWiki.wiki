@@ -166,6 +166,20 @@
 * [[Decrease|Modifiers#Increase-Decrease]]
 * [[ClearModifiers]]
 
+
+### Additional
+* [[MetronomePrimaryVolumeDisplay]]
+* [[MetronomeSecondaryVolumeDisplay]]
+* [[MetronomePrimaryVolume]]
+* [[MetronomeSecondaryVolume]]
+* [[GlobalModeDisplay]]
+* [[Global]]
+* [[FolderModeActivated]]
+* [[FolderModeDeactivated]]
+* [[TrackToggleFolderSpill]]
+* [[TrackFolderParentDisplay]]
+
+
 ## Reaper Actions
 If you want to trigger Reaper actions from CSI, use the syntax shown below:
 ```    
@@ -179,19 +193,3 @@ As a best practice, you can label the command ID in your .zon using two forward 
 ```    
 Button1 _S&M_FXBYPLAST     // Bypasses last touched FX on the selected track
 ```
-
-### Additional
-* [[MetronomePrimaryVolumeDisplay]]
-* [[MetronomeSecondaryVolumeDisplay]]
-* [[MetronomePrimaryVolume]]
-* [[MetronomeSecondaryVolume]]
-
-* [[GlobalModeDisplay]]
-* [[Global]]
-
-* [[FolderModeActivated]]
-* [[FolderModeDeactivated]]
-* [[TrackToggleFolderSpill]]
-* [[TrackFolderParentDisplay]]
-
-
