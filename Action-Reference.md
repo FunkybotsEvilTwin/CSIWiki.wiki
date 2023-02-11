@@ -42,7 +42,6 @@
 * [[TrackOutputMeter|Track-Actions#trackoutputmeter]]
 * [[TrackOutputMeterAverageLR|Track-Actions#trackoutputmeteraveragelr]]
 * [[TrackOutputMeterMaxPeakLR|Track-Actions#trackoutputmetermaxpeaklr]]
-
 * [[TrackVolumeDB]]
 * [[TrackPanPercent]]
 * [[TrackPanWidthPercent]]
