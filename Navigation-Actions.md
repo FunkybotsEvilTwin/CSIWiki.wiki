@@ -2,13 +2,13 @@
 * [[GoHome|Navigation Actions#gohome-allsurfacesgohome]]
 * [[AllSurfacesGoHome|Navigation Actions#gohome-allsurfacesgohome]]
 * [[GoAssociatedZone|Navigation Actions#goassociatedzone]]
-* [[ToggleSynchPageBanking|Navigation Actions#togglesynchpagebanking]]
-* [[ToggleScrollLink|Navigation Actions#togglescrolllink]]
 * [[GoSubZone|Navigation Actions#gosubzone-leavesubzone]]
 * [[LeaveSubZone|Navigation Actions#gosubzone-leavesubzone]]
 * [[GoPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[NextPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[PageNameDisplay|Navigation Actions#gopage-nextpage-pagenamedisplay]]
+* [[ToggleSynchPageBanking|Navigation Actions#togglesynchpagebanking]]
+* [[ToggleScrollLink|Navigation Actions#togglescrolllink]]
 
 ## Bank
 Use the Bank action followed by the zone name and the number of channels you'd like to bank the surface by to navigate your hardware. It's common to place the Bank action for a track.zon and selectedtrack.zon in your "Buttons" zone, then have the bank actions for FXMenus, Sends, and Receives in their respective zone files. 
@@ -75,43 +75,6 @@ Zone "Buttons"
     Global+Instrument           GoAssociatedZone TrackReceive
     MidiTracks                  GoAssociatedZone SelectedTrackTCPFX
     Inputs                      GoAssociatedZone MasterTrackFXMenu
-```
-
-## ToggleSynchPageBanking
-This action will toggle whether or not surface banking stays in sync when you change [[Pages|Pages]] in CSI. Example: if your surface is banked to show channels 25 to 32 on your HomePage, then you switch to a second page, do you want to maintain the banking position? This is enabled by default. This action will toggle the behavior.
-```
-Zone "Buttons"
-     F8     ToggleSynchPageBanking
-ZoneEnd
-```
-
-## ToggleScrollLink
-This action toggles the behavior where Reaper's MCP will follow CSI's banking and scroll in sync with the surface. **Note:** as of the August 5, 2022 CSI release, this defaults to Off (previously defaulted to On). 
-```
-Zone "Buttons"
-     F7     ToggleScrollLink
-ZoneEnd
-```
-
-if you want to have ToggleScrollLink default to "On", you could include it in your Home.zon along with an OnInitialization virtual widget as shown below. **Important note:** ToggleScrollLink is actually a "Page-level" action. So if you had included "OnInitialization ToggleScrollLink" in two surface zone files, or shared one zone folder between two devices, the action would actually fire twice thus not actually changing the state (changing it from it's default off state, to on, to off again). The current workaround would be to only include this action in one surface home.zon and not to share zone folders between two surfaces if you want ScrollLink enabled by default.
-```
-Zone "Home"
-	OnInitialization ToggleScrollLink
-     	IncludedZones
-     	   	"Buttons"
-     	   	"Track"
-     	   	"SelectedTrack"
-		"MasterTrack"
-     	IncludedZonesEnd
-     	AssociatedZones
-     	   	"SelectedTrackFXMenu"
-     		"SelectedTrackSend"
-     		"SelectedTrackReceive"
-     		"TrackSend"
-     		"TrackReceive"	
-     	AssociatedZonesEnd
-		
-ZoneEnd
 ```
 
 ## GoSubZone, LeaveSubZone
@@ -238,7 +201,43 @@ ZoneEnd
 ```
 
 Finally, while not a Navigation Action, the PageNameDisplay action can be assigned to a Display widget in order to show the name of the currently active Page.
-
 ```
 MainDisplay     PageNameDisplay
+```
+
+## ToggleSynchPageBanking
+This action will toggle whether or not surface banking stays in sync when you change [[Pages|Pages]] in CSI. Example: if your surface is banked to show channels 25 to 32 on your HomePage, then you switch to a second page, do you want to maintain the banking position? This is enabled by default. This action will toggle the behavior.
+```
+Zone "Buttons"
+     F8     ToggleSynchPageBanking
+ZoneEnd
+```
+
+## ToggleScrollLink
+This action toggles the behavior where Reaper's MCP will follow CSI's banking and scroll in sync with the surface. **Note:** as of the August 5, 2022 CSI release, this defaults to Off (previously defaulted to On). 
+```
+Zone "Buttons"
+     F7     ToggleScrollLink
+ZoneEnd
+```
+
+if you want to have ToggleScrollLink default to "On", you could include it in your Home.zon along with an OnInitialization virtual widget as shown below. **Important note:** ToggleScrollLink is actually a "Page-level" action. So if you had included "OnInitialization ToggleScrollLink" in two surface zone files, or shared one zone folder between two devices, the action would actually fire twice thus not actually changing the state (changing it from it's default off state, to on, to off again). The current workaround would be to only include this action in one surface home.zon and not to share zone folders between two surfaces if you want ScrollLink enabled by default.
+```
+Zone "Home"
+	OnInitialization ToggleScrollLink
+     	IncludedZones
+     	   	"Buttons"
+     	   	"Track"
+     	   	"SelectedTrack"
+		"MasterTrack"
+     	IncludedZonesEnd
+     	AssociatedZones
+     	   	"SelectedTrackFXMenu"
+     		"SelectedTrackSend"
+     		"SelectedTrackReceive"
+     		"TrackSend"
+     		"TrackReceive"	
+     	AssociatedZonesEnd
+		
+ZoneEnd
 ```
