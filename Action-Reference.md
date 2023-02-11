@@ -95,10 +95,11 @@
 * [[FXOfflineDisplay|FX Parameter Mapping Actions#togglefxoffline-fxofflinedisplay]]
 * [[FXGainReductionMeter|FX Parameter Mapping Actions#FXGainReductionMeter]]
 * [[GoFXSlot|FX-Parameter-Mapping-Actions#gofxslot]]
-* [[ToggleAutoFocusedFXMapping]]
-* [[ToggleAutoFXMapping]]
-* [[TCPFXParamNameDisplay]]
-* [[TCPFXParamValueDisplay]]
+* [[ToggleAutoFocusedFXMapping|FX-Parameter-Mapping-Actions#toggleautofxmapping-toggleautofocusedfxmapping]]
+* [[ToggleAutoFXMapping|FX-Parameter-Mapping-Actions#toggleautofxmapping-toggleautofocusedfxmapping]]
+* [[TCPFXParam|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
+* [[TCPFXParamNameDisplay|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
+* [[TCPFXParamValueDisplay|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
 * [[JSFXParam|FX Parameter Mapping Actions#jsfxparam]] 
 
 ### Navigation
