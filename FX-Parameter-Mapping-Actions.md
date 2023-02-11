@@ -290,6 +290,17 @@ Zone "FocusedFXParam"
 ZoneEnd
 ```
 
+## ToggleAutoFXMapping, ToggleAutoFocusedFXMapping
+The ToggleAutoFXMapping action will toggle automatic FX mapping, which is enabled by default. You can assign this to a button or run this OnInitialization in your home zone to disable AutoFXMapping.
+
+ToggleAutoFocusedFXMapping will toggle automatic FX mapping for Focused FX. ToggleAutoFocusedFXMapping is also enabled by default. You can assign this to a button or run this OnInitialization in your home zone to disable Automatic FX Mapping on focus.
+
+```
+Zone "Home"
+OnInitialization ToggleAutoFXMapping             // Turns off auto fx mapping
+OnIntializiation ToggleAutoFocusedFXMapping      // Turns off auto FX mapping on focused FX
+```
+
 ## JSFXParam
 The JSFXParam action is used when mapping Reaper's JS effects. These effects do not used normalized parameter ranges like VST, VST3, AU, CLAP fx, and thus require their own action type to alert CSI of the non-normalized ranges. Note: you may still encounter issues with JSFXParams depending on the plugin and how it's range is configured.
 
