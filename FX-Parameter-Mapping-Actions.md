@@ -301,6 +301,48 @@ OnInitialization ToggleAutoFXMapping             // Turns off auto fx mapping
 OnIntializiation ToggleAutoFocusedFXMapping      // Turns off auto FX mapping on focused FX
 ```
 
+## TCPFXParam, TCPFXParamValueDisplay, TCPFXParamNameDisplay 
+CSI allows it to automatically map widgets to the TCP fx on the selected track. This has the benefit of allowing a single zone to control multiple FX on the same channel and automatically update as you navigate from track to track. If you've ever used Cubase's Quick Controls, this is a very similar workflow. 
+
+The SelectedTrackTCPFX zone, acts as a template that dictates the mapping of TCP FX. The TCPFXParam, TCPFXParamValueDisplay, and TCPFXParamNameDisplay actions are all used to dictate how those FXParams are mapped to your surface. See the example below for an MCU/X-Touch style surface.
+```
+Zone "SelectedTrackTCPFX"
+
+     DisplayUpper1       TCPFXParamNameDisplay 0
+     DisplayLower1       TCPFXParamValueDisplay 0
+     Rotary1             TCPFXParam 0
+
+     DisplayUpper2       TCPFXParamNameDisplay 1
+     DisplayLower2       TCPFXParamValueDisplay 1
+     Rotary2             TCPFXParam 1
+
+     DisplayUpper3       TCPFXParamNameDisplay 2
+     DisplayLower3       TCPFXParamValueDisplay 2
+     Rotary3             TCPFXParam 2
+
+     DisplayUpper4       TCPFXParamNameDisplay 3
+     DisplayLower4       TCPFXParamValueDisplay 3
+     Rotary4             TCPFXParam 3
+
+     DisplayUpper5       TCPFXParamNameDisplay 4
+     DisplayLower5       TCPFXParamValueDisplay 4
+     Rotary5             TCPFXParam 4
+
+     DisplayUpper6       TCPFXParamNameDisplay 5
+     DisplayLower6       TCPFXParamValueDisplay 5
+     Rotary6             TCPFXParam 5
+
+     DisplayUpper7       TCPFXParamNameDisplay 6
+     DisplayLower7       TCPFXParamValueDisplay 6
+     Rotary7             TCPFXParam 6
+
+     DisplayUpper8       TCPFXParamNameDisplay 7
+     DisplayLower8       TCPFXParamValueDisplay 7
+     Rotary8             TCPFXParam 7
+
+ZoneEnd
+```
+
 ## JSFXParam
 The JSFXParam action is used when mapping Reaper's JS effects. These effects do not used normalized parameter ranges like VST, VST3, AU, CLAP fx, and thus require their own action type to alert CSI of the non-normalized ranges. Note: you may still encounter issues with JSFXParams depending on the plugin and how it's range is configured.
 
