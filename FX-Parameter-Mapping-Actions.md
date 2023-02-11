@@ -289,3 +289,28 @@ Zone "FocusedFXParam"
      F2                                 LeaveSubZone
 ZoneEnd
 ```
+
+## JSFXParam
+The JSFXParam action is used when mapping Reaper's JS effects. These effects do not used normalized parameter ranges like VST, VST3, AU, CLAP fx, and thus require their own action type to alert CSI of the non-normalized ranges. Note: you may still encounter issues with JSFXParams depending on the plugin and how it's range is configured.
+
+Here's an example from the JS Chorus fx.
+```
+Zone "JS: Chorus (Stereo)" "Chorus"
+	FXTwisterFXLayout "A" 1 JSFXParam 0 "Chorus Length (ms)"
+	FXTwisterFXLayout "A" 2 JSFXParam 1 "Number Of Voices"
+	FXTwisterFXLayout "A" 3 JSFXParam 2 "Rate (Hz) (0=tempo sync)"
+	FXTwisterFXLayout "A" 4 JSFXParam 3 "Pitch Fudge Factor"
+	FXTwisterFXLayout "A" 5 JSFXParam 4 "Wet Mix (dB)"
+	FXTwisterFXLayout "A" 6 JSFXParam 5 "Dry Mix (dB)"
+	FXTwisterFXLayout "A" 7 JSFXParam 6 "Channel Rate Offset (Hz)"
+	FXTwisterFXLayout "A" 8 JSFXParam 7 "Tempo Sync (fraction of whole note)"
+	FXTwisterFXLayout "B" 1 JSFXParam 8 "Bypass"
+	FXTwisterFXLayout "B" 2 JSFXParam 9 "Wet"
+	FXTwisterFXLayout "B" 3 JSFXParam 10 "Delta"
+	FXTwisterFXLayout "B" 4 JSFXParam -1 ""
+	FXTwisterFXLayout "B" 5 JSFXParam -1 ""
+	FXTwisterFXLayout "B" 6 JSFXParam -1 ""
+	FXTwisterFXLayout "B" 7 JSFXParam -1 ""
+	FXTwisterFXLayout "B" 8 JSFXParam -1 ""
+ZoneEnd
+```
