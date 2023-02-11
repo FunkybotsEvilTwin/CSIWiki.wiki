@@ -1,17 +1,11 @@
 * [[Bank|Navigation Actions#bank]]
+* [[GoHome|Navigation Actions#gohome-allsurfacesgohome]]
+* [[AllSurfacesGoHome|Navigation Actions#gohome-allsurfacesgohome]]
+* [[GoAssociatedZone|Navigation Actions#goassociatedzone]]
 * [[ToggleSynchPageBanking|Navigation Actions#togglesynchpagebanking]]
 * [[ToggleScrollLink|Navigation Actions#togglescrolllink]]
-* [[GoHome|Navigation Actions#gohome]]
 * [[GoSubZone|Navigation Actions#gosubzone-leavesubzone]]
 * [[LeaveSubZone|Navigation Actions#gosubzone-leavesubzone]]
-* [[GoTrackSend|Navigation Actions#gotracksend]]
-* [[GoTrackReceive|Navigation Actions#gotrackreceive]]
-* [[GoTrackFXMenu|Navigation Actions#gotrackfxmenu]]
-* [[GoSelectedTrackSend|Navigation Actions#goselectedtracksend]]
-* [[GoSelectedTrackReceive|Navigation Actions#goselectedtrackreceive]]
-* [[GoSelectedTrackFXMenu|Navigation Actions#goselectedtrackfxmenu]]
-* [[GoSelectedTrackFX|Navigation Actions#goselectedtrackfx]]
-* [[GoMasterTrack|Navigation Actions#gomastertrack]]
 * [[GoPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[NextPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[PageNameDisplay|Navigation Actions#gopage-nextpage-pagenamedisplay]]
@@ -50,6 +44,39 @@ And here's the full list of supported Bank zones/types...
     Bank MasterTrackFXMenu
 ```
 
+## GoHome, AllSurfacesGoHome
+Assign this action to a button to return to the Home Zone and effective reset your Control Surface. If your surface supports feedback, you will see a light engaged when the Home zone is active.
+```
+Zone "Buttons"
+    GlobalView                  GoHome
+ZoneEnd
+```
+
+If you would like all surfaces on your [[Page|Pages]] to return home with a single CSI action, you can use the AllSurfacesGoHome action to return all Home at once.
+```
+Zone "Buttons"
+    F1                           AllSurfacesGoHome
+ZoneEnd
+```
+
+## GoAssociatedZone
+Use the GoAssociatedZone action to activate Associated Zones in CSI such as Sends, Receives, FX Menus, etc. The syntax for this action is GoAssociatedZone folowed by the Associated Zone name. Here is an example below for an MCU/X-Touch style Buttons zone. If your surface supports feedback, you will see a light engaged when the Associated Zone is active.
+```
+Zone "Buttons"
+
+    Track                       GoAssociatedZone Home
+    Pan                         GoAssociatedZone VCA
+    EQ                          GoAssociatedZone Folder
+    Send                        GoAssociatedZone SelectedTrackSend
+    Global+Send                 GoAssociatedZone TrackSend
+    Plugin                      GoAssociatedZone SelectedTrackFXMenu
+    Global+Plugin               GoAssociatedZone TrackFXMenu
+    Instrument                  GoAssociatedZone SelectedTrackReceive
+    Global+Instrument           GoAssociatedZone TrackReceive
+    MidiTracks                  GoAssociatedZone SelectedTrackTCPFX
+    Inputs                      GoAssociatedZone MasterTrackFXMenu
+```
+
 ## ToggleSynchPageBanking
 This action will toggle whether or not surface banking stays in sync when you change [[Pages|Pages]] in CSI. Example: if your surface is banked to show channels 25 to 32 on your HomePage, then you switch to a second page, do you want to maintain the banking position? This is enabled by default. This action will toggle the behavior.
 ```
@@ -84,14 +111,6 @@ Zone "Home"
      		"TrackReceive"	
      	AssociatedZonesEnd
 		
-ZoneEnd
-```
-
-## GoHome
-Assign this action to a button to return to the Home Zone. If your surface supports feedback, you will see a light engaged when the Home zone is active.
-```
-Zone "Buttons"
-    GlobalView                  GoHome
 ZoneEnd
 ```
 
