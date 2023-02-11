@@ -16,6 +16,8 @@ The full list of available modifiers is:
 * [[Toggle|Other Actions#togglechannel]]
 * [[Increase|Modifiers#Increase-Decrease]]
 * [[Decrease|Modifiers#Increase-Decrease]]
+* [[ClearAllModifiers|Modifiers#ClearAllModiers]]
+
 
 ## Global Modifiers
 
@@ -245,4 +247,10 @@ Zone "Buttons"
     Decrease+JogWheel      TrackBank -1
     Increase+JogWheel      TrackBank  1
 ZoneEnd
+```
+
+## ClearAllModifiers
+ClearAllModifiers is useful for having a single action that will clear/unlatch any and all modifiers currently active in CSI.
+```
+    Shift+Cancel            ClearAllModifiers
 ```
