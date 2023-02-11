@@ -101,18 +101,17 @@
 * [[TCPFXParamValueDisplay]]
 
 ### Navigation
-* [[ToggleSynchPageBanking|Navigation Actions#togglesynchpagebanking]]
-* [[ToggleScrollLink|Navigation Actions#togglescrolllink]]
-* [[GoHome|Navigation Actions#gohome]]
+* [[Bank|Navigation Actions#bank]]
+* [[GoHome|Navigation Actions#gohome-allsurfacesgohome]]
+* [[AllSurfacesGoHome|Navigation Actions#gohome-allsurfacesgohome]]
+* [[GoAssociatedZone|Navigation Actions#goassociatedzone]]
 * [[GoSubZone|Navigation Actions#gosubzone-leavesubzone]]
 * [[LeaveSubZone|Navigation Actions#gosubzone-leavesubzone]]
-* [[GoSelectedTrackFX|Navigation Actions#goselectedtrackfx]]
 * [[GoPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[NextPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[PageNameDisplay|Navigation Actions#gopage-nextpage-pagenamedisplay]]
-* [[GoAssociatedZone]]
-* [[AllSurfacesGoHome]]
-* [[Bank]]
+* [[ToggleSynchPageBanking|Navigation Actions#togglesynchpagebanking]]
+* [[ToggleScrollLink|Navigation Actions#togglescrolllink]]
 
 ### Project Actions
 * [[SaveProject|Project Actions#SaveProject]]
