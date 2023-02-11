@@ -147,6 +147,16 @@
 * [[SpeakFXMenuName|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
 * [[SpeakTrackSendDestination|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
 * [[SpeakTrackReceiveSource|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
+* [[MetronomePrimaryVolumeDisplay]]
+* [[MetronomeSecondaryVolumeDisplay]]
+* [[MetronomePrimaryVolume]]
+* [[MetronomeSecondaryVolume]]
+* [[GlobalModeDisplay]]
+* [[Global]]
+* [[FolderModeActivated]]
+* [[FolderModeDeactivated]]
+* [[TrackToggleFolderSpill]]
+* [[TrackFolderParentDisplay]]
 
 ### Modifiers
 * [[Shift|Modifiers#global-modifiers]]
@@ -165,20 +175,6 @@
 * [[Increase|Modifiers#Increase-Decrease]]
 * [[Decrease|Modifiers#Increase-Decrease]]
 * [[ClearModifiers]]
-
-
-### Additional
-* [[MetronomePrimaryVolumeDisplay]]
-* [[MetronomeSecondaryVolumeDisplay]]
-* [[MetronomePrimaryVolume]]
-* [[MetronomeSecondaryVolume]]
-* [[GlobalModeDisplay]]
-* [[Global]]
-* [[FolderModeActivated]]
-* [[FolderModeDeactivated]]
-* [[TrackToggleFolderSpill]]
-* [[TrackFolderParentDisplay]]
-
 
 ## Reaper Actions
 If you want to trigger Reaper actions from CSI, use the syntax shown below:
