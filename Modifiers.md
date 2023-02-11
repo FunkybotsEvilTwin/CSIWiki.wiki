@@ -16,7 +16,7 @@ The full list of available modifiers is:
 * [[Toggle|Other Actions#togglechannel]]
 * [[Increase|Modifiers#Increase-Decrease]]
 * [[Decrease|Modifiers#Increase-Decrease]]
-* [[ClearAllModifiers|Modifiers#ClearAllModiers]]
+* [[ClearAllModifiers|Modifiers#clearallmodifiers]]
 
 
 ## Global Modifiers
