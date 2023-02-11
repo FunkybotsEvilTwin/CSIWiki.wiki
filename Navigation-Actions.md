@@ -1,11 +1,4 @@
-* [[TrackBank|Navigation Actions#trackbank]]
-* [[SelectedTrackBank|Navigation Actions#selectedtrackbank]]
-* [[TrackSendBank|Navigation Actions#tracksendbank]]
-* [[TrackReceiveBank|Navigation Actions#trackreceivebank]]
-* [[TrackFXMenuBank|Navigation Actions#trackfxmenubank]]
-* [[SelectedTrackSendBank|Navigation Actions#selectedtracksendbank]]
-* [[SelectedTrackReceiveBank|Navigation Actions#selectedtrackreceivebank]]
-* [[SelectedTrackFXMenuBank|Navigation Actions#selectedtrackfxmenubank]]
+* [[Bank|Navigation Actions#bank]]
 * [[ToggleSynchPageBanking|Navigation Actions#togglesynchpagebanking]]
 * [[ToggleScrollLink|Navigation Actions#togglescrolllink]]
 * [[GoHome|Navigation Actions#gohome]]
@@ -23,129 +16,38 @@
 * [[NextPage|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[PageNameDisplay|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 
-## TrackBank
-Add this action to your Buttons zone for banking the surface in a Track context. No change is made to the track selection in Reaper. Positive or negative numbers after the action name will dictate how many tracks will banked at a time.
+## Bank
+Use the Bank action followed by the zone name and the number of channels you'd like to bank the surface by to navigate your hardware. It's common to place the Bank action for a track.zon and selectedtrack.zon in your "Buttons" zone, then have the bank actions for FXMenus, Sends, and Receives in their respective zone files. 
+
+Here's the new syntax in a typical Track zone...
 ```
-Zone "Buttons"
-    BankLeft                    TrackBank -8
-    BankRight                   TrackBank 8
-    ChannelLeft                 TrackBank -1
-    ChannelRight                TrackBank 1
-ZoneEnd
+     BankLeft                   Bank Track -8
+     BankRight                  Bank Track 8
+     ChannelLeft                Bank Track -1
+     ChannelRight               Bank Track 1 
 ```
 
-**Note:** The TrackBank action will automatically bank VCA and Folder tracks when CSI's [[CycleTrackVCAFolderModes|VCA's-and-VCA-Spill#cycletrackvcafoldermodes-trackvcafoldermodedisplay]] action is set to one of those respective modes. Additionally, banking information is saved within your Reaper project. Example: if you are banked to track 30 when you last saved your Reaper project, upon reopening that project, CSI will be banked to track 30, allowing you to pick up where you last left off.
-
-## SelectedTrackBank
-This action works similarly to TrackBank but selects the track in Reaper. Use this in a selected track style workflow.
+For comparison, here is the new syntax in a SelectedTrack zone...
 ```
-Zone "Buttons"
-    BankLeft                    SelectedTrackBank -8
-    BankRight                   SelectedTrackBank 8
-    ChannelLeft                 SelectedTrackBank -1
-    ChannelRight                SelectedTrackBank 1
-ZoneEnd
+     BankLeft                   Bank SelectedTrack -8
+     BankRight                  Bank SelectedTrack 8
+     ChannelLeft                Bank SelectedTrack -1
+     ChannelRight               Bank SelectedTrack 1 
 ```
 
-**Tip:** If you would prefer a workflow where you can bank your multi-fader surface but also have the track selection in Reaper updated each time you do, then you can combine both actions, one right after the other as shown below.
+And here's the full list of supported Bank zones/types...
 ```
-Zone "Buttons"
-    BankLeft                    TrackBank -8
-    BankLeft                    SelectedTrackBank -8
-    BankRight                   TrackBank 8
-    BankRight                   SelectedTrackBank 8
-    ChannelLeft                 TrackBank -1
-    ChannelLeft                 SelectedTrackBank -1
-    ChannelRight                TrackBank 1
-    ChannelRight                SelectedTrackBank 1
-ZoneEnd
-```
-
-## TrackSendBank
-Use this action for banking the sends in a TrackSend zone.
-```
-Zone "TrackSend"
-	DisplayLower| 		    TrackSendNameDisplay
-    	Fader|Touch+DisplayLower|   TrackSendVolumeDisplay
-    	Mute|                       TrackSendMute
-    	Rotary|                     TrackSendPan
-    	Fader|                      TrackSendVolume
-    	Up                          TrackSendBank -1
-    	Down                        TrackSendBank 1
-ZoneEnd
-```
-
-## TrackReceiveBank
-Use this action for banking the Receives in a TrackReceive zone.
-```
-Zone "TrackReceive"
-	DisplayLower| 		    TrackReceiveNameDisplay
-    	Fader|Touch+DisplayLower|   TrackReceiveVolumeDisplay
-    	Mute|                       TrackReceiveMute
-    	Rotary|                     TrackReceivePan
-    	Fader|                      TrackReceiveVolume
-    	Up                          TrackReceiveBank -1
-    	Down                        TrackReceiveBank 1
-ZoneEnd
-```
-
-## TrackFXMenuBank
-Use this action to bank FX Menu slots in a TrackFXMenu zone.
-```
-Zone "TrackFXMenu"
-        DisplayLower|       	FXMenuNameDisplay
-        Rotary|             	NoAction
-        RotaryPush|         	GoFXSlot
-	Mute| 			ToggleFXBypass
-        Up	            	TrackFXMenuBank -1
-        Down	           	TrackFXMenuBank 1
-ZoneEnd
-```
-
-## SelectedTrackSendBank
-Use this action for banking the sends in a SelectedTrackSend zone.
-```
-Zone "SelectedTrackSend"
-    	DisplayUpper|               TrackSendNameDisplay
-	DisplayLower| 		    TrackSendPrePostDisplay
-    	Fader|Touch+DisplayLower|   TrackSendVolumeDisplay
-	RotaryPush|		    TrackSendPrePost
-    	Mute|                       TrackSendMute
-    	Rotary|                     TrackSendPan
-    	Fader|                      TrackSendVolume
-    	Left                        SelectedTrackSendBank -1
-    	Right                       SelectedTrackSendBank 1
-ZoneEnd
-```
-
-## SelectedTrackReceiveBank
-Use this action for banking the Receives in a SelectedTrackReceive zone.
-```
-Zone "SelectedTrackReceive"
-    DisplayUpper|               TrackReceiveNameDisplay
-    DisplayLower| 		TrackReceivePrePostDisplay
-    Fader|Touch+DisplayLower|   TrackReceiveVolumeDisplay
-    RotaryPush|			TrackReceivePrePost
-    Mute|			TrackReceiveMute
-    Rotary|                     TrackReceivePan
-    Fader|                      TrackReceiveVolume
-    Left			SelectedTrackReceiveBank -1
-    Right   			SelectedTrackReceiveBank 1
-ZoneEnd
-```
-
-## SelectedTrackFXMenuBank
-Use this action to bank FX Menu slots in a SelectedTrackFXMenu zone.
-```
-Zone "SelectedTrackFXMenu"
-        DisplayUpper|       	FXMenuNameDisplay
-	DisplayLower|       	FXBypassedDisplay
-        Rotary|             	NoAction
-        RotaryPush|         	GoFXSlot
-	Mute| 			ToggleFXBypass
-        Left            	SelectedTrackFXMenuBank -1
-        Right           	SelectedTrackFXMenuBank 1
-ZoneEnd
+    Bank Track
+    Bank VCA
+    Bank Folder
+    Bank TrackSend
+    Bank TrackReceive
+    Bank TrackFXMenu
+    Bank SelectedTrack
+    Bank SelectedTrackSend
+    Bank SelectedTrackReceive
+    Bank SelectedTrackFXMenu
+    Bank MasterTrackFXMenu
 ```
 
 ## ToggleSynchPageBanking
