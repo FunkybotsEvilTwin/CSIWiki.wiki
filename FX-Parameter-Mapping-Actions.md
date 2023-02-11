@@ -19,8 +19,9 @@ CSI allows you to map plugin parameters to your control surface. See [[FX-and-In
 * [[GoFXSlot|FX-Parameter-Mapping-Actions#gofxslot]]
 * [[ToggleAutoFocusedFXMapping|FX-Parameter-Mapping-Actions#toggleautofxmapping-toggleautofocusedfxmapping]]
 * [[ToggleAutoFXMapping|FX-Parameter-Mapping-Actions#toggleautofxmapping-toggleautofocusedfxmapping]]
-* [[TCPFXParamNameDisplay]]
-* [[TCPFXParamValueDisplay]]
+* [[TCPFXParam|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
+* [[TCPFXParamNameDisplay|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
+* [[TCPFXParamValueDisplay|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
 * [[JSFXParam|FX Parameter Mapping Actions#jsfxparam]] 
 
 ## FXParam
