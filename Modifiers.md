@@ -5,17 +5,19 @@ The full list of available modifiers is:
 * [[Option|Modifiers#global-modifiers]]
 * [[Control|Modifiers#global-modifiers]]
 * [[Alt|Modifiers#global-modifiers]]
-* [[Touch|Modifiers#Touch]]
-* [[InvertFB|Modifiers#InvertFB]]
-* [[Hold|Modifiers#Hold]]
-* [[Flip|Modifiers#Flip]]
-* [[Marker|Modifiers#Marker]]
-* [[Nudge|Modifiers#Nudge]]
-* [[Scrub|Modifiers#Scrub]]
-* [[Zoom|Modifiers#Zoom]]
+* [[Touch|Modifiers#touch]]
+* [[InvertFB|Modifiers#invertfb]]
+* [[Hold|Modifiers#hold]]
+* [[Flip|Modifiers#flip]]
+* [[Marker|Modifiers#marker]]
+* [[Nudge|Modifiers#nudge]]
+* [[Scrub|Modifiers#scrub]]
+* [[Zoom|Modifiers#zoom]]
+* [[Global|Modifiers#global-globalmodedisplay]]
+* [[GlobalModeDisplay|Modifiers#global-globalmodedisplay]]
 * [[Toggle|Other Actions#togglechannel]]
-* [[Increase|Modifiers#Increase-Decrease]]
-* [[Decrease|Modifiers#Increase-Decrease]]
+* [[Increase|Modifiers#increase-decrease]]
+* [[Decrease|Modifiers#increase-decrease]]
 * [[ClearAllModifiers|Modifiers#clearallmodifiers]]
 
 
@@ -206,6 +208,22 @@ The Zoom modifier was designed for MCU-style surfaces with a "Zoom" button, allo
     Zoom+Down                   Reaper 40112     // Zoom out vertical                                                       
     Zoom+Right                  Reaper 1012      // Zoom in horizontal                                      
     Zoom+Left                   Reaper 1011      // Zoom out horizontal         
+```
+
+## Global, GlobalModeDisplay
+The Global modifier is designed for use with MCU/X-Touch style surfaces with the GlobalView button. The original use-case was to switch AssociatedZones between the SelectedTrack type and the Track type. Example: in the X-Touch buttons zone, the Global modifier is assigned to GlobalView, and pressing Global+Send will put the X-Touch into the TrackSend zone type, whereas just pressing the Send button by itself would put you into the SelectedTrackSend zone. 
+
+The GlobalModeDisplay action will show an "SE" (meaning Selected) or "GL" for Global to indicate the state of the modifier on MCU and X-Touch surfaces.
+```
+    GlobalView                  Global
+    AssignmentDisplay           GlobalModeDisplay 
+
+    Send                        GoAssociatedZone SelectedTrackSend
+    Global+Send                 GoAssociatedZone TrackSend
+    Plugin                      GoAssociatedZone SelectedTrackFXMenu
+    Global+Plugin               GoAssociatedZone TrackFXMenu
+    Instrument                  GoAssociatedZone SelectedTrackReceive
+    Global+Instrument           GoAssociatedZone TrackReceive
 ```
 
 ## Toggle
