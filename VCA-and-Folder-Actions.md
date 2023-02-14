@@ -3,7 +3,7 @@
 * [[VCAModeActivated]]
 * [[VCAModeDeactivated]]
 * [[TrackToggleFolderSpill|VCA-and-Folder-Actions#tracktogglefolderspill-trackfolderparentdisplay]]
-* [[TrackFolderParentDisplayVCA-and-Folder-Actions#tracktogglefolderspill-trackfolderparentdisplay]]
+* [[TrackFolderParentDisplay|VCA-and-Folder-Actions#tracktogglefolderspill-trackfolderparentdisplay]]
 * [[FolderModeActivated]]
 * [[FolderModeDeactivated]]
 
