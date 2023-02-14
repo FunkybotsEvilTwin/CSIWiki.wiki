@@ -120,11 +120,15 @@
 * [[Undo|Project Actions#Undo]]
 * [[Redo|Project Actions#Redo]]
 
-### VCA
+### VCA and Folder
 * [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
 * [[TrackVCALeaderDisplay]]
 * [[VCAModeActivated]]
 * [[VCAModeDeactivated]]
+* [[FolderModeActivated]]
+* [[FolderModeDeactivated]]
+* [[TrackToggleFolderSpill]]
+* [[TrackFolderParentDisplay]]
 
 ### Automation
 * [[TrackAutoMode|Automation-Actions#trackautomode-trackautomodedisplay]]
@@ -151,10 +155,6 @@
 * [[MetronomeSecondaryVolumeDisplay]]
 * [[MetronomePrimaryVolume]]
 * [[MetronomeSecondaryVolume]]
-* [[FolderModeActivated]]
-* [[FolderModeDeactivated]]
-* [[TrackToggleFolderSpill]]
-* [[TrackFolderParentDisplay]]
 
 ### Modifiers
 * [[Shift|Modifiers#global-modifiers]]
