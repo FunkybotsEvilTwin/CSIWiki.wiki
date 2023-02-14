@@ -11,25 +11,30 @@ Example 1. I only want feedback on the first action (default behaviour - no addi
     SomeButton YetAnotherAction
 ```
 
-Example 2. I want feedback on the middle action only; so I use the new Feedback widget mode to specify which action gets it....
+Example 2. I want to disable feedback on an action...
+```
+    SomeButton SomeAction Feedback=No
+```
+
+Example 3. I want feedback on the middle action only; so I use the new Feedback widget mode to specify which action gets it....
 ```
     SomeButton SomeAction
-    SomeButton AnotherAction Feedback 
+    SomeButton AnotherAction Feedback=Yes 
     SomeButton YetAnotherAction
 ```
 
-Example 3. I want feedback on the last action only....
+Example 4. I want feedback on the last action only....
 ```
     SomeButton SomeAction
     SomeButton AnotherAction
-    SomeButton YetAnotherAction Feedback
+    SomeButton YetAnotherAction Feedback=Yes
 ```
 
-Example 4. Erroneous definition. In this case only the 3rd Action gets feedback.
+Example 5. Erroneous definition. In this case only the 3rd Action gets feedback.
 ```
     SomeButton SomeAction
-    SomeButton AnotherAction Feedback
-    SomeButton YetAnotherAction Feedback
+    SomeButton AnotherAction Feedback=Yes
+    SomeButton YetAnotherAction Feedback=Yes
 ```
 
 ### RingStyle (For Use With Encoders)
