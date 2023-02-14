@@ -440,7 +440,7 @@ Zone "Buttons"
 ZoneEnd
 ```
 
-MetronomePrimaryVolume and MetronomePrimaryVolumeDisplay are the actions to set the volume of the primary beat. MetronomeSecondaryVolume and MetronomeSecondaryVolumeDisplay are the actions to set the volume of the Secondary beat.
+**MetronomePrimaryVolume** and **MetronomePrimaryVolumeDisplay** are the actions to set the volume of the primary beat. **MetronomeSecondaryVolume** and **MetronomeSecondaryVolumeDisplay** are the actions to set the volume of the Secondary beat.
 ```
 Zone "Metronome"
     DisplayUpper1    FixedTextDisplay "Metro P"
