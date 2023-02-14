@@ -37,15 +37,4 @@ PC (64 bit) and Mac systems(Catalina or later, including Apple Silicon) are supp
   * [[Setting Up Your Phone or Tablet as an OSC Device in CSI ]]
   * [[How To: Creating a Touch OSC Template, .ost File, and Zone for Use in CSI]]
 * Examples
-  * [Examples that come with the beta download](https://stash.reaper.fm/v/44740/CSI%20Support%20Files.zip)
-  * [poetnprophet's Getting Started Video](https://youtu.be/T5IC-fuI0E8)
-  * [poetnprophet's Workflow Video](https://www.youtube.com/watch?v=CRU6hBRXnUQ)  
-  * [EpicSound's BCF 2000 Video](https://youtu.be/aFIC9A_MwY0)
-  * [Navelpluisje's BCF 2000 config files](https://navelpluisje.github.io/reapinger-bcf2000/)
-  * [UNdark's "CSI From Install to Understand" video](https://www.youtube.com/watch?v=mP75PTZuMPM)
-  * [UNdark's FX video](https://www.youtube.com/watch?v=dOyxuHGOuS4)
-  * [Another great UNdark FX video](https://www.youtube.com/watch?v=7Rt-iAnuP9o)
-  * [UNdark's latest install and configure video](https://www.youtube.com/watch?v=mP75PTZuMPM)
-  * [My configuration](https://github.com/malcolmgroves/reaper_csi)
-  * [Some config files courtesy siniarch](https://siniarch.wixsite.com/csiconfigfiles)
-  * [Recent Doc Changes](https://github.com/GeoffAWaddington/CSIWiki/wiki/_history)
+  * [CSI Support Files](https://stash.reaper.fm/v/44740/CSI%20Support%20Files.zip)
