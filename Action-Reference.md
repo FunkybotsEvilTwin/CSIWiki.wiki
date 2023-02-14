@@ -151,10 +151,10 @@
 * [[SpeakFXMenuName|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
 * [[SpeakTrackSendDestination|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
 * [[SpeakTrackReceiveSource|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
-* [[MetronomePrimaryVolumeDisplay]]
-* [[MetronomeSecondaryVolumeDisplay]]
-* [[MetronomePrimaryVolume]]
-* [[MetronomeSecondaryVolume]]
+* [[MetronomePrimaryVolumeDisplay|Other Actions#metronome-actions]]
+* [[MetronomeSecondaryVolumeDisplay|Other Actions#metronome-actions]]
+* [[MetronomePrimaryVolume|Other Actions#metronome-actions]]
+* [[MetronomeSecondaryVolume|Other Actions#metronome-actions]]
 
 ### Modifiers
 * [[Shift|Modifiers#global-modifiers]]
