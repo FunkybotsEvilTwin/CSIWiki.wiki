@@ -2,17 +2,19 @@
 * [[FixedTextDisplay|Other Actions#FixedTextDisplay]]
 * [[FixedRGBColorDisplay|Other Actions#FixedRGBColorDisplay]]
 * [[ClearAllSolo|Other Actions|ClearAllSolo]]
-* [[Broadcast|Broadcast and Receive]]
-* [[Receive|Broadcast and Receive]]
 * [[ToggleChannel|Other Actions#togglechannel]]
 * [[SendMIDIMessage|Other Actions#sendmidimessage]]
 * [[SendOSCMessage|Other Actions#sendoscmessage]]
-* [[SetXTouchDisplayColors|Other Actions#setxtouchdisplaycolors-restorextouchdisplaycolors]]
-* [[RestoreXTouchDisplayColors|Other Actions#setxtouchdisplaycolors-restorextouchdisplaycolors]]
+* [[SetXTouchDisplayColors|Other Actions#SetXTouchDisplayColors]]
+* [[RestoreXTouchDisplayColors|Other Actions#restorextouchdisplaycolors]]
 * [[Speak|Other Actions#speak]]
 * [[SpeakFXMenuName|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
 * [[SpeakTrackSendDestination|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
 * [[SpeakTrackReceiveSource|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
+* [[MetronomePrimaryVolumeDisplay|Other Actions#metronome-actions]]
+* [[MetronomeSecondaryVolumeDisplay|Other Actions#metronome-actions]]
+* [[MetronomePrimaryVolume|Other Actions#metronome-actions]]
+* [[MetronomeSecondaryVolume|Other Actions#metronome-actions]]
 
 ## NoAction
 The cunningly named NoAction action, does nothing. I'll just pause for a second while that sinks in. Now, contrary to what you might be thinking, this can be really useful. 
@@ -426,4 +428,53 @@ Zone "SelectedTrackSend"
 Zone "SelectedTrackReceive"
     RecArm     SpeakTrackReceiveSource
 ...
+```
+
+## Metronome Actions
+CSI has actions to control the volume of the Metronome's Primary beat, as well as the secondary beats, with display actions for each. This is useful if you wanted to create a "Metronome" SubZone to quickly set the volume of each from your Control surface.
+
+Example: if we wanted to have a Metronome SubZone that we could activate by pressing the F3 button on our surface, we could add this to our Buttons zone.
+```
+Zone "Buttons"
+     F3      GoSubZone "Metronome"
+ZoneEnd
+```
+
+MetronomePrimaryVolume and MetronomePrimaryVolumeDisplay are the actions to set the volume of the primary beat. MetronomeSecondaryVolume and MetronomeSecondaryVolumeDisplay are the actions to set the volume of the Secondary beat.
+```
+Zone "Metronome"
+    DisplayUpper1    FixedTextDisplay "Metro P"
+    DisplayLower1    MetronomePrimaryVolumeDisplay   "P" // "P"rimary
+    Fader1           MetronomePrimaryVolume
+
+    DisplayUpper2    FixedTextDisplay "Metro S"
+    DisplayLower2    MetronomeSecondaryVolumeDisplay "S" // "S"econdary
+    Fader2           MetronomeSecondaryVolume
+
+    DisplayUpper3     NoAction
+    DisplayLower3     NoAction
+    Fader3            NoAction
+
+    DisplayUpper4     NoAction
+    DisplayLower4     NoAction
+    Fader4            NoAction
+    
+    DisplayUpper5     NoAction
+    DisplayLower5     NoAction
+    Fader5            NoAction
+
+    DisplayUpper6     NoAction
+    DisplayLower6     NoAction
+    Fader6            NoAction
+
+    DisplayUpper7     NoAction
+    DisplayLower7     NoAction
+    Fader8            NoAction
+
+    DisplayUpper8     NoAction
+    DisplayLower8     NoAction
+    Fader8            NoAction    
+    
+    F3               LeaveSubZone
+ZoneEnd
 ```
