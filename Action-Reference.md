@@ -47,7 +47,7 @@
 * [[TrackPanWidthPercent]]
 * [[TrackPanLPercent]]
 * [[TrackPanRPercent]]
-* [[TrackRecordInputDisplay]]
+* [[TrackRecordInputDisplay|Track-Actions#trackrecordinputdisplay]]
 
 ### Track Sends
 * [[TrackSendVolume|Send-Zones#send-actions]]
