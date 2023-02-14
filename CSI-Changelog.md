@@ -291,36 +291,39 @@ CSI now OSARA speaks modifier latching and unlatching -- e.g., it will speak "Sh
 # December 13th, 2022
 
 ## Changes to Feedback behavior and Widget Mode
-CSI now ignores feedback for Reaper Actions that do not properly report their status in the Action List (these are actions that do not show "on" or "off" in the Reaper action list). The Feedback [[Widget Mode|Widget Modes]] behavior was now changed as a result, so that you no longer have to enter "Feedback=No" to disable feedback in those instances.
+CSI will automatically attempt to display feedback for a single action, or display the feedback for the first action in a CSI macro action (i.e. one button assigned to trigger more than action). There may be use-cases where you want to disable feedback (example: you have a button that's constantly lit because the action does not report a toggle state), or where you want CSI to report the feedback state of anything other than the first action in a macro list.
 
-CSI will default to only providing feedback for the first action in a CSI macro action (i.e. one button assigned to trigger more than action). If you want to report the feedback state of anything other than the first action in a macro list, you simply add the word "Feedback" to the end of the action you want to provide the feedback. There can only be one of these for each CSI macro action or the last in the list will be used.
+Example 1. I've got a single action assigned to a widget, but want to disable feedback on an action...
+```
+    SomeButton SomeAction Feedback=No
+```
 
-Example 1. I only want feedback on the first action (default behaviour - no additional syntax required)....
+Example 2. I only want feedback on the first action (default behaviour - no additional syntax required)....
 ```
     SomeButton SomeAction
     SomeButton AnotherAction
     SomeButton YetAnotherAction
 ```
 
-Example 2. I want feedback on the middle action only; so I use the new Feedback widget mode to specify which action gets it....
+Example 3. I want feedback on the middle action only; so I use the new Feedback widget mode to specify which action gets it....
 ```
     SomeButton SomeAction
-    SomeButton AnotherAction Feedback 
+    SomeButton AnotherAction Feedback=Yes 
     SomeButton YetAnotherAction
 ```
 
-Example 3. I want feedback on the last action only....
+Example 4. I want feedback on the last action only....
 ```
     SomeButton SomeAction
     SomeButton AnotherAction
-    SomeButton YetAnotherAction Feedback
+    SomeButton YetAnotherAction Feedback=Yes
 ```
 
-Example 4. Erroneous definition. In this case only the 3rd Action gets feedback.
+Example 5. Erroneous definition. In this case only the 3rd Action gets feedback.
 ```
     SomeButton SomeAction
-    SomeButton AnotherAction Feedback
-    SomeButton YetAnotherAction Feedback
+    SomeButton AnotherAction Feedback=Yes
+    SomeButton YetAnotherAction Feedback=Yes
 ```
 
 ## Fixes for Extraneous Messages Being Sent / Flickering
