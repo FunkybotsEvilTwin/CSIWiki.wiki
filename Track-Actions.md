@@ -32,6 +32,12 @@ The following CSI actions are available for controlling Reaper's track controls.
 * [[TrackOutputMeter|Track-Actions#trackoutputmeter]]
 * [[TrackOutputMeterAverageLR|Track-Actions#trackoutputmeteraveragelr]]
 * [[TrackOutputMeterMaxPeakLR|Track-Actions#trackoutputmetermaxpeaklr]]
+* [[TrackVolumeDB]]
+* [[TrackPanPercent]]
+* [[TrackPanWidthPercent]]
+* [[TrackPanLPercent]]
+* [[TrackPanRPercent]]
+* [[TrackRecordInputDisplay|Track-Actions#trackrecordinputdisplay]]
 
 ## TrackVolume, TrackVolumeDisplay
 TrackVolume is the most commonly used CSI action for controlling TrackVolume. Use this for surfaces with motorized faders or encoders. TrackVolumeDisplay will display the fader volume on your surface. The example shown below shows the syntax for TrackVolumeDisplay could be used with touch sensitive faders to only show the track volume when touching the faders (you could show the Pan level in that display the rest of the time).  
@@ -243,5 +249,13 @@ Use this action if your surface has a single column LED for metering and you wan
 ```
 Zone "Track"
      VUMeter|      TrackOutputMeterMaxPeakLR
+ZoneEnd
+```
+
+## TrackRecordInputDisplay
+The TrackRecordInputDisplay option is meant to show you which input a given channel in a track or selected track zone is set to. Examples: Mno 1 = Mono 1, 1+2 = Stereo inputs 1 and 2, MD All = MIDI All, etc.
+```
+Zone "Track"
+    Option+DisplayLower|     TrackRecordInputDisplay    
 ZoneEnd
 ```
