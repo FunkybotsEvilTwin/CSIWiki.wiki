@@ -436,6 +436,10 @@ CSI has actions to control the volume of the Metronome's Primary beat, as well a
 Example: if we wanted to have a Metronome SubZone that we could activate by pressing the F3 button on our surface, we could add this to our Buttons zone.
 ```
 Zone "Buttons"
+    SubZones
+       "Metronome"
+    SubZonesEnd
+
      F3      GoSubZone "Metronome"
 ZoneEnd
 ```
