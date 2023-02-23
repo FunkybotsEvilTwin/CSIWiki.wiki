@@ -14,9 +14,9 @@ There are two types of Send Zones in CSI:
 ## Send Mapping and Unmapping Actions
 Depending on the type of send zone you are creating, you will need to create a CSI action to map the sends. 
 
-**SelectedTrackSend** uses the CSI action **GoSelectedTrackSend** for mapping. 
+**SelectedTrackSend** uses the CSI action **GoAssociatedZone SelectedTrackSend** for mapping. 
 
-**TrackSend** uses the CSI action **GoTrackSend** for mapping.
+**TrackSend** uses the CSI action **GoAssociatedZone TrackSend** for mapping.
 
 Unmapping is a simple as triggering the action a second time or using the GoHome action (which is more of a brute force approach). 
 
@@ -24,7 +24,8 @@ Unmapping is a simple as triggering the action a second time or using the GoHome
 You can activate the send map one of three ways. First, you can assign the mapping action above to a button like this...
 ```
 Zone "Buttons"
-      Send     GoSelectedTrackSend
+      Send            GoAssociatedZone SelectedTrackSend
+      Global+Send     GoAssociatedZone TrackSend
 ZoneEnd
 ```
 
