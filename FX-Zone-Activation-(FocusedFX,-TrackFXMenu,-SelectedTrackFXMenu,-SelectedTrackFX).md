@@ -3,11 +3,11 @@ Once you’ve created some fx.zon files, the next step is determining how you wa
 
 * **FocusedFX:** Opening the GUI in Reaper will cause the plugin to map on your surface. This mode is enabled by default. **Mapping action: ToggleEnableFocusedFXMapping**
 
-* **TrackFXMenu:** You select the plugin you want to activate from a menu on your control surface. TrackFXMenu splays the FX slots out vertically, so imagine an 8-fader surface with displays showing FX Slot 1 on Track 1, FX Slot 1 on Track 2, FX Slot 1 on Track 3, etc. You change FX slots by banking vertically. **Mapping action: GoTrackFXMenu** to activate the zone, **GoFXSlot** to activate the FX mapping.
+* **TrackFXMenu:** You select the plugin you want to activate from a menu on your control surface. TrackFXMenu splays the FX slots out vertically, so imagine an 8-fader surface with displays showing FX Slot 1 on Track 1, FX Slot 1 on Track 2, FX Slot 1 on Track 3, etc. You change FX slots by banking vertically. **Mapping action: GoAssociatedZone TrackFXMenu** to activate the zone, **GoFXSlot** to activate the FX mapping.
 
-* **SelectedTrackFXMenu:** Like TrackFXMenu, you select the plugin you want to activate from a menu on your control surface. SelectedTrackFXMenu splays the FX slots of the selected track horizontally. Here, imagine an 8-fader surface with displays. You've got track 3 selected in Reaper. SelectedTrackFXMenu will show FX Slot 1 on Track 3, FX Slot 2 on Track 3, FX Slot 3 on Track 3, etc. spread out across the 8 channels on your surface. If you have more FX on the selected track than you have control surface channels for, you can change FX slots by banking horizontally. **Mapping action: GoSelectedTrackFXMenu** to activate the zone, **GoFXSlot** to activate the FX mapping.
+* **SelectedTrackFXMenu:** Like TrackFXMenu, you select the plugin you want to activate from a menu on your control surface. SelectedTrackFXMenu splays the FX slots of the selected track horizontally. Here, imagine an 8-fader surface with displays. You've got track 3 selected in Reaper. SelectedTrackFXMenu will show FX Slot 1 on Track 3, FX Slot 2 on Track 3, FX Slot 3 on Track 3, etc. spread out across the 8 channels on your surface. If you have more FX on the selected track than you have control surface channels for, you can change FX slots by banking horizontally. **Mapping action: GoAssociatedZone SelectedTrackFXMenu** to activate the zone, **GoFXSlot** to activate the FX mapping.
 
-* **SelectedTrackFX:** When this mode is enabled, any fx.zon's on the selected track will become active. This means multiple FX can be mapped at the same time. This is particularly handy for control surfaces with pre-defined layouts like the Softube Console One - or someone seeking to replicate a similar workflow. With this mode, because multiple FX can be activated at once (example: an EQ and a compressor), users would have to be careful when mapping their fx.zon files as to avoid conflicts. **Mapping action: GoSelectedTrackFX**
+* **SelectedTrackFX:** When this mode is enabled, any fx.zon's on the selected track will become active. This means multiple FX can be mapped at the same time. This is particularly handy for control surfaces with pre-defined layouts like the Softube Console One - or someone seeking to replicate a similar workflow. With this mode, because multiple FX can be activated at once (example: an EQ and a compressor), users would have to be careful when mapping their fx.zon files as to avoid conflicts. **Mapping action: GoAssociatedZone SelectedTrackFX**
 
 **Tip:** You can use different FX activation methods on the same surface and use the various mapping actions to dictate which method is activate at any given time. Example: you can have a TrackFXMenu and a SelectedTrackFXMenu that you use a button to switch between, while also having another button toggling FocusedFXMapping as needed.
 
@@ -75,10 +75,10 @@ Zone Home
 ZoneEnd
 ```
 
-Next, you would need to include the GoTrackFXMenu action in your Buttons.zon as shown below. GoTrackFXMenu acts as a toggle, so pressing it once will activate the TrackFXMenu zone and a second press will exit that zone. Additionally, if you're using a surface+widget that supports feedback, a light will appear when this zone is active.
+Next, you would need to include the GoAssociatedZone TrackFXMenu action in your Buttons.zon as shown below. GoAssociatedZone TrackFXMenu acts as a toggle, so pressing it once will activate the TrackFXMenu zone and a second press will exit that zone. Additionally, if you're using a surface+widget that supports feedback, a light will appear when this zone is active.
 ```
 Zone "Buttons"
-    Busses                      GoTrackFXMenu
+    Busses                      GoAssociatedZone TrackFXMenu
 ZoneEnd
 ```
 
@@ -135,10 +135,10 @@ Zone Home
 ZoneEnd
 ```
 
-Next, you would need to include the GoSelectedTrackFXMenu action in your Buttons.zon as shown below. GoSelectedTrackFXMenu acts as a toggle, so pressing it once will activate the SelectedTrackFXMenu zone and a second press will exit that zone. Additionally, if you're using a surface+widget that supports feedback, a light will appear when this zone is active.
+Next, you would need to include the GoAssociatedZone SelectedTrackFXMenu action in your Buttons.zon as shown below. GoAssociatedZone SelectedTrackFXMenu acts as a toggle, so pressing it once will activate the SelectedTrackFXMenu zone and a second press will exit that zone. Additionally, if you're using a surface+widget that supports feedback, a light will appear when this zone is active.
 ```
 Zone "Buttons"
-    AudioTracks                 GoSelectedTrackFXMenu
+    AudioTracks                 GoAssociatedZone SelectedTrackFXMenu
 ZoneEnd
 ```
 
@@ -158,12 +158,12 @@ ZoneEnd
 ## SelectedTrackFX
 SelectedTrackFX is designed to automatically call up any FX.zon's simply by selecting a track in Reaper. This is especially useful for surface's like Softube's Console One or any other surface where you always want one or more track FX mapped to specifics widgets on your hardware. The key to making this approach work is pre-planning because you want to avoid the types of conflicts that could occur if you have two or more FX on the selected channel mapped to the same widget on your control surface. But if you're using a Channel Strip plugin on every channel and want specific EQ or compressor settings to automatically map to your control surface, this may be the approach for you.
 
-You have one of two options for activating SelectedTrackFX: 1) assigning GoSelectedTrackFX to a button, or 2) assigning GoSelectedTrackFX to automatically map on Track Selection. I'll show both methods below.
+You have one of two options for activating SelectedTrackFX: 1) assigning GoAssociatedZone SelectedTrackFX to a button, or 2) assigning GoAssociatedZone SelectedTrackFX to automatically map on Track Selection. I'll show both methods below.
 
 Mapping SelectedTrackFX to a button is as simple as:
 ```
 Zone "Buttons"
-     F1     GoSelectedTrackFX
+     F1     GoAssociatedZone SelectedTrackFX
 ZoneEnd
 ```
 
@@ -171,8 +171,7 @@ If you'd prefer to have that automatically occur whenever you select a track in 
 ```
 Zone "Home"
 OnInitialization        ToggleEnableFocusedFXMapping 
-OnTrackSelection 	GoSelectedTrack
-OnTrackSelection 	GoSelectedTrackFX
+OnTrackSelection 	GoAssociatedZone SelectedTrackFX
         AssociatedZones
            "SelectedTrack"
         AssociatedZonesEnd
@@ -233,8 +232,8 @@ Now that you've got your fx.zon activated, what is the right way unmap/deactivat
 
 * **FocusedFX:** Simply unfocus the FX in question in Reaper. Note: if you unfocus an FX then refocus the same FX, CSI may not pick it up the second time. You may need to focus another FX first.
 
-* **TrackFXMenu:** Unmapping actions are either **GoTrackFXMenu** or **GoHome** depending on whether you are trying to return to the FX menu or trying to return to the Home zone.
+* **TrackFXMenu:** Unmapping actions are either **GoAssociatedZone TrackFXMenu** or **GoHome** depending on whether you are trying to return to the FX menu or trying to return to the Home zone.
 
-* **SelectedTrackFXMenu:** Unmapping actions are either **GoSelectedTrackFXMenu** or **GoHome** depending on whether you are trying to return to the FX menu or trying to return to the Home zone.
+* **SelectedTrackFXMenu:** Unmapping actions are either **GoAssociatedZone SelectedTrackFXMenu** or **GoHome** depending on whether you are trying to return to the FX menu or trying to return to the Home zone.
 
 * **SelectedTrackFX:** Select another track or deselect the track. 
