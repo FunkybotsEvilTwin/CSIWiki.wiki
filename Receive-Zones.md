@@ -27,8 +27,8 @@ Unmapping is a simple as triggering the action a second time or using the GoHome
 You can activate the Receive map one of three ways. First, you can assign the mapping action above to a button like this...
 ```
 Zone "Buttons"
-      Receive            GoAssociatedZone SelectedTrackReceive
-      Global+Receive     GoAssociatedZone TrackReceive
+      Instrument            GoAssociatedZone SelectedTrackReceive
+      Global+Instrument     GoAssociatedZone TrackReceive
 ZoneEnd
 ```
 
