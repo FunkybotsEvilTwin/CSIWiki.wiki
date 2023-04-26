@@ -1,4 +1,4 @@
-# CSI 3.0 Changes - As of February 5, 2023
+# CSI 3.0 Changes - As of April 12, 2023
 CSI version 3 is still in an experimental state, but I'm documenting the current-state of features and changes here.
 
 The biggest changes with CSI version 3 have to do with FX mapping including: automatic FX mapping and zone creation, TCP FX mapping, MasterFX mapping, JS FX mapping improvements, and shared FX Zone Folders.
@@ -251,6 +251,47 @@ And here's the full list of supported Bank zones/types...
     Bank SelectedTrackFXMenu
     Bank MasterTrackFXMenu
 ```
+
+## New SelectedTracks Associated Zone Type
+
+```
+Zone "SelectedTracks"
+    DisplayUpper|               TrackNameDisplay { Track }
+    Touch+DisplayLower|         TrackVolumeDisplay
+    DisplayLower|               TrackPanAutoLeftDisplay
+    Shift+DisplayLower|         TrackAutoModeDisplay
+    Toggle+DisplayLower|        TrackPanAutoRightDisplay
+    Alt+DisplayLower|           TrackInputMonitorDisplay
+    Control+DisplayLower|       TrackRecordInputDisplay
+    VUMeter|                    TrackOutputMeterMaxPeakLR
+    Fader|                      TrackVolume 
+    Flip+Fader|                 TrackPan 
+    Rotary|                     TrackPanAutoLeft RingStyle=Dot
+    Toggle+Rotary|              TrackPanAutoRight RingStyle=Dot
+    RotaryPush|                 ToggleChannel
+    Shift+RotaryPush|           TrackPan [ 0.5 ]
+    Option+RotaryPush|          TrackPanWidth [ 1.0 ]
+    Alt+RotaryPush|             CycleTrackInputMonitor
+    RecordArm|                  TrackRecordArm
+    Shift+RecordArm|            CycleTrackAutoMode
+    Solo|                       TrackSolo
+    Mute|                       TrackMute
+    Option+Select|              TrackInvertPolarity    
+
+    BankLeft                    Bank SelectedTracks -8
+    BankRight                   Bank SelectedTracks 8
+    ChannelLeft                 Bank SelectedTracks -1
+    ChannelRight                Bank SelectedTracks 1
+ZoneEnd
+```
+
+Here's the Buttons.zon showing how to activate the SelectedTracks.zon:
+```
+Zone "Buttons"
+
+
+```
+
 
 ## MasterFXTrackMenu and FocusedFX for MasterTrackFX
 CSI now has a MasterTrackFXMenu zone and FocusedFX mapping for Master Track fx. Note: monitor fx are still not supported at this time.
