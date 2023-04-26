@@ -253,7 +253,7 @@ And here's the full list of supported Bank zones/types...
 ```
 
 ## New SelectedTracks Associated Zone Type
-
+A SelectedTracks zone type was added to have surface visibility follow the track selection in Reaper. As the track selection changes in Reaper, the surface visibility will follow. This is particularly handy when combined with scripts to select tracks by name for example.
 ```
 Zone "SelectedTracks"
     DisplayUpper|               TrackNameDisplay { Track }
@@ -288,8 +288,36 @@ ZoneEnd
 Here's the Buttons.zon showing how to activate the SelectedTracks.zon:
 ```
 Zone "Buttons"
+    EQ                          GoAssociatedZone SelectedTracks 
+    Global+EQ                   GoAssociatedZone Folder
+ZoneEnd
+```
 
-
+And the Home.zon showing the SelectedTracks as an AssociatedZone:
+```
+Zone Home
+    OnInitialization ToggleEnableFocusedFX
+    OnInitialization ToggleEnableFocusedFXMapping
+    IncludedZones
+       Buttons
+       Track
+       MasterTrack
+    IncludedZonesEnd
+    AssociatedZones
+       SelectedTracks
+       SelectedTrackSend
+       SelectedTrackReceive
+       SelectedTrackFXMenu
+       MasterTrackFXMenu
+       TrackSend
+       TrackReceive
+       TrackFXMenu
+       VCA
+       Folder
+       SelectedTrackTCPFX
+       SelectedTrackTCPFXTemplate
+    AssociatedZonesEnd
+ZoneEnd
 ```
 
 
