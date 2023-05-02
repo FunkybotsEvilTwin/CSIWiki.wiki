@@ -69,7 +69,8 @@ At some point in the future, the track becomes unmuted (either by pressing the b
 * [[FB_QConLiteDisplayLowerMid|Feedback-Processors#qcon-lite-displays]]
 * [[FB_QConLiteDisplayLower|Feedback-Processors#qcon-lite-displays]]
 * [[FB_QConProXMasterVUMeter|Feedback-Processors#FB_QConProXMasterVUMeter]] 
-* [[FB_XTouchDisplayUpper|Feedback-Processors#fb_xtouchdisplayupper]]
+* [[FB_XTouchDisplayUpper|Feedback-Processors#fb_xtouchdisplayupper-fb_xtouchxtdisplayupper]]
+* [[FB_XTouchXTDisplayUpper|Feedback-Processors#fb_xtouchdisplayupper-fb_xtouchxtdisplayupper]]
 
 *Used for OSC devices.
 
@@ -708,7 +709,7 @@ MasterTRackNavigator
 ZoneEnd
 ```` 
 
-## FB_XTouchDisplayUpper
+## FB_XTouchDisplayUpper, FB_XTouchXTDisplayUpper
 FB_XTouchDisplayUpper is used for controlling colors on the displays for the X-Touch Universal and X-Touch Extender controllers. **This feedback processor should exist in the UpperDisplay1 widget only and will control the colors for all 8 displays on the unit.** The remaining displays should be FB_MCUDisplayUpper as shown in the example below. Note: the same is applicable to X-Touch Extenders. You'll also note: there is no FB_XTouchDisplayLower; use FB_MCUDisplayLower for those displays.
 ```
 Widget DisplayUpper1
@@ -741,6 +742,41 @@ WidgetEnd
 
 Widget DisplayUpper8
 	FB_MCUDisplayUpper 7
+WidgetEnd
+```
+
+For an X-Touch Extender (XT), there's a similar corresponding widget called FB_XTouchXDisplayUpper. You'd only use this for the first DisplayUpper widget and then use FB_MCUXTDisplayUpper for the others as shown below.
+```
+Widget DisplayUpper1
+	FB_XTouchXTDisplayUpper 0
+WidgetEnd
+
+Widget DisplayUpper2
+	FB_MCUXTDisplayUpper 1
+WidgetEnd
+
+Widget DisplayUpper3
+	FB_MCUXTDisplayUpper 2
+WidgetEnd
+
+Widget DisplayUpper4
+	FB_MCUXTDisplayUpper 3
+WidgetEnd
+
+Widget DisplayUpper5
+	FB_MCUXTDisplayUpper 4
+WidgetEnd
+
+Widget DisplayUpper6
+	FB_MCUXTDisplayUpper 5
+WidgetEnd
+
+Widget DisplayUpper7
+	FB_MCUXTDisplayUpper 6
+WidgetEnd
+
+Widget DisplayUpper8
+	FB_MCUXTDisplayUpper 7
 WidgetEnd
 ```
 
