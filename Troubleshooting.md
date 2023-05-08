@@ -65,6 +65,8 @@ If you're seeing strange behavior with button lights, like blinking lights, or l
 ## Other Troubleshooting Tips
 Some additional troubleshooting tips...
 
+* **Unplug it, then plug it back in:** Seriously. Units freeze up and/or misbehave. If you can't get your device working and are scratching your head, don't forget about this basic first step of troubleshooting. Even if the surface otherwise seems like it's working, there's no harm in taking 30 seconds to try this step and may out solve your problem!
+
 * **Simplify:** if you have a problem where a feature in a .zon is not working as expected, try eliminating everything else, and see if the feature or .zon file works by itself. If yes, then start slowly adding things back until it stops working. That should help narrow down where the problem is. 
 
 * **Start from scratch with a portable install.** Reaper has a "Portable Installation" option that allows you to install Reaper into another folder. You can try setting up CSI from scratch with a portable install to see if that solves your problem. If yes, the issue could be in your User Plugins folder, or with some Reaper setting.
