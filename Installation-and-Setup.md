@@ -10,7 +10,7 @@ Linux is not supported, though CSI is open source and someone with the know-how 
 ## Download CSI
 You can find the most recent version of CSI here: [download CSI v3.](https://github.com/GeoffAWaddington/CSI_Install)
 
-Surface files can be found here (the number of surfaces will be updated over time): [download CSI Support Files.](https://stash.reaper.fm/v/44740/CSI%20Support%20Files.zip)
+The support files with surfaces are included in the .zip.
 
 ## CSI Installation
 1. Find the Reaper resource path by running the Reaper Action: Show REAPER resource path in finder (or Windows equivalent). This is important as the folder may be different between different installs, Portable installs, etc.
@@ -24,7 +24,7 @@ Surface files can be found here (the number of surfaces will be updated over tim
 The first time you install CSI, you will need to additionally add a CSI folder to your Reaper Resource path, along with Surface and Zone subfolders. Surface and Zone folders will be provided for some common control surfaces to help get you up and running quickly.
 
 1. In File Explorer (Windows) or Finder (Mac) open your Reaper Resource Path
-2. Open the CSI Support zip file you [[downloaded| https://stash.reaper.fm/v/44740/CSI%20Support%20Files.zip]]
+2. Open the CSI installation zip file you [[downloaded| https://github.com/GeoffAWaddington/CSI_Install]]
 3. Copy over the CSI folder from the .zip file directly into your Reaper Resource path. The file structure should look like the one shown in the image below. 
 ![CSI Folder Structure](https://i.imgur.com/4lyVisr.png)
 
