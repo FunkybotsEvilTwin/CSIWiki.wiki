@@ -8,7 +8,7 @@ CSI version 2.0 requires Reaper version 6.28 or later. **Troubleshooting note:**
 Linux is not supported, though CSI is open source and someone with the know-how would be welcome to attempt a Linux port. 
 
 ## Download CSI
-You can find the most recent version of CSI here: [download CSI v3.](https://stash.reaper.fm/v/46797/CSI%20v3_0.zip)
+You can find the most recent version of CSI here: [download CSI v3.](https://github.com/GeoffAWaddington/CSI_Install)
 
 Surface files can be found here (the number of surfaces will be updated over time): [download CSI Support Files.](https://stash.reaper.fm/v/44740/CSI%20Support%20Files.zip)
 
