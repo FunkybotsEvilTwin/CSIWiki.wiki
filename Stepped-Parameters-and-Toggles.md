@@ -1,4 +1,4 @@
-This page will cover manually mapping toggles and stepped parameters to buttons. Visit the [[Encoders|Message-Generators#encoders]] page for details on how to map stepped parameters to an endless rotary encoder.
+This page will cover manually mapping toggles and stepped parameters to buttons. Visit the [[Encoders|Message-Generators#encoders]] section of the Message Generators page for additional details on how to map stepped parameters to an endless rotary encoder.
 
 Before you go further however, it's important you also be aware of [[ZoneStepSize files|FX-and-Instrument-Mapping#zonestepsizes-and-stp-files]] because they may negate the need for the manual effort required to manually define step sizes.
 
