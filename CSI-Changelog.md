@@ -1,3 +1,33 @@
+# 3.0.4 -- May 26, 2023
+
+## Fix for Hardware Sends Breaking SelectedTrackSend and TrackSend Zones
+Adding a hardware output on a track in Reaper no longer breaks sends on that track.
+
+# 3.0.3 -- June 1, 2023
+
+## New Action -- ClearSelectedTrackFX
+ClearSelectedTrackFX deactivates the Selected Track FX Zones and zeros all Widgets.
+
+## New Action -- ClearFocusedFXParam
+ClearFocusedFXParam deactivates the Focused FX Param Zone and zeros all Widgets.
+
+## New Action -- ClearFocusedFX
+ClearFocusedFX deactivates the Focused FX Zone and zeros all Widgets. For a good discussion of usage, please see this post from MT4U https://forum.cockos.com/showpost.php?p=2681234&postcount=22727
+
+## Fix for slamming faders
+Faders no longer zero when switching Zones. This means there should be no more Fader "slamming".
+
+## New Action -- ClearFXSlot
+ClearFXSlot deactivates the currently mapped FX slot. Very handy if you have an 8-channel surface like an MCU, X-Touch etc., that you use to map FX using FXMenu and want to return to the menu.
+
+Typical usage:
+```
+Zone "VST: UAD Harrison 32C (Universal Audio, Inc.)" "Har32C"
+
+	Plugin      		ClearFXSlot
+```
+When you press Plugin you will be returned to the FXMenu.
+
 # CSI 3.0 Changes - As of April 12, 2023
 CSI version 3 is still in an experimental state, but I'm documenting the current-state of features and changes here.
 
