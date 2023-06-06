@@ -114,6 +114,10 @@
 * [[PageNameDisplay|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[ToggleSynchPageBanking|Navigation Actions#togglesynchpagebanking]]
 * [[ToggleScrollLink|Navigation Actions#togglescrolllink]]
+* [[ClearFXSlot|Navigation Actions#ClearFXSlot]]
+* [[ClearFocusedFX|Navigation Actions#ClearFocusedFX]]
+* [[ClearFocusedFXParam|Navigation Actions#ClearFocusedFXParam]]
+* [[ClearSelectedTrackFX|Navigation Actions#ClearSelectedTrackFX]]
 
 ### Project Actions
 * [[SaveProject|Project Actions#SaveProject]]
