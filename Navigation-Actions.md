@@ -9,6 +9,11 @@
 * [[PageNameDisplay|Navigation Actions#gopage-nextpage-pagenamedisplay]]
 * [[ToggleSynchPageBanking|Navigation Actions#togglesynchpagebanking]]
 * [[ToggleScrollLink|Navigation Actions#togglescrolllink]]
+* [[ClearFXSlot|Navigation Actions#ClearFXSlot]]
+* [[ClearFocusedFX|Navigation Actions#ClearFocusedFX]]
+* [[ClearFocusedFXParam|Navigation Actions#ClearFocusedFXParam]]
+* [[ClearSelectedTrackFX|Navigation Actions#ClearSelectedTrackFX]]
+
 
 ## Bank
 Use the Bank action followed by the zone name and the number of channels you'd like to bank the surface by to navigate your hardware. It's common to place the Bank action for a track.zon and selectedtrack.zon in your "Buttons" zone, then have the bank actions for FXMenus, Sends, and Receives in their respective zone files. 
@@ -239,5 +244,23 @@ Zone "Home"
      		"TrackReceive"	
      	AssociatedZonesEnd
 		
+ZoneEnd
+```
+
+## ClearFXSlot
+ClearFXSlot deactivates the currently mapped FX slot. Very handy if you have an 8-channel surface like an MCU, X-Touch etc., that you use to map FX using FXMenu and want to return to the menu.
+
+Typical usage:
+```
+Zone "VST: UAD Harrison 32C (Universal Audio, Inc.)" "Har32C"
+
+	Plugin      		ClearFXSlot
+```
+When you press Plugin you will be returned to the FXMenu. 
+
+If you would like this included in Auto-Generated FX Zones, you can also add this to your FXEpilogue.zon 
+```
+Zone FXEpilogue
+     Plugin              ClearFXSlot
 ZoneEnd
 ```
