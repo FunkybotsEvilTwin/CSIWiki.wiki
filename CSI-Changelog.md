@@ -1,3 +1,8 @@
+# 3.0.5 -- June 7, 2023
+
+## Redesigned X Touch Color Handling
+This should eliminate those little low Track count gotchas. The default is white, as per the X Touch native default. When a fixed colour or colours are set for the Track Zone, [RestoreXTouchDisplayColors](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/Other-Actions#restorextouchdisplaycolors) now works properly.
+
 # 3.0.4 -- May 26, 2023
 
 ## Fix for Hardware Sends Breaking SelectedTrackSend and TrackSend Zones
