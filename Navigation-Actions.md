@@ -264,3 +264,30 @@ Zone FXEpilogue
      Plugin              ClearFXSlot
 ZoneEnd
 ```
+
+## ClearFocusedFX
+Use the ClearFocusedFX action if you're using FocusedFX and find that after unfocusing the FX, that your prior zone is not returning. Example: you're calling up FocusedFX from a Track zone, and after unfocusing the FX, you expect the track zone to return. You would use the ClearFocusedFX action to let CSI know that you're no longer in a FocusedFX state and restore the Track.zon.
+```
+Zone "Buttons"
+     Alt+Plugin     ClearFocusedFX
+ZoneEnd
+```
+
+## ClearFocusedFXParam
+If you're calling a separate FocusedFXParam zone and want to clear it and return to the prior zone, you'd use the ClearFocusedFXParam action.
+```
+Zone "FocusedFXParam"
+     Fader1                             FocusedFXParam
+     DisplayUpper1                      FocusedFXParamNameDisplay
+     DisplayLower1                      FocusedFXParamValueDisplay
+     F1                                 ClearFocusedFXParam
+ZoneEnd
+```
+
+## ClearSelectedTrackFX
+If you're using a SelectedTrackFX setup, and need to clear that zone(s) and return to the prior setup, you would use the ClearSelectedTrackFX action.
+```
+Zone "Buttons"
+     F8       ClearSelectedTrackFX
+ZoneEnd
+```
