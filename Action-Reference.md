@@ -101,6 +101,7 @@
 * [[TCPFXParamNameDisplay|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
 * [[TCPFXParamValueDisplay|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
 * [[JSFXParam|FX Parameter Mapping Actions#jsfxparam]] 
+* [[RemapAutoZone|FX Parameter Mapping Actions#remapautozone]]
 
 ### Navigation
 * [[Bank|Navigation Actions#bank]]
