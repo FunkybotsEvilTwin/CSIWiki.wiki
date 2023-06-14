@@ -394,6 +394,6 @@ Click to select an item.
 
 Press the Edit button to edit the display text.
 
-To reorder the item you can press the U and D buttons. You can also drag outside the list box to reorder -- you cannot drag inside the list box due to some list box limitations. If you are on a Mac, you can also use the keyboard left/right arrow keys.
+To reorder the item you can press the U [up] and D [down] buttons. With a row selected, you can also drag outside the list box to reorder -- you cannot drag inside the list box due to some list box limitations. If you are on a Mac, you can also use the keyboard left/right arrow keys (currently, this doesn't appear to work on PC).
 
 Press Save to apply the changes.
