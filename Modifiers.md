@@ -18,7 +18,7 @@ The full list of available modifiers is:
 * [[Toggle|Other Actions#togglechannel]]
 * [[Increase|Modifiers#increase-decrease]]
 * [[Decrease|Modifiers#increase-decrease]]
-* [[ClearAllModifiers|Modifiers#clearallmodifiers]]
+* [[ClearModifiers|Modifiers#clearmodifiers]]
 
 
 ## Global Modifiers
@@ -267,8 +267,8 @@ Zone "Buttons"
 ZoneEnd
 ```
 
-## ClearAllModifiers
-ClearAllModifiers is useful for having a single action that will clear/unlatch any and all modifiers currently active in CSI.
+## ClearModifiers
+ClearModifiers is useful for having a single action that will clear/unlatch any and all modifiers currently active in CSI.
 ```
-    Shift+Cancel            ClearAllModifiers
+    Shift+Cancel            ClearModifiers
 ```
