@@ -5,7 +5,7 @@
 * [[ToggleChannel|Other Actions#togglechannel]]
 * [[SendMIDIMessage|Other Actions#sendmidimessage]]
 * [[SendOSCMessage|Other Actions#sendoscmessage]]
-* [[SetXTouchDisplayColors|Other Actions#SetXTouchDisplayColors]]
+* [[SetXTouchDisplayColors|Other Actions#setxtouchdisplaycolors]]
 * [[RestoreXTouchDisplayColors|Other Actions#restorextouchdisplaycolors]]
 * [[Speak|Other Actions#speak]]
 * [[SpeakFXMenuName|Other Actions#speakfxmenuname-speaktracksenddestination-speaktrackreceivesource]]
