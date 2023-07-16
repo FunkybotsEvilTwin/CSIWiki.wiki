@@ -173,3 +173,72 @@ Thanks to MT4U for this one! Imagine you've got a Reaper Action assigned to a bu
 ```
      InvertFB+Drop          Reaper 41665 Feedback=Yes   //Show/hide children of selected tracks
 ```
+
+## Using a CSI Surface To Control MIDI CC's (Expression, Channel Aftertouch, and more)
+This tip comes from the prolific Mixmonkey. Let's say you want to use your surface (X-Touch for example) to send MIDI CC's to a certain track or plugin using CSI. You can do that by creating an fx zone file for the ReaControlMIDI plugin.
+
+1. Add the ReaControlMIDI plugin to a track in your project
+2. Assign the CC's or MIDI controls you want to one of the five available parameters in ReaControlMIDI. Example: 1. Volume, 2. Pan, 3. PitchWheel, 4. Expression, 5. Channel Pressure (you can change any or as many of these as you'd like)
+3. If this is a configuration you'd use often, probably a good idea to save this preset as default
+4. Now, create an FX.zon for ReaControlMIDI by either auto-mapping, learning, or creating an fx.zon from scratch. You should end up with something that resembles the below example.
+```
+Zone "VST: ReaControlMIDI (Cockos)" "ReaControlMIDI"
+	OnZoneActivation SetXTouchDisplayColors Cyan
+	OnZoneDeactivation RestoreXTouchDisplayColors
+
+#Begin auto generated section
+	Fader1	FXParam 0
+	DisplayUpper1	FixedTextDisplay "Bank MSB"
+	DisplayLower1	FXParamValueDisplay 0
+
+	Fader2	FXParam 1
+	DisplayUpper2	FixedTextDisplay "Bank LSB"
+	DisplayLower2	FXParamValueDisplay 1
+
+	Fader3	FXParam 2
+	DisplayUpper3	FixedTextDisplay "Program"
+	DisplayLower3	FXParamValueDisplay 2
+
+	Fader4	FXParam 3
+	DisplayUpper4	FixedTextDisplay "Volume"
+	DisplayLower4	FXParamValueDisplay 3
+
+	Fader5	FXParam 4
+	DisplayUpper5	FixedTextDisplay "Pan"
+	DisplayLower5	FXParamValueDisplay 4
+
+	Fader6	FXParam 5
+	DisplayUpper6	FixedTextDisplay "Pitch Wheel"
+	DisplayLower6	FXParamValueDisplay 5
+
+	Fader7	FXParam 6
+	DisplayUpper7	FixedTextDisplay "Expression"
+	DisplayLower7	FXParamValueDisplay 6
+
+	Fader8	FXParam 7
+	DisplayUpper8	FixedTextDisplay "Channel Pressure"
+	DisplayLower8	FXParamValueDisplay 7
+
+#End auto generated section
+ZoneEnd
+
+0 Bank MSB
+1 Bank LSB
+2 Program
+3 Volume
+4 Pan
+5 Pitch Wheel
+6 Expression
+7 Channel Pressure
+8 Channel
+9 Transpose
+10 Snap to Scale
+11 Scale Root
+12 Scale Type
+13 Bank/Program Enable
+14 CC Enable
+15 Bypass
+16 Wet
+17 Delta
+```
+Now, with the above, you simply need activate the ReaControlMIDI mapping on your surface and you can use your controller to transmit MIDI CC's as needed. 
