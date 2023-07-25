@@ -1,3 +1,8 @@
+# 3.1.0 -- June 26, 2023
+
+## RemapAutoZone Dialog Now Implements Proper Drag n Drop
+In addition, you can open the edit dialog with either the Edit button or by double clicking on an item. In the edit dialog, you can now specify step sizes and you can choose whether you want a Rotary or Rotary Push. We will add more features to the edit dialog in the future.
+
 # 3.0.6 -- June 14, 2023
 
 ## New Action -- RemapAutoZone
