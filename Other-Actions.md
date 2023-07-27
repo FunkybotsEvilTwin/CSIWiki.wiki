@@ -15,6 +15,7 @@
 * [[MetronomeSecondaryVolumeDisplay|Other Actions#metronome-actions]]
 * [[MetronomePrimaryVolume|Other Actions#metronome-actions]]
 * [[MetronomeSecondaryVolume|Other Actions#metronome-actions]]
+* [[ToggleRestrictTextLength|Other Actions#togglerestricttextlength]]
 
 ## NoAction
 The cunningly named NoAction action, does nothing. I'll just pause for a second while that sinks in. Now, contrary to what you might be thinking, this can be really useful. 
@@ -482,3 +483,24 @@ Zone "Metronome"
     F3               LeaveSubZone
 ZoneEnd
 ```
+
+## ToggleRestrictTextLength
+ToggleRestrictTextLength is designed to automatically truncate display text to a value you define after the action. For instance, if you have an MCU display that accommodates 7 characters on the screen, you can now instruct CSI to automatically truncate any track or FX parameter names to 7 characters. CSI. CSI will use some logic to strip out some characters to try to restrict the text length in a meaningful way.
+
+You can set this up in your home.zon as shown below:
+```
+Zone Home
+    OnInitialization ToggleRestrictTextLength 7
+````
+
+Or you could assign this to a button if you wanted to toggle the behavior.
+```
+Zone Buttons
+    SomeButton     ToggleRestrictTextLength 7
+````
+
+Let's say you had a display that allowed for 10 characters, you would simply change the number following the ToggleRestrictTextLength action in your zone file.
+```
+Zone Home
+    OnInitialization ToggleRestrictTextLength 10
+````
