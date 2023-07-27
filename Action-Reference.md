@@ -160,6 +160,7 @@
 * [[MetronomeSecondaryVolumeDisplay|Other Actions#metronome-actions]]
 * [[MetronomePrimaryVolume|Other Actions#metronome-actions]]
 * [[MetronomeSecondaryVolume|Other Actions#metronome-actions]]
+* [[ToggleRestrictTextLength|Other Actions#togglerestricttextlength]]
 
 ### Modifiers
 * [[Shift|Modifiers#global-modifiers]]
