@@ -22,7 +22,9 @@ Learn Mode is an easy to use way to map FX and instruments and works like many M
 7. If you need to delete an assignment because you messed up or change your mind just touch the control on your surface, then press the EraseLastTouchedControl button
 8. When done, press the SaveLearnedFXParams button
 
-That's literally it! You should now be able to go in and activate and use your newly created fx.zon like any other. Learn Mode will only allow for one control to be mapped per cell/channel: one fader, or one rotary, or one rotary push. If you want to double or triple up on assignments (example: Rotary1 AND RotaryPush1), learn one of those, then use the Remap window afterwards.
+That's literally it! You should now be able to go in and activate and use your newly created fx.zon like any other. 
+
+**Note:** Learn Mode will only allow for one control to be mapped per cell/channel: one fader, or one rotary, or one rotary push. If you want to double or triple up on assignments (example: Rotary1 AND RotaryPush1), learn one of those, then use the Remap window afterwards.
 
 # Remap Window (RemapAutoZone)
 Running the RemapAutoZone action with an FX zone activated will open the Remap window for manually editing auto-mapped and Learned FX mappings. This is useful for moving things around, changing aliases, and more advanced editing.
