@@ -155,7 +155,7 @@ CheckForExistingLearnZone will check to see if a Learned FX zone already exists 
 
 SaveLearnedFXParams will write the FX.zon file and take you back to the Home zone. 
 
-EraseLastTouchedControl allows you to move a control, then delete the FXParam assigned to that control for editing. 
+EraseLastTouchedControl allows you to move a control, then delete the FXParam assigned to that control for editing. **Note:** the other actions will all broadcast from surface to surface, but EraseLastTouchedControl would need to have a button assigned to it on each surface since CSI will need to know which control to delete.
 ```
 Zone LearnFXParams
     OnZoneActivation	CheckForExistingLearnZone
