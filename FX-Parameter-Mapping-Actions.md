@@ -1,4 +1,4 @@
-CSI allows you to map plugin parameters to your control surface. See [[FX-and-Instrument-Mapping]] for details on how to create a .zon file for your effect or instrument (they're called FX zones, but work equally well for instruments). You'll also want to see [[Finding FXParam Numbers|FX-and-Instrument-Mapping#finding-fxparam-numbers]] for a quick and easy to way to get the FX Param # that you'll need for the mapping. 
+CSI allows you to map plugin parameters to your control surface. See [[FX-Mapping:-Manaul]] for details on how to create a .zon file for your effect or instrument (they're called FX zones, but work equally well for instruments). You'll also want to see [[Finding FXParam Numbers|FX-Mapping:-Manaul#finding-fxparam-numbers]] for a quick and easy to way to get the FX Param # that you'll need for the mapping. 
 
 ## FX Action List
 * [[FXParam|FX Parameter Mapping Actions#fxparam]] 
