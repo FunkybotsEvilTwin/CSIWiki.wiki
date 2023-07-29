@@ -151,11 +151,11 @@ ZoneEnd
 ## LearnFXParams
 For Learn Mode to work, you will need a LearnFXParams zone. This zone has 3 specific actions that only work within this zone type: CheckForExistingLearnZone, SaveLearnedFXparams, and EraseLastTouchedControl. Assign these to buttons on your surface. The LearnFXParams zone will span across multiple surfaces (example an MCU and an Extender).
 
-CheckForExistingLearnZone will check to see if a Learned FX zone already exists for the plugin you are mapping and allow you to resume and/or edit that existing mapping. Editing the mapping in the Remap window will prevent it from working again in Learn Mode. As will manually editing the fx.zon file and reordering widgets. 
+**CheckForExistingLearnZone** will check to see if a Learned FX zone already exists for the plugin you are mapping and allow you to resume and/or edit that existing mapping. Editing the mapping in the Remap window will prevent it from working again in Learn Mode. As will manually editing the fx.zon file and reordering widgets. 
 
-SaveLearnedFXParams will write the FX.zon file and take you back to the Home zone. 
+**SaveLearnedFXParams** will write the FX.zon file and take you back to the Home zone. 
 
-EraseLastTouchedControl allows you to move a control, then delete the FXParam assigned to that control for editing. **Note:** the other actions will all broadcast from surface to surface, but EraseLastTouchedControl would need to have a button assigned to it on each surface since CSI will need to know which control to delete.
+**EraseLastTouchedControl** allows you to move a control, then delete the FXParam assigned to that control for editing. **Note:** the other actions will all broadcast from surface to surface, but EraseLastTouchedControl would need to have a button assigned to it on each surface since CSI will need to know which control to delete.
 ```
 Zone LearnFXParams
     OnZoneActivation	CheckForExistingLearnZone
@@ -167,7 +167,7 @@ ZoneEnd
 ```
 
 ## Entering Learn Mode
-Nowe we just need a button to activate the Learn mode.
+**LearnFXParams** is the CSI action needed to activate the Learn mode.
 ```
 Zone Buttons
 
@@ -177,7 +177,7 @@ ZoneEnd
 ```
 
 ## Add LearnFXParams to Your Home.zon as an AssociatedZone
-Don't forget to add LearnFXParams as an AssociatedZone in your home.zon. 
+Lastly, don't forget to add **LearnFXParams** as an AssociatedZone in your home.zon. 
 ```
 Zone Home
         IncludedZones
