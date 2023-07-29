@@ -8,7 +8,7 @@ To enable auto-mapping, you need:
 1. [SurfaceFXLayout Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#surfacefxlayout-zone) 
 2. [FXLayouts Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#fxlayouts-zone)
 
-Beyond that, just activate the FX (either focused or through the FX Menu). 
+Beyond that, just activate the FX (either focused or through the FX Menu). If you'd like to turn it off, you can toggle AutoFXMapping and AutoFocusedFXMapping by using the toggle actions described [here.](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Parameter-Mapping-Actions#toggleautofxmapping-toggleautofocusedfxmapping)
 
 # How to Use Learn Mode
 Learn Mode is an easy to use way to map FX and instruments and works like many MIDI learn systems in plugins. Basically, you move a control on the plugin, move a control on your surface, and now they're linked. The high-level process is:
