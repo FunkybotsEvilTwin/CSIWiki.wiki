@@ -25,7 +25,7 @@ Learn Mode is an easy to use way to map FX and instruments and works like many M
 That's literally it! You should now be able to go in and activate and use your newly created fx.zon like any other.
 
 # Remap Window (RemapAutoZone)
-CSI 3.0.6 introduced the Remap window for manually editing auto-mapped and Learned FX mappings.
+Running the RemapAutoZone action with an FX zone activated will open the Remap window for manually editing auto-mapped and Learned FX mappings. This is useful for moving things around, changing aliases, and more advanced editing.
 
 ```
 Zone "Buttons"
@@ -34,6 +34,7 @@ Zone "Buttons"
 With the FX active on your surface, trigger the RemapAutoZone action -- e.g. press Busses                      
 
 A new window will appear.
+![](https://i.imgur.com/LTB2zNf.png)
 
 You can directly edit the FX alias at the top.
 
@@ -41,12 +42,15 @@ The auto generated Zone lines appear in a list box.
 
 Click to select an item.
 
-Press the Edit button to go into more advanced options.
+Double-click or press the Edit button to go into more advanced options.
 
-To reorder the item you can press the U and D buttons. You can also drag outside the list box to reorder -- you cannot drag inside the list box due to some list box limitations. If you are on a Mac, you can also use the keyboard left/right arrow keys.
+To reorder the item you can drag or press the Up and Down buttons. 
 
 Press Save to apply the changes.
 
+Below is a screen print of the Advanced view.
+
+![Advanced View](https://i.imgur.com/5ZBgGKD.png)
 
 # How to Setup/Create Zone Files for Auto-Mapping and Learn
 Auto-mapping and Learn require some zone files setup to provide CSI instructions as to how your surface behaves and how you'd like the mappings to work by default. CSI Support Files for the included surfaces should include the appropriate zone files already, however, if you're setting up a different surface or want to edit the mappings/behavior, you should keep reading.
@@ -145,7 +149,7 @@ ZoneEnd
 ```
 
 ## LearnFXParams
-For Learn Mode to work, you will need a LearnFXParams zone. This zone has 3 specific actions that only work within this zone type: CheckForExistingLearnZone, SaveLearnedFXparams, and EraseLastTouchedControl. Assign these to buttons on your surface. The LearnFXParams zone will span across multiple surfaces (example an MCU and an Extender) however, you will need to have the LearnFXParams zone with a Save action on all surfaces you intend to map.
+For Learn Mode to work, you will need a LearnFXParams zone. This zone has 3 specific actions that only work within this zone type: CheckForExistingLearnZone, SaveLearnedFXparams, and EraseLastTouchedControl. Assign these to buttons on your surface. The LearnFXParams zone will span across multiple surfaces (example an MCU and an Extender).
 
 CheckForExistingLearnZone will check to see if a Learned FX zone already exists for the plugin you are mapping and allow you to resume and/or edit that existing mapping. Editing the mapping in the Remap window will prevent it from working again in Learn Mode. As will manually editing the fx.zon file and reordering widgets. 
 
