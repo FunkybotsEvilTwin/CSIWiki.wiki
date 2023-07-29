@@ -69,7 +69,7 @@ Use the GoAssociatedZone action to activate Associated Zones in CSI such as Send
 ```
 Zone "Buttons"
 
-    Track                       GoAssociatedZone Home
+    Track                       GoHome
     Pan                         GoAssociatedZone VCA
     EQ                          GoAssociatedZone Folder
     Send                        GoAssociatedZone SelectedTrackSend
