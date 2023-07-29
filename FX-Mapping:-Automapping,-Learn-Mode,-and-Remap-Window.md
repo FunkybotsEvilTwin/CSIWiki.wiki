@@ -22,7 +22,7 @@ Learn Mode is an easy to use way to map FX and instruments and works like many M
 7. If you need to delete an assignment because you messed up or change your mind just touch the control on your surface, then press the EraseLastTouchedControl button
 8. When done, press the SaveLearnedFXParams button
 
-That's literally it! You should now be able to go in and activate and use your newly created fx.zon like any other.
+That's literally it! You should now be able to go in and activate and use your newly created fx.zon like any other. Learn Mode will only allow for one control to be mapped per cell/channel: one fader, or one rotary, or one rotary push. If you want to double or triple up on assignments (example: Rotary1 AND RotaryPush1), learn one of those, then use the Remap window afterwards.
 
 # Remap Window (RemapAutoZone)
 Running the RemapAutoZone action with an FX zone activated will open the Remap window for manually editing auto-mapped and Learned FX mappings. This is useful for moving things around, changing aliases, and more advanced editing.
@@ -48,9 +48,11 @@ To reorder the item you can drag or press the Up and Down buttons.
 
 Press Save to apply the changes.
 
-Below is a screen print of the Advanced view.
+Below is a screen print of the Edit/Advanced view.
 
 ![Advanced View](https://i.imgur.com/5ZBgGKD.png)
+
+The Edit/Advanced window has options for stepped parameters where you can select the number of steps in a given parameter, or if you're a more advanced user, enter the exact step values.
 
 # How to Setup/Create Zone Files for Auto-Mapping and Learn
 Auto-mapping and Learn require some zone files setup to provide CSI instructions as to how your surface behaves and how you'd like the mappings to work by default. CSI Support Files for the included surfaces should include the appropriate zone files already, however, if you're setting up a different surface or want to edit the mappings/behavior, you should keep reading.
