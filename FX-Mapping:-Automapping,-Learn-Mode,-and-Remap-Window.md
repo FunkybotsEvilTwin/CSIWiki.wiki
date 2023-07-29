@@ -11,7 +11,7 @@ To enable auto-mapping, you need:
 
 
 # How to Use Learn Mode
-If you already have the appropriate zones setup (if not, keep reading this page), Learn Mode is an easy to use way to map FX and instruments. The high-level process is:
+Learn Mode is an easy to use way to map FX and instruments and works like many MIDI learn systems in plugins. Basically, you move a control on the plugin, move a control on your surface, and now they're linked. The high-level process is:
 
 1. Press the GoAssociatedZone LearnFXParams button on your surface
 2. Focus the FX in Reaper
