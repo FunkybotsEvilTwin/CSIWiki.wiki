@@ -49,6 +49,7 @@ Press Save to apply the changes.
 
 
 # How to Setup/Create Zone Files for Auto-Mapping and Learn
+Auto-mapping and Learn require some zone files setup to provide CSI instructions as to how your surface behaves and how you'd like the mappings to work by default. CSI Support Files for the included surfaces should include the appropriate zone files already, however, if you're setting up a different surface or want to edit the mappings/behavior, you should keep reading.
 
 ## SurfaceFXLayout Zone
 A SurfaceFXLayout.zon file is the first requirement for auto-mapping and Learn mode. This zone type dictates the available widgets for FX mapping, the default widget for automapping (whether a fader or a rotary), which displays they will be assigned to, and more.
