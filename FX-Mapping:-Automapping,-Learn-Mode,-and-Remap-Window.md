@@ -54,7 +54,7 @@ Below is a screen print of the Edit/Advanced view.
 
 ![Advanced View](https://i.imgur.com/5ZBgGKD.png)
 
-The Edit/Advanced window has options for stepped parameters where you can select the number of steps in a given parameter, or if you're a more advanced user, enter the exact step values.
+The Edit/Advanced window has options for stepped parameters where you can select the number of steps in a given parameter, or if you're a more advanced user, enter the exact step values. This is also where you can create secondary and tertiary assignments within a given cell/channel (example: map Rotary1 AND a RotaryPush1 - though only 1 will be able to get the displays). 
 
 # How to Setup/Create Zone Files for Auto-Mapping and Learn
 Auto-mapping and Learn require some zone files setup to provide CSI instructions as to how your surface behaves and how you'd like the mappings to work by default. CSI Support Files for the included surfaces should include the appropriate zone files already, however, if you're setting up a different surface or want to edit the mappings/behavior, you should keep reading.
