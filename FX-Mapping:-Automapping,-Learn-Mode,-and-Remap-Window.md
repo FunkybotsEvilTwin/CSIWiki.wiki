@@ -1,3 +1,5 @@
+This page will attempt to cover everything needed to get CSI users familiar with how to use the Auto-mapping, Learn Mode, and Remap Window features in CSI. The page will first cover some basics, assuming you already have support files for your surface, but goes into more detail so you can setup these features with any surface, even if support files don't exist.
+
 # Auto-Mapping
 When auto-mapping is enabled, and CSI comes across an FX it does not have an FX.zon for, simply activating that FX will cause CSI to auto-map that FX to your surface. FX parameters will be mapped out to the defined widgets (from the SurfaceFXLayout and FXLayouts zone) in order. This process is particularly useful with smaller FX and has the benefit of being immediate.
 
