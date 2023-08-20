@@ -1,21 +1,19 @@
 This page will attempt to cover everything needed to get CSI users familiar with how to use the Auto-mapping, Learn Mode, and Remap Window features in CSI. The page will first cover some basics, assuming you already have support files for your surface, but goes into more detail so you can setup these features with any surface, even if support files don't exist.
 
 # Auto-Mapping
-When auto-mapping is enabled, and CSI comes across an FX it does not have an FX.zon for, simply activating that FX will cause CSI to auto-map that FX to your surface. FX parameters will be mapped out to the defined widgets (from the SurfaceFXLayout and FXLayouts zone) in order. This process is particularly useful with smaller FX and has the benefit of being immediate.
+When auto-mapping is used, and CSI comes across an FX it does not have an FX.zon for, simply activating that FX via the FXMenu will prompt whether you want to Auto-map or Learn the FX. When you select auto-map, all FX parameters are assigned to your surface in order. This process is particularly useful with smaller FX and has the benefit of being immediate.
 
 To enable auto-mapping, you need:
 
 1. [SurfaceFXLayout Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#surfacefxlayout-zone) 
 2. [FXLayouts Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#fxlayouts-zone)
 
-Beyond that, just activate the FX (either focused or through the FX Menu). If you'd like to turn it off, you can toggle AutoFXMapping and AutoFocusedFXMapping by using the toggle actions described [here.](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Parameter-Mapping-Actions#toggleautofxmapping-toggleautofocusedfxmapping)
+# Learn Mode
+Learn Mode is an easy-to-use way to map FX and instruments and works like many MIDI learn systems in plugins. Basically, you move a control on the plugin, move a control on your surface, and now they're linked. The high-level process is:
 
-# How to Use Learn Mode
-Learn Mode is an easy to use way to map FX and instruments and works like many MIDI learn systems in plugins. Basically, you move a control on the plugin, move a control on your surface, and now they're linked. The high-level process is:
-
-1. Press the GoAssociatedZone LearnFXParams button on your surface
-2. Focus the FX in Reaper
-3. Move an FXParam in Reaper with your mouse
+1. **Either** focus the FX in Reaper and press the GoLearnFXParams button on your surface, **or**
+2. Using the FXMenu, use the GoFXSlot action to activate the FX - a menu will appear on-screen asking you to Automap or Learn the plugin, select "learn"
+3. Next, move an FXParam in Reaper with your mouse
 4. Touch a control on the surface - now they're linked
 5. Repeat steps 3 and 4
 6. When you run out of controls, latch your modifier and learn the modified set of controls
@@ -153,16 +151,13 @@ ZoneEnd
 ```
 
 ## LearnFXParams
-For Learn Mode to work, you will need a LearnFXParams zone. This zone has 3 specific actions that only work within this zone type: CheckForExistingLearnZone, SaveLearnedFXparams, and EraseLastTouchedControl. Assign these to buttons on your surface. The LearnFXParams zone will span across multiple surfaces (example an MCU and an Extender).
-
-**CheckForExistingLearnZone** will check to see if a Learned FX zone already exists for the plugin you are mapping and allow you to resume and/or edit that existing mapping. Editing the mapping in the Remap window will prevent it from working again in Learn Mode. As will manually editing the fx.zon file and reordering widgets. 
+For Learn Mode to work, you will need a LearnFXParams zone. This zone has 2 specific actions that only work within this zone type: **SaveLearnedFXparams**, and **EraseLastTouchedControl**. Assign these to buttons on your surface. 
 
 **SaveLearnedFXParams** will write the FX.zon file and take you back to the Home zone. 
 
 **EraseLastTouchedControl** allows you to move a control, then delete the FXParam assigned to that control for editing. **Note:** the other actions will all broadcast from surface to surface, but EraseLastTouchedControl would need to have a button assigned to it on each surface since CSI will need to know which control to delete.
 ```
 Zone LearnFXParams
-    OnZoneActivation	CheckForExistingLearnZone
 
     ChanStrip           SaveLearnedFXParams
     Function            EraseLastTouchedControl
@@ -171,27 +166,11 @@ ZoneEnd
 ```
 
 ## Entering Learn Mode
-**LearnFXParams** is the CSI action needed to activate the Learn mode.
+**GoLearnFXParams** is the CSI action needed to activate the Learn mode.
 ```
 Zone Buttons
 
-        Track               GoAssociatedZone LearnFXParams
+        Track               GoLearnFXParams
 ...
-ZoneEnd
-```
-
-## Add LearnFXParams to Your Home.zon as an AssociatedZone
-Lastly, don't forget to add **LearnFXParams** as an AssociatedZone in your home.zon. 
-```
-Zone Home
-        IncludedZones
-            Buttons
-            SelectedTrackSend
-            SelectedTrackReceive 
-            SelectedTrackFXMenu          
-        IncludedZonesEnd
-        AssociatedZones
-            LearnFXParams
-        AssociatedZonesEnd
 ZoneEnd
 ```
