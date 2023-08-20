@@ -1,12 +1,14 @@
 This page will attempt to cover everything needed to get CSI users familiar with how to use the Auto-mapping, Learn Mode, and Remap Window features in CSI. The page will first cover some basics, assuming you already have support files for your surface, but goes into more detail so you can setup these features with any surface, even if support files don't exist.
 
 # Auto-Mapping
-When auto-mapping is used, and CSI comes across an FX it does not have an FX.zon for, simply activating that FX via the FXMenu will prompt whether you want to Auto-map or Learn the FX. When you select auto-map, all FX parameters are assigned to your surface in order. This process is particularly useful with smaller FX and has the benefit of being immediate.
+The GoAutoMapFX action will automatically create an fx.zon mapping the focused FX/instrument in Reaper. With this action assigned to a button on your surface, focus the FX, then press the GoAutoMapFX button. All FX parameters will be assigned to the controls on your surface in the order specified in the [SurfaceFXLayout Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#surfacefxlayout-zone) and [FXLayouts Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#fxlayouts-zone)zones. 
+```
+Zone "Buttons"
 
-To enable auto-mapping, you need:
+    Aux                         GoAutoMapFX
+```
 
-1. [SurfaceFXLayout Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#surfacefxlayout-zone) 
-2. [FXLayouts Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#fxlayouts-zone)
+Additionally, if you utilize an FX Menu and do not have a map for a particular FX or instrument plugin, simply activating the FX via the GoFXSlot action in CSI will cause a prompt to appear on screen asking whether you'd like to auto-map the plugin or Learn it. Selecting auto-map will create the fx.zon and activate the mapping.
 
 # Learn Mode
 Learn Mode is an easy-to-use way to map FX and instruments and works like many MIDI learn systems in plugins. Basically, you move a control on the plugin, move a control on your surface, and now they're linked. The high-level process is:
