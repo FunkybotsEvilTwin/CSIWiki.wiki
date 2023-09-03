@@ -138,6 +138,8 @@ Clicking the Advanced button opens the below window:
 
 * **"Listens to"** - with a Listener surface selected, the various checkboxes here will define what the listener does in response to actions/commands from any Broadcast surfaces. 
 
+### Listen To Checkbox Options
+
 * **GoHome** - the Listener will respond to **GoHome** actions from the Broadcaster surface(s).
 * **SelectedTrackSends** - the Listener will respond to the **GoAssociatedZone SelectedTrackSend** action.
 * **SelectedTrackReceives* - the Listener will respond to the **GoAssociatedZone SelectedTrackReceive** action.
