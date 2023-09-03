@@ -1,3 +1,25 @@
+# 3.2.0 -- September 3, 2023
+
+## Added Learn Functionality with Improvements to Automap and Remap
+A new 'Learn Mode' was added for FX mapping. Major improvements to Remap including the ability to see all Widgets for a particular cell, as well as much improved internals for Automap and Remap.
+
+See the [[FX Mapping page|FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window]] for more details.
+
+## Added Advanced Options for Grouping surfaces (Broadcast/Listen)
+You can now Group Surfaces with regard to Sends, Receives, FXMenu, Modifiers, etc. 
+
+Details can be found in the [[Advanced screen|Control-Surface-Settings#advanced-settings-broadcast-and-listen]] under Control Surface Settings. 
+
+Just a few example use-cases for Broadcast/Listen:
+
+* Set up an MCU and Extender to share modifier state without affecting, say, an OSC device. 
+* Set up two or more surfaces to act as a mirrored group (e.g. using an OSC surface on an iPad to add displays to a MIDI device).
+* You could use an FX Menu on one surface to activate an FX Mapping on another.  
+* Activate two different FX on two different surfaces sharing the same Zone folder (e.g. 2 MIDI Fighter Twisters acting independently)
+
+##Added new "Custom" Associated Zone
+You can use this Zone for whatever you would like. It has a Selected Track Navigator.
+
 # 3.1.0 -- June 26, 2023
 
 ## RemapAutoZone Dialog Now Implements Proper Drag n Drop
