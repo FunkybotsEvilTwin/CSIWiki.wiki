@@ -1,12 +1,4 @@
-
 This page will explain how to use the CSI Control Surface Settings screen within Reaper. This screen is where you will configure your MIDI and OSC devices for use within CSI, as well as setting up some device preferences and advanced Broadcast/Listen options.
-
-## Control Surface Settings Index
-* [[Surfaces|Control Surface Settings#surfaces]] 
-* [[Pages|Control Surface Settings#pages]] 
-* [[Assignments|Control Surface Settings#assignments]] 
-* [[Advanced Settings (Broadcast and Listen)|Control Surface Settings#advanced-settings-broadcast-and-listen]] 
-* [[CSI.ini|Control Surface Settings#csiini]]
 
 This page can be accessed via the following steps:
 
@@ -16,6 +8,13 @@ This page can be accessed via the following steps:
 4. Click the **Edit** button. The below window should appear (Note: your surface setup will differ).
 
 ![CSI Preferences Screen Print](https://i.imgur.com/axvvJML.png)
+
+Use the links below to jump to a specific section.
+* [[Surfaces|Control Surface Settings#surfaces]] 
+* [[Pages|Control Surface Settings#pages]] 
+* [[Assignments|Control Surface Settings#assignments]] 
+* [[Advanced Settings (Broadcast and Listen)|Control Surface Settings#advanced-settings-broadcast-and-listen]] 
+* [[CSI.ini|Control Surface Settings#csiini]]
 
 ## Surfaces
 The **Surfaces** section on the left is where you will add MIDI and OSC surfaces to your CSI setup. This is where you will define the MIDI ports, and/or OSC IP address and ports. Before adding any surfaces, be sure to have at least one Page under the Pages section.
