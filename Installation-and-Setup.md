@@ -51,6 +51,7 @@ Now that you have successfully installed CSI and the Support Files, the next ste
 
 *In CSI, each [[Page|Pages]] can utilize different .mst files and zone folders. This why you first create the Surfaces, then select the Page, then assign the Surface to each Page and define their behavior on each page.
 
+For more details on this screen, see the [[Control Surface Settings]] page.
 ![CSI Preferences Screen Print](https://i.imgur.com/axvvJML.png)
 
 **Tip:** The information you entered while setting up CSI for the first time gets stored in [[CSI.ini|CSI.INI]] in your CSI folder. Once you're comfortable, it's sometimes easier to edit this information directly in this file. 
