@@ -102,7 +102,7 @@ ZoneEnd
 ```
 
 ## FXLayouts Zone
-The next requirement is an FXLayouts zone. This zone is leveraged for auto-mapping and also by the Learn Mode and Remap window.
+The next requirement is an FXLayouts zone. This zone is utilized by auto-mapping and also by the Learn Mode and Remap window.
 
 This provides a second set of instructions to CSI about which modifier mappings to allow (if any), how many cell-rows the surface has (example: the Mackie C4 has 4 rows: A, B, C, D), and how many channels.
 
