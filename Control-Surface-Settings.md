@@ -1,6 +1,13 @@
 
 This page will explain how to use the CSI Control Surface Settings screen within Reaper. This screen is where you will configure your MIDI and OSC devices for use within CSI, as well as setting up some device preferences and advanced Broadcast/Listen options.
 
+## Control Surface Settings Index
+* [[Surfaces|Control Surface Settings#surfaces]] 
+* [[Pages|Control Surface Settings#pages]] 
+* [[Assignments|Control Surface Settings#assignments]] 
+* [[Advanced Settings (Broadcast and Listen)|Control Surface Settings#advanced-settings-broadcast-and-listen]] 
+* [[CSI.ini|Control Surface Settings#csiini]]
+
 This page can be accessed via the following steps:
 
 1. Open Reaper
@@ -241,9 +248,7 @@ Page "FocusedFXPage"
 "MFTwister" 8 0 "MIDIFighterTwisterEncoder.mst" "FXTwisterFocusedFX"
 "iPad Pro" 8 0 "FXTwister.ost" "FXTwisterFocusedFX"
 ```
-
-## Page and Surface Configuration Options
-Lastly, the page options will appear here as...
+Lastly, the page options will appear in the csi.ini as...
 
 * **FollowTCP** - By default CSI follows the track visibility of Reaper's MCP view. Use Follow TCP to override the default functionality.
 * **UseScrollLink** - This turns on scroll linking between the surface and Reaper (Reaper follows CSI). The default is off.
