@@ -41,7 +41,7 @@ Now that you have successfully installed CSI and the Support Files, the next ste
 8. **If adding a MIDI surface**, enter a name for your surface, and select the MIDI In and Out ports that correspond to your device. 
 9. **If adding an OSC surface**, enter a name for your surface. In the "Remote Device IP Address" field, add the IP address of the device (phone, tablet, PC) running the OSC host software. Next, enter the "CSI receives on port" number (this corresponds to the send port number in your OSC host application). Finally, enter the "CSI sends to port" number (this corresponds to the receive port number in your OSC host application).
 10. Click ok to save the device and repeat as needed for additional devices.
-11. In the "Pages" section of the CSI Setup screen, click on "HomePage". For additional information, see [[Pages]].
+11. In the "Pages" section of the CSI Setup screen, click on "HomePage". For additional information, see [[Pages|Control-Surface-Settings#pages]].
 12. Now, on the "Assignments" section on the right, click "Add" to begin adding the Control Surfaces you just setup to the "HomePage"
 13. First, you will select the device name from the dropdown
 14. Enter the number of channels on your surface (Example: X-Touch/MCU devices have 8 channels)
@@ -49,7 +49,7 @@ Now that you have successfully installed CSI and the Support Files, the next ste
 16. Select the Surface (.mst) file that corresponds to your surface*
 17. Select the Zone folder that corresponds to your surface*
 
-*In CSI, each [[Page|Pages]] can utilize different .mst files and zone folders. This why you first create the Surfaces, then select the Page, then assign the Surface to each Page and define their behavior on each page.
+*In CSI, each [[Page|Control-Surface-Settings#pages]] can utilize different .mst files and zone folders. This why you first create the Surfaces, then select the Page, then assign the Surface to each Page and define their behavior on each page.
 
 For more details on this screen, see the [[Control Surface Settings]] page.
 ![CSI Preferences Screen Print](https://i.imgur.com/axvvJML.png)
