@@ -54,7 +54,7 @@ Now that you have successfully installed CSI and the Support Files, the next ste
 For more details on this screen, see the [[Control Surface Settings]] page.
 ![CSI Preferences Screen Print](https://i.imgur.com/axvvJML.png)
 
-**Tip:** The information you entered while setting up CSI for the first time gets stored in [[CSI.ini|CSI.INI]] in your CSI folder. Once you're comfortable, it's sometimes easier to edit this information directly in this file. 
+**Tip:** The information you entered while setting up CSI for the first time gets stored in [[CSI.ini|Control Surface Settings#csiini]] in your CSI folder. Once you're comfortable, it's sometimes easier to edit this information directly in this file. 
 
 ## Installing CSI Updates
 When a new version of CSI is released, updating CSI involves no more than downloading the latest version and copying over the .dll or dylib to the appropriate UserPlugins folder with Reaper closed, then launching Reaper. Major version updates may introduce new syntax or change existing syntax. When this occurs, this Wiki will be updated to reflect the latest additions or changes.
