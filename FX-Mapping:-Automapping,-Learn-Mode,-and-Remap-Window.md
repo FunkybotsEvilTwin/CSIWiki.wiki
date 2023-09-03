@@ -13,7 +13,7 @@ Additionally, if you utilize an FX Menu and do not have a map for a particular F
 # Learn Mode
 Learn Mode is an easy-to-use way to map FX and instruments and works like many MIDI learn systems in plugins. Basically, you move a control on the plugin, move a control on your surface, and now they're linked. The high-level process is:
 
-1. **Either** focus the FX in Reaper and press the GoLearnFXParams button on your surface, **or**
+1. **Either** focus the FX in Reaper and press the GoAssociatedZone LearnFXParams button on your surface, **or**
 2. Using the FXMenu, use the GoFXSlot action to activate the FX - a menu will appear on-screen asking you to Automap or Learn the plugin, select "learn"
 3. Next, move an FXParam in Reaper with your mouse
 4. Touch a control on the surface - now they're linked
@@ -54,7 +54,7 @@ Below is a screen print of the Edit/Advanced view.
 
 ![Advanced View](https://i.imgur.com/5ZBgGKD.png)
 
-The Edit/Advanced window has options for stepped parameters where you can select the number of steps in a given parameter, or if you're a more advanced user, enter the exact step values. This is also where you can create secondary and tertiary assignments within a given cell/channel (example: map Rotary1 AND a RotaryPush1 - though only 1 will be able to get the displays). 
+The Edit/Advanced window has options for stepped parameters where you can select the number of steps in a given parameter, or if you're a more advanced user, enter the exact step values. This is also where you can create secondary and tertiary assignments within a given cell/channel (example: map Rotary1 AND a RotaryPush1 - though only 1 will be able to get the displays, unless you have an SCE24, or similar multi row surface). 
 
 # How to Setup/Create Zone Files for Auto-Mapping and Learn
 Auto-mapping and Learn require some zone files setup to provide CSI instructions as to how your surface behaves and how you'd like the mappings to work by default. CSI Support Files for the included surfaces should include the appropriate zone files already, however, if you're setting up a different surface or want to edit the mappings/behavior, you should keep reading.
