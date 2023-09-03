@@ -9,7 +9,7 @@ This page can be accessed via the following steps:
 
 ![CSI Preferences Screen Print](https://i.imgur.com/axvvJML.png)
 
-Use the links below to jump to a specific section.
+Use the links below to jump to a specific topic on this page.
 * [[Surfaces|Control Surface Settings#surfaces]] 
 * [[Pages|Control Surface Settings#pages]] 
 * [[Assignments|Control Surface Settings#assignments]] 
