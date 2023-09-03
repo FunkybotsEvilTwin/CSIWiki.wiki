@@ -1,4 +1,5 @@
 # 3.2.0 -- September 3, 2023
+A major update when it comes to simplifying FX mapping and grouping multiple surfaces in different ways.
 
 ## Added Learn Functionality with Improvements to Automap and Remap
 A new 'Learn Mode' was added for FX mapping. Major improvements to Remap including the ability to see all Widgets for a particular cell, as well as much improved internals for Automap and Remap.
