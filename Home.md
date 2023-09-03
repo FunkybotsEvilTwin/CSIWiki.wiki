@@ -21,7 +21,7 @@ PC (64 bit) and Mac systems(Catalina or later, including Apple Silicon) are supp
   * [[Feedback Processors]]
   * [[Virtual Widgets]]
 * [[Defining Control Surface Behavior]]
-  * [[Pages]]
+  * [[Pages|Control-Surface-Settings#pages]]
   * [[Zones]]
   * [[Send Zones]]
   * [[Receive Zones|Receive-Zones]]
