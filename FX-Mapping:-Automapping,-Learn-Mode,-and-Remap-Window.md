@@ -168,11 +168,11 @@ ZoneEnd
 ```
 
 ## Entering Learn Mode
-**GoLearnFXParams** is the CSI action needed to activate the Learn mode.
+**GoAssociatedZone LearnFXParams** is the CSI action needed to activate the Learn mode.
 ```
 Zone Buttons
 
-        Track               GoLearnFXParams
+        Track               GoAssociatedZone LearnFXParams
 ...
 ZoneEnd
 ```
