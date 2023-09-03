@@ -14,7 +14,7 @@ PC (64 bit) and Mac systems(Catalina or later, including Apple Silicon) are supp
 * [[CSI Overview]]
 * [[Installation and Setup|Installation-and-Setup]]
   * [[Updating CSI|Installation-and-Setup#Installing CSI Updates]]
-  * [[Control Surface Settings|Control-Surface-Settings]]
+* [[Control Surface Settings|Control-Surface-Settings]]
 * [[CSI Changelog]]
 * [[Defining Control Surface Capabilities]]
   * [[Message Generators]]
