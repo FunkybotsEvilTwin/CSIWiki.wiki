@@ -1,4 +1,4 @@
-# Control Surface Settings
+
 This page will explain how to use the CSI Control Surface Settings screen within Reaper. This screen is where you will configure your MIDI and OSC devices for use within CSI, as well as setting up some device preferences and advanced Broadcast/Listen options.
 
 This page can be accessed via the following steps:
@@ -147,19 +147,43 @@ Clicking the Advanced button opens the below window:
 
 If you wanted two or more surfaces to mirror each other and act as a single unit, you would need to add all surfaces as broadcasters AND listeners, making sure they were all listening to the same checkbox items from the list above. 
 
-## CSI.ini Breakdown
-As mentioned on the [[Installation|Installation and Setup]] page, the configuration of your CSI installation is ultimately stored in a file called csi.ini. This normally gets created when you setup CSI for the first time and shouldn't require direct user editing, however, if you want to understand how the csi.ini works, or need to troubleshoot, read on!
+## CSI.ini
+All of the Page, Surface, Assignment, and Broadcast/Listen settings are ultimately stored in a file called csi.ini stored within the CSI sub-folder inside the Reaper Resource Path. The CSI.ini gets created when you setup CSI for the first time and shouldn't require direct user editing, however, if you want to understand how the csi.ini works, or need to troubleshoot, read on! 
 
-Here is what a typical CSI.ini might look like:
+Below is an example CSI.ini.
 ```
-Version 2.0
+Version 3.0
 
-MidiSurface "X-Touch" 12 11 
-OSCSurface "iPad Pro" 8000 9000 10.0.0.146 
+MidiSurface "X-Touch" 25 26 
+MidiSurface "X-TouchOne" 7 9 
+MidiSurface "MFTwister" 6 8 
+OSCSurface "iPad" 8008 9008 192.168.1.160
+OSCSurface "Desktop" 8011 9011 192.168.1.152
+OSCSurface "iPhone" 9009 8009 192.168.1.153
 
-Page "HomePage" 
-"X-Touch" 8 0 "X-Touch.mst" "X-Touch"
-"iPad Pro" 8 0 "FXTwister.ost" "FXTwisterMenu"
+Page "HomePage" UseScrollLink
+	"X-Touch" 8 0 "X-Touch.mst" "X-Touch" "X-Touch" 
+	"X-TouchOne" 1 0 "X-Touch_One.mst" "X-TouchOne" "X-TouchOne" 
+	"MFTwister" 8 0 "MIDIFighterTwisterEncoder.mst" "FXTwister_MFT" "FXTwisterFXZones" 
+	"iPad" 8 0 "FXTwister.ost" "FXTwister_iPAD" "FXTwisterFXZones" 
+	"Desktop" 8 0 "FXTwister.ost" "FXTwister_Desktop" "FXTwisterFXZones" 
+	"iPhone" 1 0 "CSIPhoneRemote.ost" "CSIPhoneRemote" "CSIPhoneRemote" 
+
+	Broadcaster "MFTwister"
+		Listener "MFTwister" "GoHome FocusedFX Learn AutoMap FXMenu "
+		Listener "iPad" "GoHome FocusedFX Learn AutoMap FXMenu "
+		Listener "Desktop" "GoHome FocusedFX Learn AutoMap FXMenu "
+
+	Broadcaster "iPad"
+		Listener "MFTwister" "GoHome FocusedFX Learn AutoMap FXMenu "
+		Listener "iPad" "GoHome Learn AutoMap "
+		Listener "Desktop" "GoHome Learn AutoMap "
+
+	Broadcaster "Desktop"
+		Listener "MFTwister" "GoHome FocusedFX Learn AutoMap FXMenu "
+		Listener "iPad" "GoHome Learn AutoMap "
+		Listener "Desktop" "GoHome Learn AutoMap "
+
 ```
 
 The CSI version number is included in the first row. If missing, CSI will throw up an error when Reaper starts.
@@ -173,7 +197,7 @@ This tells CSI that the user has configured a MIDI surface, named this device "X
 
 There's also an OSC device in this setup.
 ```
-OSCSurface "iPad Pro" 8000 9000 10.0.0.146 
+OSCSurface "iPad" 8008 9008 192.168.1.160
 ```
 
 This is telling CSI that there is an OSC surface that the user has named "iPad Pro", and that receives on port 8000, transmits to port 9000, and that iPad Pro has an IP Address of 10.0.0.146.
@@ -181,8 +205,9 @@ This is telling CSI that there is an OSC surface that the user has named "iPad P
 Next, each [[Page|Pages]] in CSI is defined, with the surfaces, .mst file, and zone folder that will be used for each page.
 ```
 Page "HomePage" 
-"X-Touch" 8 0 "X-Touch.mst" "X-Touch"
-"iPad Pro" 8 0 "FXTwister.ost" "FXTwisterMenu"
+"X-Touch" 8 0 "X-Touch.mst" "X-Touch" "X-Touch" 
+"MFTwister" 8 0 "MIDIFighterTwisterEncoder.mst" "FXTwister_MFT" "FXTwisterFXZones" 
+"iPad" 8 0 "FXTwister.ost" "FXTwister_iPAD" "FXTwisterFXZones" 
 ```
 
 ```
@@ -191,11 +216,12 @@ Page "HomePage"
 ...is the name of the page.
 
 ```
-"X-Touch" 8 0 "X-Touch.mst" "X-Touch"
-"iPad Pro" 8 0 "FXTwister.ost" "FXTwisterMenu"
+"X-Touch" 8 0 "X-Touch.mst" "X-Touch" "X-Touch" 
+"MFTwister" 8 0 "MIDIFighterTwisterEncoder.mst" "FXTwister_MFT" "FXTwisterFXZones" 
+"iPad" 8 0 "FXTwister.ost" "FXTwister_iPAD" "FXTwisterFXZones" 
 ```
 
-This says the X-Touch surface gets included in the HomePage, has 8 channels, a channel offset of 0, and uses the X-Touch.mst and "X-Touch" zone folder. The iPad Pro definition follows the same format.
+This says the X-Touch surface gets included in the HomePage, has 8 channels, a channel offset of 0, and uses the X-Touch.mst and "X-Touch" zone folder. The MFTwister and iPad definitions follow the same format but you'll notice they use a shared FXZone folder called "FXTwisterFXZones"
 
 If you had multiple pages defined, they would follow this same format as shown here...
 ```
@@ -217,24 +243,8 @@ Page "FocusedFXPage"
 ```
 
 ## Page and Surface Configuration Options
-There are some additional options one can add in the csi.ini to modify functionality of CSI on a per-[[Page|Pages]] level. These are entirely optional, and in no means required but exist solely to override the default behavior. These are:
+Lastly, the page options will appear here as...
 
 * **FollowTCP** - By default CSI follows the track visibility of Reaper's MCP view. Use Follow TCP to override the default functionality.
 * **UseScrollLink** - This turns on scroll linking between the surface and Reaper (Reaper follows CSI). The default is off.
 * **NoSynchPages** - With this disabled, each page will have independent banking. The default is on.
-* **LocalModifiers** - When using LocalModifiers, modifiers engaged on a given are local to that surface only. The default is that modifier behavior will be global and impact all surfaces. 
-
-From a syntax perspective, Page options belong immediately following the Page name for any Pages where you are looking to override the default behavior. The syntax for LocalModifiers places this text before the surface name in the csi.ini under each Page.
-
-```
-Version 2.0
-
-MidiSurface "XTouchOne" 7 9
-MidiSurface "MFTwister" 6 8 
-OSCSurface "iPad Pro" 8003 9003 10.0.0.146 
-
-Page "HomePage" FollowTCP UseScrollLink NoSynchPages
-LocalModifiers "XTouchOne" 1 0 "X-Touch_One.mst" "X-Touch_One_SelectedTrack"
-"MFTwister" 8 0 "MIDIFighterTwisterEncoder.mst" "FXTwisterMenu"
-"iPad Pro" 8 0 "FXTwister.ost" "FXTwisterMenu"
-```
