@@ -128,12 +128,8 @@
 ### VCA and Folder
 * [[TrackToggleVCASpill|VCA-and-Folder-Actions#tracktogglevcaspill-trackvcaleaderdisplay]]
 * [[TrackVCALeaderDisplay|VCA-and-Folder-Actions#tracktogglevcaspill-trackvcaleaderdisplay]]
-* [[VCAModeActivated]]
-* [[VCAModeDeactivated]]
 * [[TrackToggleFolderSpill|VCA-and-Folder-Actions#tracktogglefolderspill-trackfolderparentdisplay]]
 * [[TrackFolderParentDisplay|VCA-and-Folder-Actions#tracktogglefolderspill-trackfolderparentdisplay]]
-* [[FolderModeActivated]]
-* [[FolderModeDeactivated]]
 
 ### Automation
 * [[TrackAutoMode|Automation-Actions#trackautomode-trackautomodedisplay]]
