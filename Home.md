@@ -27,7 +27,7 @@ PC (64 bit) and Mac systems(Catalina or later, including Apple Silicon) are supp
   * [[Receive Zones|Receive-Zones]]
   * [[FX Zone Activation Methods|FX-Zone-Activation-(FocusedFX,-TrackFXMenu,-SelectedTrackFXMenu,-SelectedTrackFX)]]
   * [[FX Mapping: Auto-Mapping, Learn Mode, Remap Window|FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window]]
-  * [[FX Mapping: Manual|FX-Mapping:-Manaul]]
+  * [[FX Mapping: Manual|FX-Mapping:-Manual]]
   * [[Stepped Parameters and Toggles|Stepped Parameters and Toggles]]
   * [[Action Reference]]
   * [[Modifiers]]
