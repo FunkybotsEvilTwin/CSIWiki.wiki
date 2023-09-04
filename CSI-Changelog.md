@@ -37,7 +37,7 @@ A number of actions have been removed...
 ```
 ToggleAutoFocusedFXMapping - replaced with new Auto-map/Learn dialog box
 ToggleAutoFXMapping - replaced with the AutoMapFX action
-GoLearnFXParams - now accessed via GoAssociatedZone LearnFXParams
+GoLearnFXParams - now accessed via GoAssociatedZone LearnFXParams -- Note: this was only ever in Exp builds
 GoSelectedTrackFX - now accessed via GoAssociatedZone SelectedTrackFX
 ```
 
