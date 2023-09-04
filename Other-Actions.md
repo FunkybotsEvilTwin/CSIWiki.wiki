@@ -16,6 +16,7 @@
 * [[MetronomePrimaryVolume|Other Actions#metronome-actions]]
 * [[MetronomeSecondaryVolume|Other Actions#metronome-actions]]
 * [[ToggleRestrictTextLength|Other Actions#togglerestricttextlength]]
+* [[ToggleUseLocalModifiers|Other Actions#toggleuselocalmodifiers]]
 
 ## NoAction
 The cunningly named NoAction action, does nothing. I'll just pause for a second while that sinks in. Now, contrary to what you might be thinking, this can be really useful. 
@@ -504,3 +505,15 @@ Let's say you had a display that allowed for 10 characters, you would simply cha
 Zone Home
     OnInitialization ToggleRestrictTextLength 10
 ````
+
+## ToggleUseLocalModifiers
+**ToggleUseLocalModifiers** will change the behavior of modifiers triggered on the selected surface from Global (impacting other surfaces) to Local (impacting only the surface where the modifier was engaged). There is also a corresponding [[Broadcast and Listen|Control-Surface-Settings#advanced-settings-broadcast-and-listen]] option called "Local Modifiers" which will allow you to create a closed modifier group.
+
+In the below example, when paired with an FXPrologue zone, any new auto-mapped or learned plugins would use LocalModifiers when entering an FX zone, and go back to global modifiers when that FX zone was deactivated.
+```
+Zone FXPrologue
+	OnZoneActivation    ToggleUseLocalModifiers
+	OnZoneDeactivation  ToggleUseLocalModifiers
+	Plugin              ClearFXSlot
+ZoneEnd
+```
