@@ -96,17 +96,23 @@ Below is an example of a typical MCU-style home.zon. The "Track" zone will use t
 ```
 Zone Home
     IncludedZones
-        "Buttons"
-        "Track"
-        "MasterTrack"
+       Buttons
+       Track
+       MasterTrack
     IncludedZonesEnd
     AssociatedZones
-       "SelectedTrackFXMenu"
-       "SelectedTrackSend"
-       "SelectedTrackReceive"
-       "TrackFXMenu"
-       "TrackSend"
-       "TrackReceive"
+       SelectedTracks
+       SelectedTrackSend
+       SelectedTrackReceive
+       SelectedTrackFXMenu
+       MasterTrackFXMenu
+       TrackSend
+       TrackReceive
+       TrackFXMenu
+       VCA
+       Folder
+       SelectedTrackTCPFX
+       LearnFXParams
     AssociatedZonesEnd
 ZoneEnd
 ```
@@ -123,7 +129,7 @@ Zone "Home"
 ZoneEnd
 ```
 
-The Home.zon would also include any [[Broadcast and Receive|Broadcast-and-Receive]] messages and is also a great place to define actions assigned to [[Virtual Widgets]].
+The Home.zon would also include any [[Broadcast and Listen|Control-Surface-Settings#advanced-settings-broadcast-and-listen]] messages and is also a great place to define actions assigned to [[Virtual Widgets]].
 
 ## FX Zones
 FX zone file names can be whatever you'd like them to, but the FX zone name in the .zon file itself must match the plugin name in Reaper exactly. See [FX Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/FX-Zones) for more information on how to create an FX.zon.
