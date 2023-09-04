@@ -60,7 +60,7 @@ Pages allow you to have....
 * **Edit** - click this button to edit the Page settings (more on these below) for the selected page
 * **Remove** - with a Page selected, click Remove to remove the page from CSI
 
-## Page Settings
+### Page Settings
 Clicking the Add or Edit buttons, opens the page settings dialog.
 ![CSI Settings Add Page Image](https://i.imgur.com/ya2puC8.png)
 
