@@ -53,7 +53,7 @@ Zone "SelectedTrackReceive"
         DisplayLower|               TrackReceivePanDisplay
         Control+DisplayLower|       TrackReceivePrePostDisplay
         Control+RotaryPush|         TrackReceivePrePost
-        Fader|Touch+DisplayLower|   TrackReceiveVolumeDisplay
+        Touch+DisplayLower|   TrackReceiveVolumeDisplay
         Mute|                       TrackReceiveMute
         Rotary|                     TrackReceivePan        
         Fader|                      TrackReceiveVolume
@@ -107,7 +107,7 @@ ZoneEnd
 Use the TrackReceiveVolume action in a "TrackReceive" or "SelectedTrackReceive" zone to control the Receive level. TrackReceiveVolumeDisplay can be used in a display widget to show the volume level.
 ```
 Zone "TrackReceive"
-    	Fader|Touch+DisplayLower|   TrackReceiveVolumeDisplay
+    	Touch+DisplayLower|   TrackReceiveVolumeDisplay
     	Fader|                      TrackReceiveVolume
 ZoneEnd
 ```
