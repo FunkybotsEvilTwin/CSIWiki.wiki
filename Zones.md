@@ -56,6 +56,7 @@ The Associated Zone types are:
 * **Track**- Used when you want to control multiple channels across multiple widgets (e.g. 8 faders assigned to 8 channels)
 * **SelectedTrack**- Used for controlling the selected track in Reaper (commonly used for 1 fader surfaces)
 * **MasterTrack**- This is for assigning the master track fader to your surface
+* **MasterTrackFXMenu**- This is for assigning FX on the master track. Note: there is no Reaper API which would allow CSI to access Monitor FX so these cannot currently be mapped.
 * **SelectedTrackFXMenu**- Used for activating FX.zon files - shows the FX slots of the selected channel
 * **SelectedTrackSend**- Used for controlling the various sends on the selected channel
 * **SelectedTrackReceive**- Used for controlling the various Receives (if any) on the selected channel
@@ -72,22 +73,38 @@ Depending on the type of zone you want to activate, there are few methods to acc
 ```
 Zone you want to activiate...   ActionName...
 Home                            GoHome
-SelectedTrackFXMenu             GoSelectedTrackFXMenu
-SelectedTrackSend               GoSelectedTrackSend
-SelectedTrackReceive            GoSelectedTrackReceive
-TrackFXMenu                     GoTrackFXmenu
-TrackReceive                    GoTrackReceive
-TrackSend                       GoTrackSend
+SelectedTrackFXMenu             GoAssociatedZone SelectedTrackFXMenu
+SelectedTrackSend               GoAssociatedZone SelectedTrackSend
+SelectedTrackReceive            GoAssociatedZone SelectedTrackReceive
+TrackFXMenu                     GoAssociatedZone TrackFXMenu
+TrackReceive                    GoAssociatedZone TrackReceive
+TrackSend                       GoAssociatedZone TrackSend
+MasterTrackFXMenu               GoAssociatedZone MasterTrackFXMenu
+SelectedTrackTCPFX              GoAssociatedZone SelectedTrackTCPFX
+SelectedTrackFX                 GoAssociatedZone SelectedTrackFX
+LearnFXParams	                GoAssociatedZone LearnFXParams
 ```
 
 Here's what that looks like in a Buttons.zon
 ````
-    MidiTracks                  GoSelectedTrackSend
-    Inputs                      GoSelectedTrackReceive
-    AudioTracks                 GoSelectedTrackFXMenu
-    AudioInstrument             GoTrackSend
-    Aux                         GoTrackReceive
-    Busses                      GoTrackFXMenu
+    Track                       GoHome
+    MidiTracks                  Reaper _S&M_WNCLS4          // Closes all(!) FX chain windows
+    MidiTracks                  Reaper _S&M_WNCLS3          // Closes all(!) floating FX windows  
+    Global+Track                GoAssociatedZone SelectedTracks			                 
+    Pan                         GoAssociatedZone Folder
+    Global+Pan                  GoAssociatedZone VCA	                 
+    EQ                          GoAssociatedZone SelectedTrackReceive
+    Global+EQ                   GoAssociatedZone TrackReceive
+    Send                        GoAssociatedZone SelectedTrackSend
+    Global+Send                 GoAssociatedZone TrackSend	
+    Plugin                      GoAssociatedZone SelectedTrackFXMenu
+    Global+Plugin               GoAssociatedZone TrackFXMenu			                 
+    Instrument                  GoAssociatedZone LearnFXParams
+
+    Inputs                      GoAssociatedZone SelectedTrackTCPFX
+    AudioTracks                 GoAssociatedZone MasterTrackFXMenu
+
+    F6                          GoAssociatedZone SelectedTrackFX
 ````
 
 ## Home Zone, IncludedZones, AssociatedZones
