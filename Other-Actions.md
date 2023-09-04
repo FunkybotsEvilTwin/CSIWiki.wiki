@@ -117,9 +117,6 @@ Zone "Buttons"
 ZoneEnd
 ````
 
-## Broadcast, Receive
-See [[Broadcast and Receive]] for details on how to use these actions.
-
 ## ToggleChannel
 ToggleChannel allows you to define a widget, such as RotaryPush, to toggle functionality assigned to that action. Example: this allows you to toggle between TrackPanAutoLeft + TrackPanAutoLeftDisplay and TrackPanAutoRight + TrackPanAutoRightDisplay on the same channel on the same zone. To do this, first you would define "RotaryPush|" to the ToggleChannel action. Next, you would use Toggle+ as a modifier. 
 ```
