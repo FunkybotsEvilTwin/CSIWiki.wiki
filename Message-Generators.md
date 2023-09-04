@@ -11,7 +11,9 @@ Message Generators allow you to define what MIDI messages the surface sends to C
 * [[MotorizedFaderWithoutTouch|Message-Generators#motorizedfaderwithouttouch]] - added for the Behringer X32/xAir/MIDAS series consoles which have motirized faders with no touch sensitivity
 
 
-## Widgets
+## Widgets, What Are They, How To Create One
+A "widget" is the CSI catch-all term for a control. In CSI, we name the controls on the surface, define what they're capable of, what type of control they are, and what address they use. This bundle of information is a "widget" and what will be used in our [[Zones]] for defining the mapping. MIDI widgets go in an .mst file. OSC widgets would exist in an .ost file.
+
 If you need to define a new .mst file, because one does not exist for your surface, the general idea here is to use the Reaper action **CSI Toggle Show Raw Input from Surfaces** to observe what values are sent when each control is manipulated. So for example, when I press one of the buttons on my controller, I see this:
 
 ```
@@ -73,7 +75,7 @@ The Shift Widget has been declared with a Release message -- good for Buttons yo
 
 For information on how to assign buttons using Press widgets to toggles and stepped parameters in a Zone file, see [Stepped Params and Toggles.](https://github.com/GeoffAWaddington/CSIWiki/wiki/Stepped-Parameters-and-Toggles)
 
-## Using Press for jogwheels (Legacy)
+## Using Press for Jogwheels (Legacy)
 Jogwheels can now be defined using a single Encoder widget, but there may be instances where you still want to use the legacy approach of defining each jogwheel message as a press and have different widgets for clockwise (CW) and counter-clockwise (CCW) turns which can then be assigned to different actions in your CSI zone files. See the example below from a typical MCU device:
 ```
 Widget JogWheelRotaryCW
@@ -190,7 +192,7 @@ Widget Rotary1
 WidgetEnd
 ```
 
-Note: see the section regarding [[Default Encoder Customization]] section for instructions on how to cut down on the required syntax in your .mst files for the encoder acceleration steps.  
+Note: see the section regarding [[Acceleration Values|Message-Generators#accelerationvalues]] section for instructions on how to cut down on the required syntax in your .mst files for the encoder acceleration steps.  
 
 ### Non-MCU Encoders, no acceleration
 Use this syntax only if your hardware encoder transmits a single-value for clockwise and counter-clockwise turns. Because each surface may be different, replace the "41" and "01" messages with the correct values for your hardware.
@@ -203,7 +205,7 @@ Widget Rotary1
 WidgetEnd
 ```
 
-Note: see the section regarding [[Default Encoder Customization]] section for instructions on how to cut down on the required syntax in your .mst files for the encoder acceleration steps.  
+Note: see the section regarding [[Acceleration Values|Message-Generators#accelerationvalues]] section for instructions on how to cut down on the required syntax in your .mst files for the encoder acceleration steps.  
 
 ### Encoders with discrete acceleration steps
 Use this syntax when surface transmits different acceleration values for increment (CW) and decrement (CCW) turns. However, your surface may skip values (notice 48 and 49 are missing as are 08 09).
@@ -214,7 +216,7 @@ Widget Rotary1
 WidgetEnd
 ```
 
-Note: see the section regarding [[Default Encoder Customization]] section for instructions on how to cut down on the required syntax in your .mst files for the encoder acceleration steps.  
+Note: see the section regarding [[Acceleration Values|Message-Generators#accelerationvalues]] section for instructions on how to cut down on the required syntax in your .mst files for the encoder acceleration steps.  
 
 ### Encoders with a continuous acceleration range
 Use this syntax when your encoder transmits a continuous range of acceleration values between a defined start and end range with no breaks or jumps in the data. 
@@ -226,7 +228,7 @@ Widget Rotary1
 WidgetEnd
 ```
 
-Note: see the section regarding [[Default Encoder Customization]] section for instructions on how to cut down on the required syntax in your .mst files for the encoder acceleration steps.  
+Note: see the section regarding [[Acceleration Values|Message-Generators#accelerationvalues]] section for instructions on how to cut down on the required syntax in your .mst files for the encoder acceleration steps.  
 
 ### MFTEncoder
 The MIDI Fighter Twister by DJ Tech Tools can be configured to work as an Encoder with **Velocity Acceleration**. However, because it uses a non-standard set of values when turning the knob clockwise and counter-clockwise, a special widget was developed for the MIDI Fighter Twister. The correct syntax for a MFTwister encoder is shown below, including the full set of acceleration steps when using the Velocity Sensitive encoder setting. As you can see, there are 11 acceleration levels in each direction.
@@ -238,7 +240,7 @@ Widget RotaryA1
 WidgetEnd
 ```
 
-Note: see the section regarding [[Default Encoder Customization]] section for instructions on how to cut down on the required syntax in your .mst files for the encoder acceleration steps.  
+Note: see the section regarding [[Acceleration Values|Message-Generators#accelerationvalues]] section for instructions on how to cut down on the required syntax in your .mst files for the encoder acceleration steps.  
 
 ### Encoder7Bit
 Encoder7Bit exists because some encoders, like those in the X-Touch Compact and X-Touch Mini devices, can be configured as [absolute] rotary knobs that continue to send messages when turned beyond their maximum ranges. The encoders will continue to send 00 messages when at minimum and turned counter-clockwise, and 7f messages when at maximum and turned clockwise. In between, it sends standard absolute MIDI messages for the full 0-127 range. This effectively allows them to function as both traditional knobs and encoders. Use this widget type to enable that behavior.
