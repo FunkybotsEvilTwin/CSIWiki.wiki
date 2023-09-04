@@ -109,7 +109,7 @@ Zone "Marker"
 ZoneEnd
 ```
 
-Click here to learn about [[FX SubZones|FX and Instrument Mapping#fx-subzones]].
+Click here to learn about [[FX SubZones|FX-Mapping:-Manual#fx-subzones]].
 
 ## GoTrackSend
 Use the GoTrackSend action to activate the [[TrackSend|Send Zones]] zone type. This type of zone has a fixed name. This action provides feedback to surfaces that support it and will act as a toggle for activating and exiting the zone.
