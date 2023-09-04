@@ -17,6 +17,9 @@
 * [[MetronomeSecondaryVolume|Other Actions#metronome-actions]]
 * [[ToggleRestrictTextLength|Other Actions#togglerestricttextlength]]
 * [[ToggleUseLocalModifiers|Other Actions#toggleuselocalmodifiers]]
+* [[CSINameDisplay|Other Actions#csinamedisplay-csiversiondisplay]]
+* [[CSIVersionDisplay|Other Actions#csinamedisplay-csiversiondisplay]]
+
 
 ## NoAction
 The cunningly named NoAction action, does nothing. I'll just pause for a second while that sinks in. Now, contrary to what you might be thinking, this can be really useful. 
@@ -516,4 +519,11 @@ Zone FXPrologue
 	OnZoneDeactivation  ToggleUseLocalModifiers
 	Plugin              ClearFXSlot
 ZoneEnd
+```
+
+## CSINameDisplay, CSIVersionDisplay
+The **CSINameDisplay** and **CSIVersionDisplay** actions can be useful for troubleshooting. The former will show the acronym "CSI" on a display, and the latter will display the CSI major version number.
+```
+LeftDisplay     CSINameDisplay
+RightDisplay    CSIVersionDisplay
 ```
