@@ -126,11 +126,10 @@ Next, you will need to actually create the touch modifier in your .zon file.
 Touch+DisplayLower1
 ```
 
-Which in the context of a SelectedTrackNavigator could allow us to do something like this where the track pan display always appears on the lower display, unless you're actually touching the fader, at which point, the track volume display will appear in the lower display.
+Which in the context of a SelectedTrack zone could allow us to do something like this where the track pan display always appears on the lower display, unless you're actually touching the fader, at which point, the track volume display will appear in the lower display.
 
 ```
-Zone "SelectedChannel"
-     SelectedTrackNavigator
+Zone "SelectedTrack"
      DisplayUpper1                      TrackNameDisplay
      DisplayLower1                      TrackPanDisplay
      Touch+DisplayLower1                TrackVolumeDisplay
@@ -138,11 +137,10 @@ Zone "SelectedChannel"
 ZoneEnd
 ```
 
-Touch modifiers also work in a TrackNavigator context if you want all channels in the .zon to respond similarly. Here's the same zone as above with a TrackNavigator. 
+Touch modifiers also work in a Track context if you want all channels in the .zon to respond similarly. Here's the same zone as above just in a Track zone.
 
 ```
-Zone "Channel"
-     TrackNavigator
+Zone "Track"
      DisplayUpper|                      TrackNameDisplay
      DisplayLower|                      TrackPanDisplay
      Touch+DisplayLower|                TrackVolumeDisplay
