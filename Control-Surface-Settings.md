@@ -221,7 +221,27 @@ Page "FocusedFXPage"
 "MFTwister" 8 0 "MIDIFighterTwisterEncoder.mst" "FXTwisterFocusedFX"
 "iPad Pro" 8 0 "FXTwister.ost" "FXTwisterFocusedFX"
 ```
-Lastly, the page options will appear in the csi.ini as...
+
+Broadcasters and Listeners are also defined in the csi.ini as shown below. Each Broadcaster is it's own group, as shown in the top line. Immediately below this, are the listeners that belong to that Broadcast group and which of the checkbox items they are listening to.
+```
+	Broadcaster "MFTwister"
+		Listener "MFTwister" "GoHome FocusedFX Learn AutoMap FXMenu "
+		Listener "iPad" "GoHome FocusedFX Learn AutoMap FXMenu "
+		Listener "Desktop" "GoHome FocusedFX Learn AutoMap FXMenu "
+
+	Broadcaster "iPad"
+		Listener "MFTwister" "GoHome FocusedFX Learn AutoMap FXMenu "
+		Listener "iPad" "GoHome Learn AutoMap "
+		Listener "Desktop" "GoHome Learn AutoMap "
+
+	Broadcaster "Desktop"
+		Listener "MFTwister" "GoHome FocusedFX Learn AutoMap FXMenu "
+		Listener "iPad" "GoHome Learn AutoMap "
+		Listener "Desktop" "GoHome Learn AutoMap "
+
+```
+
+Lastly, the Page Options will appear in the csi.ini as...
 
 * **FollowTCP** - By default CSI follows the track visibility of Reaper's MCP view. Use Follow TCP to override the default functionality.
 * **UseScrollLink** - This turns on scroll linking between the surface and Reaper (Reaper follows CSI). The default is off.
