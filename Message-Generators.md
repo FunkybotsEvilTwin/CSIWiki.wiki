@@ -449,7 +449,7 @@ Note: if your surface transmits 5 values for acceleration, the list in parenthes
 
 - When trying to determine the values, don't pay attention to what is displayed on the plugin's GUI. Example: a decay time of 2.4 seconds will **not** equal a parameter value of 2.4. One trick is to enter Write mode and begin creating automation data for the parameter you're trying to map, then clicking on the nodes and making note of where the parameter steps jump and what their real automation values are (remember: they will be between 0.0 and 1.0).
 
-- When trying to decide if a Surface control should be represented using [[Fader7Bit]] or [[Encoder]], look at what values are actually being sent by the Surface. [[Fader7Bit]] expects an absolute value, whereas [[Encoder]] expects an increment/decrement value.
+- When trying to decide if a Surface control should be represented using [[Fader7Bit|Message-Generators#fader7bit]] or [[Encoder|Message-Generators#encoders]], look at what values are actually being sent by the Surface. [[Fader7Bit|Message-Generators#fader7bit]] expects an absolute value, whereas [[Encoder|Message-Generators#encoders]] expects an increment/decrement value.
 
     *Use the Reaper Action "CSI Toggle Show Input from Surfaces" to see what's actually being sent.*     
     *If you see a single value being sent when you turn the control clockwise and another when the control is turned anti-clockwise, go with Encoder.*    
