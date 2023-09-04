@@ -19,8 +19,6 @@ CSI allows you to map plugin parameters to your control surface. See [[FX-Mappin
 * [[GoFXSlot|FX-Parameter-Mapping-Actions#gofxslot]]
 * [[ShowFXSlot|FX-Parameter-Mapping-Actions#showfxslot-hidefxslot]]
 * [[HideFXSlot|FX-Parameter-Mapping-Actions#showfxslot-hidefxslot]]
-* [[ToggleAutoFocusedFXMapping|FX-Parameter-Mapping-Actions#toggleautofxmapping-toggleautofocusedfxmapping]]
-* [[ToggleAutoFXMapping|FX-Parameter-Mapping-Actions#toggleautofxmapping-toggleautofocusedfxmapping]]
 * [[TCPFXParam|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
 * [[TCPFXParamNameDisplay|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
 * [[TCPFXParamValueDisplay|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
@@ -317,17 +315,6 @@ Zone "FocusedFXParam"
      DisplayLower1                      FocusedFXParamValueDisplay
      F2                                 LeaveSubZone
 ZoneEnd
-```
-
-## ToggleAutoFXMapping, ToggleAutoFocusedFXMapping
-The ToggleAutoFXMapping action will toggle automatic FX mapping, which is enabled by default. You can assign this to a button or run this OnInitialization in your home zone to disable AutoFXMapping.
-
-ToggleAutoFocusedFXMapping will toggle automatic FX mapping for Focused FX. ToggleAutoFocusedFXMapping is also enabled by default. You can assign this to a button or run this OnInitialization in your home zone to disable Automatic FX Mapping on focus.
-
-```
-Zone "Home"
-OnInitialization ToggleAutoFXMapping             // Turns off auto fx mapping
-OnIntializiation ToggleAutoFocusedFXMapping      // Turns off auto FX mapping on focused FX
 ```
 
 ## TCPFXParam, TCPFXParamValueDisplay, TCPFXParamNameDisplay 
