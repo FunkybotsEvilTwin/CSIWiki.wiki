@@ -49,7 +49,7 @@ ZoneEnd
 ```
 
 ## OnPageEnter
-OnPageEnter will fire an action when a new [[Page|Pages]] is activated in CSI. Note: if you wanted this same action to occur when Reaper/CSI is initialized, then you'd need to combine that with an OnInitialization virtual widget and action.
+OnPageEnter will fire an action when a new [[Page|Control-Surface-Settings#pages]] is activated in CSI. Note: if you wanted this same action to occur when Reaper/CSI is initialized, then you'd need to combine that with an OnInitialization virtual widget and action.
 
 For instance, in the Home.zon on one of my surfaces in my "HomePage", I may have this to set a particular screenset on startup and page enter.
 ```
@@ -82,7 +82,7 @@ ZoneEnd
 ```
 
 ## OnPageLeave
-OnPageEnter will fire an action just prior to exiting the current [[Page|Pages]] in CSI. Expanding on the above example, entering the "Mix" Page toggles the narrow mixer mode, and exiting the "Mix" Page automatically toggles it back. 
+OnPageEnter will fire an action just prior to exiting the current [[Page|Control-Surface-Settings#pages]] in CSI. Expanding on the above example, entering the "Mix" Page toggles the narrow mixer mode, and exiting the "Mix" Page automatically toggles it back. 
 
 ```
 Zone "Home"    
