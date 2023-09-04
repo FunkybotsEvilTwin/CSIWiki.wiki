@@ -46,8 +46,8 @@ This makes it easier to borrow other people's zones and add them to your setup. 
 
 **Tip:** within each **\CSI\Zones\[Surface]** folder, it's probably a best practice to create an "FX Zones" sub-folder if you plan on mapping FX. This way, your surface zone files can all live together in the root of the folder, and all of your fx zones can exist in the **\CSI\Zones\[Surface]\FX Zones** folder, away from the surface files. Not a requirement, but will help keep things tidy.
 
-## Naming Zones / Fixed Zone Types
-Starting in CSI v2.0, Zones and AssociatedZones must have a fixed name. These zone types are:
+## Associated Zones
+Associated Zones are zones with a defined purpose. These zone types are:
 
 * **Home**- This zone is required and is the 'starting state' for CSI
 * **Buttons**- This zone is generally used for assigning buttons to CSI and Reaper actions
@@ -60,7 +60,8 @@ Starting in CSI v2.0, Zones and AssociatedZones must have a fixed name. These zo
 * **TrackFXMenu**- Used for activating FX.zon files - shows the same FX Slot across multiple channels
 * **TrackSend**- Used for controlling the same Send slot across multiple channels
 * **TrackReceive**- Used for controlling the same Receive slot across multiple channels  
-
+* **LearnFXParams**- Used to enter the Learn Mode for FX
+* **SelectedTrackFX**- This AssociatedZone does not need to be defined in the AssociatedZone list in the Home zone. It works to enable any FX on the selected track you have a mapping for and relies on the fx.zon.
 
 ## Activating Zones
 Depending on the type of zone you want to activate, there are few methods to accomplish this task. If you're looking to activate one of the zone types with a fixed name, there are dedicated CSI actions for each type...
