@@ -28,7 +28,7 @@ ShowFXSlot - when paired with GoFXSlot, this will float the FX slot on screen
 HideFXSlot - used for closing the the FX GUI (works well with OnZoneDeactivation HideFXSlot)
 ToggleUseLocalModifiers - used for making modifiers local to a surface
 AutoMapFX - used to automap the focused fx
-CSINameDisplay - will show CSI on a display 
+CSINameDisplay - will show 'CSI' on a display 
 CSIVersionDisplay - will show the CSI version number on a display
 ```
 
