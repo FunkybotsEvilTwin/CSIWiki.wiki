@@ -176,3 +176,31 @@ Zone Buttons
 ...
 ZoneEnd
 ```
+
+Make sure you also add it to the AssociatedZone list in your home.zon.
+```
+Zone Home
+    OnInitialization ToggleEnableFocusedFX
+    OnInitialization ToggleEnableFocusedFXMapping
+    OnInitialization ToggleRestrictTextLength 7
+    IncludedZones
+       Buttons
+       Track
+       MasterTrack
+    IncludedZonesEnd
+    AssociatedZones
+       SelectedTracks
+       SelectedTrackSend
+       SelectedTrackReceive
+       SelectedTrackFXMenu
+       MasterTrackFXMenu
+       TrackSend
+       TrackReceive
+       TrackFXMenu
+       VCA
+       Folder
+       SelectedTrackTCPFX
+       LearnFXParams
+    AssociatedZonesEnd
+ZoneEnd
+```
