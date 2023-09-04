@@ -1,7 +1,5 @@
 This page will cover manually mapping toggles and stepped parameters to buttons. Visit the [[Encoders|Message-Generators#encoders]] section of the Message Generators page for additional details on how to map stepped parameters to an endless rotary encoder.
 
-Before you go further however, it's important you also be aware of [[ZoneStepSize files|FX-and-Instrument-Mapping#zonestepsizes-and-stp-files]] because they may negate the need for the manual effort required to manually define step sizes.
-
 # Toggles [ Two Steps ]
 
 Any on/off type of parameter needs to be mapped in CSI using a syntax where the off position is normalized to a value of 0.0 and the on position is normalized to a value of 1.0. These get placed in brackets following the parameter or CSI action. 
