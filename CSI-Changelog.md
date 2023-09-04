@@ -7,7 +7,7 @@ A new 'Learn Mode' was added for FX mapping. Major improvements to Remap includi
 See the [[FX Mapping page|FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window]] for more details.
 
 ## Added Advanced Options for Grouping surfaces (Broadcast/Listen)
-You can now Group Surfaces with regard to Sends, Receives, FXMenu, Modifiers, etc. 
+You can now group surfaces with regard to Sends, Receives, FXMenu, Modifiers, etc. Surfaces can be designated as "Broadcasters" and/or "Listeners".
 
 Details can be found in the [[Advanced screen|Control-Surface-Settings#advanced-settings-broadcast-and-listen]] under Control Surface Settings. 
 
