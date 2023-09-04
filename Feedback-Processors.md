@@ -122,7 +122,7 @@ Widget Rotary1
 	FB_Encoder b0 10 00
 WidgetEnd
 ```
-If you would like to change the "Ring Style" of an FB_Encoder, say between a Dot and Fill Mode, please see [[Widget Modes]] for instructions.
+If you would like to change the "Ring Style" of an FB_Encoder, say between a Dot and Fill Mode, please see [[Widget Properties]] for instructions.
 
 ## FB_Processor
 FB_Processor is the standard OSC feedback processor type. This feedback processor type will transmit strings, integers, floats, volume, pan, etc. and generally "just work" for most OSC-related use cases. The syntax is the word FB_Processor followed by the OSC address for the message. Below is an example that corresponds to a TrackNameDisplay1 widget on the Mixer page of this hypothetical OSC surface.
@@ -616,7 +616,7 @@ Widget FPScribbleLower1
 WidgetEnd
 ```
 
-Note: to change FaderPort Display, Scribbe, and ValueBar Modes see [[Widget Modes]].
+Note: to change FaderPort Display, Scribbe, and ValueBar Modes see [[Widget Properties]].
 
 **Note:** FB_FP8Display and FB_FP16Display are legacy feedback processors that now correspond to FB_FP8DisplayUpper and FB_FP16DisplayUpper respectively. The legacy versions will continue working for any .mst files where they already exist, but if you're creating a new set of files, you are encouraged to use the newer feedback processors.
 
