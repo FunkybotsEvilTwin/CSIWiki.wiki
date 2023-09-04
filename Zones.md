@@ -22,7 +22,7 @@ Zone Home
 ZoneEnd
 ````
 
-Provided our [[CSI.INI]] and Widget definitions are setup correctly, this should allow us to control the Play button from our Surface.
+Provided our [[CSI.INI|Control-Surface-Settings#csiini]] and Widget definitions are setup correctly, this should allow us to control the Play button from our Surface.
 
 
 ## One Zone Per File 
