@@ -128,12 +128,12 @@ ZoneEnd
 ```
 
 ### Mapping our first action
-The first FX parameter that has been mapped to a widget in CSI, is FX Param 0 (which happens to be the Threshold control in this plugin) and that's mapped to the Rotary1 widget. So we add the widget name (Rotary1), followed by the CSI action FXParam and the number 0, which represents the plugin parameter to assign to the widget. Reminder: we identified the FXParam # by using the methods outlined in [[Finding FXParam Numbers|FX-and-Instrument-Mapping#finding-fxparam-numbers]]. 
+The first FX parameter that has been mapped to a widget in CSI, is FX Param 0 (which happens to be the Threshold control in this plugin) and that's mapped to the Rotary1 widget. So we add the widget name (Rotary1), followed by the CSI action FXParam and the number 0, which represents the plugin parameter to assign to the widget. Reminder: we identified the FXParam # by using the methods outlined in [[Finding FXParam Numbers|FX-Mapping:-Manaul#finding-fxparam-numbers]]. 
 ```
      Rotary1             FXParam 0 
 ```
 
-See [[FX-and-Instrument-Mapping]] for the full list of available FX mapping actions.
+See [[FX-Parameter-Mapping-Actions]] for the full list of available FX mapping actions.
 
 ### Adding some displays for parameter name and value
 We then see...
