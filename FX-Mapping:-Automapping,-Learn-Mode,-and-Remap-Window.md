@@ -1,7 +1,7 @@
 This page will attempt to cover everything needed to get CSI users familiar with how to use the Auto-mapping, Learn Mode, and Remap Window features in CSI. The page will first cover some basics, assuming you already have support files for your surface, but goes into more detail so you can setup these features with any surface, even if support files don't exist.
 
 # Auto-Mapping
-The AutoMapFX action will automatically create an fx.zon mapping the focused FX/instrument in Reaper. With this action assigned to a button on your surface, focus the FX, then press the AutoMapFX button. All FX parameters will be assigned to the controls on your surface in the order specified in the [SurfaceFXLayout Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#surfacefxlayout-zone) and [FXLayouts Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#fxlayouts-zone)zones. 
+The AutoMapFX action will automatically create an fx.zon mapping the focused FX/instrument in Reaper. With this action assigned to a button on your surface, focus the FX, then press the AutoMapFX button. All FX parameters will be assigned to the controls on your surface in the order specified in the [SurfaceFXLayout Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#surfacefxlayout-zone) and [FXLayouts Zone](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#fxlayouts-zone). 
 ```
 Zone "Buttons"
 
