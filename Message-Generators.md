@@ -41,8 +41,6 @@ Widget Play
 WidgetEnd
 ```
 
-If you plan on using a control for FX mapping in the future (example: faders, encoders, buttons), you should also be aware of [[Ewidgets|FX-and-Instrument-Mapping#ewidget-or-eligible-widgets]]. 
-
 # Press
 Press is typically used for message generators that send a message when pressed, and optionally send another message when released. 
 
