@@ -50,7 +50,7 @@ Zone "SelectedTrackSend"
         DisplayLower|               TrackSendPanDisplay
         Control+DisplayLower|       TrackSendPrePostDisplay
         Control+RotaryPush|         TrackSendPrePost
-        Fader|Touch+DisplayLower|   TrackSendVolumeDisplay
+        Touch+DisplayLower|   TrackSendVolumeDisplay
         Mute|                       TrackSendMute
         Rotary|                     TrackSendPan        
         Fader|                      TrackSendVolume
@@ -104,7 +104,7 @@ ZoneEnd
 Use the TrackSendVolume action in a "TrackSend" or "SelectedTrackSend" zone to control the Send level. TrackSendVolumeDisplay can be used in a display widget to show the volume level.
 ```
 Zone "TrackSend"
-    	Fader|Touch+DisplayLower|   TrackSendVolumeDisplay
+    	Touch+DisplayLower|   TrackSendVolumeDisplay
     	Fader|                      TrackSendVolume
 ZoneEnd
 ```
