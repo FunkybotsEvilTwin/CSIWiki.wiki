@@ -18,8 +18,28 @@ Just a few example use-cases for Broadcast/Listen:
 * You could use an FX Menu on one surface to activate an FX Mapping on another.  
 * Activate two different FX on two different surfaces sharing the same Zone folder (e.g. 2 MIDI Fighter Twisters acting independently)
 
-##Added new "Custom" Associated Zone
+## Added new "Custom" Associated Zone
 You can use this Zone for whatever you would like. It has a Selected Track Navigator.
+
+## New Actions
+A number of new actions have been added to CSI in version 3.2.
+```
+ShowFXSlot - when paired with GoFXSlot, this will float the FX slot on screen
+HideFXSlot - used for closing the the FX GUI (works well with OnZoneDeactivation HideFXSlot)
+ToggleUseLocalModifiers - used for making modifiers local to a surface
+AutoMapFX - used to automap the focused fx
+CSINameDisplay - will show CSI on a display 
+CSIVersionDisplay - will show the CSI version number on a display
+```
+
+## Deprecated Actions
+A number of actions have been removed...
+```
+ToggleAutoFocusedFXMapping - replaced with new Auto-map/Learn dialog box
+ToggleAutoFXMapping - replaced with the AutoMapFX action
+GoLearnFXParams - now accessed via GoAssociatedZone LearnFXParams
+GoSelectedTrackFX - now accessed via GoAssociatedZone SelectedTrackFX
+```
 
 # 3.1.0 -- June 26, 2023
 
