@@ -157,6 +157,7 @@
 * [[MetronomePrimaryVolume|Other Actions#metronome-actions]]
 * [[MetronomeSecondaryVolume|Other Actions#metronome-actions]]
 * [[ToggleRestrictTextLength|Other Actions#togglerestricttextlength]]
+* [[ToggleUseLocalModifiers|Other Actions#toggleuselocalmodifiers]]
 
 ### Modifiers
 * [[Shift|Modifiers#global-modifiers]]
