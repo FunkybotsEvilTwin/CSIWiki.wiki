@@ -36,7 +36,7 @@ Zone "Buttons"
 With the FX active on your surface, trigger the RemapAutoZone action -- e.g. press Busses                      
 
 A new window will appear.
-![](https://i.imgur.com/LTB2zNf.png)
+![Remap Window](https://i.imgur.com/3836gZV.png)
 
 You can directly edit the FX alias at the top.
 
