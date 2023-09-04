@@ -43,12 +43,12 @@ The following CSI actions are available for controlling Reaper's track controls.
 TrackVolume is the most commonly used CSI action for controlling TrackVolume. Use this for surfaces with motorized faders or encoders. TrackVolumeDisplay will display the fader volume on your surface. The example shown below shows the syntax for TrackVolumeDisplay could be used with touch sensitive faders to only show the track volume when touching the faders (you could show the Pan level in that display the rest of the time).  
 ```
 Zone "Track"
-    Fader|Touch+DisplayLower|     TrackVolumeDisplay
+    Touch+DisplayLower|     TrackVolumeDisplay
     Fader|                        TrackVolume
 ZoneEnd
 ```
 
-If you only wanted to see the TrackVolume on the lower display at all times, you could just remove the Fader|Touch portion and have this.
+If you only wanted to see the TrackVolume on the lower display at all times, you could just remove the Touch portion and have this.
 ```
 Zone "Track"
     DisplayLower|     TrackVolumeDisplay
