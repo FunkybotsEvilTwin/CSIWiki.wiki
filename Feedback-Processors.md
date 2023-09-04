@@ -171,7 +171,7 @@ WidgetEnd
 ```
 
 ## FB_MCUDisplayUpper
-This is the feedback processor used for the upper displays on an MCU-style surface (see [[FB_XTouchDisplayUpper]] if using an X-Touch or X-Touch Extender). The syntax is FB_MCUDisplayUpper followed by the channel # beginning with 0 for channel 1. Here's an example from an 8-channel MCU surface.
+This is the feedback processor used for the upper displays on an MCU-style surface (see [[FB_XTouchDisplayUpper|Feedback-Processors#fb_xtouchdisplayupper-fb_xtouchxtdisplayupper]] if using an X-Touch or X-Touch Extender). The syntax is FB_MCUDisplayUpper followed by the channel # beginning with 0 for channel 1. Here's an example from an 8-channel MCU surface.
 
 ```
 Widget DisplayUpper1
