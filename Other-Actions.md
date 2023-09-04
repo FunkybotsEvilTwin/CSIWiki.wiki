@@ -28,7 +28,7 @@ Let's say you go from "Home" to an "FX" zone. As discussed on the [[Zones]] page
 
 However, what if you want to stop this behavior? Maybe in "FX", we want to cancel the "Home" behaviour to avoid operator errors. For example, perhaps in "Home" I have the transport controls mapped to widgets, but in"FX" I want to "disable" these mappings.
 
-In that case, map them to NoAction in "FX" and they will defiantly ignore your presses until you [[GoZone|Zone-Actions]] back to "Home".
+In that case, map them to NoAction in "FX" and they will defiantly ignore your presses until you go back to "Home".
 ```
 Zone "VST: UAD Teletronix LA-2A Silver (Universal Audio, Inc.)" "LA2ASlv"
      Rotary1             FXParam 0 
