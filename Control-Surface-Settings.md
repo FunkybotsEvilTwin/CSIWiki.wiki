@@ -182,7 +182,7 @@ OSCSurface "iPad" 8008 9008 192.168.1.160
 
 This is telling CSI that there is an OSC surface that the user has named "iPad Pro", and that receives on port 8000, transmits to port 9000, and that iPad Pro has an IP Address of 10.0.0.146.
 
-Next, each [[Page|Pages]] in CSI is defined, with the surfaces, .mst file, and zone folder that will be used for each page.
+Next, each Page in CSI is defined, with the surfaces, .mst file, and zone folder that will be used for each page.
 ```
 Page "HomePage" 
 "X-Touch" 8 0 "X-Touch.mst" "X-Touch" "X-Touch" 
