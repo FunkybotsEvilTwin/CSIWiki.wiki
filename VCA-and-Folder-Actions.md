@@ -1,11 +1,7 @@
 * [[TrackToggleVCASpill|VCA-and-Folder-Actions#tracktogglevcaspill-trackvcaleaderdisplay]]
 * [[TrackVCALeaderDisplay|VCA-and-Folder-Actions#tracktogglevcaspill-trackvcaleaderdisplay]]
-* [[VCAModeActivated]]
-* [[VCAModeDeactivated]]
 * [[TrackToggleFolderSpill|VCA-and-Folder-Actions#tracktogglefolderspill-trackfolderparentdisplay]]
 * [[TrackFolderParentDisplay|VCA-and-Folder-Actions#tracktogglefolderspill-trackfolderparentdisplay]]
-* [[FolderModeActivated]]
-* [[FolderModeDeactivated]]
 
 # VCA's 
 
@@ -68,9 +64,6 @@ So if I have "Drums VCA" fader with all my drum tracks, entering VCA Mode (by pr
 
 You can also spill multiple levels of VCAs! Example: if your VCA drum group, had another subset of VCAs for Kick, Snare, and ambient mics - you could spill the drums, then subsequently spill out one of the sub-VCAs.
 
-## VCAModeActivated, VCAModeDeactivated
-Placeholder for now.
-
 # Folders
 If you prefer to work with Reaper's Folder tracks, which have the advantage of passing audio and acting as a bus for further processing, then CSI offers a Folder mode. 
 
@@ -118,6 +111,3 @@ Zone "Folder"
     ChannelRight                Bank Folder 1
 ZoneEnd
 ```
-
-## FolderModeActivated, FolderModeDeactivated
-Placeholder for now.
