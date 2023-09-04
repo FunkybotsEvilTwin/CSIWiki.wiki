@@ -114,13 +114,13 @@ Clicking the Advanced button opens the below window:
 
 * **GoHome** - the Listener will respond to **GoHome** actions from the Broadcaster surface(s).
 * **SelectedTrackSends** - the Listener will respond to the **GoAssociatedZone SelectedTrackSend** action.
-* **SelectedTrackReceives* - the Listener will respond to the **GoAssociatedZone SelectedTrackReceive** action.
+* **SelectedTrackReceives** - the Listener will respond to the **GoAssociatedZone SelectedTrackReceive** action.
 * **Custom** - the Listener will respond to the **GoAssociatedZone Custom** action.
-* **Learn** - the Listener will respond to the **GoLearnFXParams** action.
+* **Learn** - the Listener will respond to the **GoAssociatedZone LearnFXParams** action.
 * **AutoMap** - the Listener will respond to the **AutoMapFX** action.
 * **FXMenu** - the Listener will respond to the **GoAssociatedZone SelectedTrackFXMenu** and **GoFXSlot** actions.
 * **LocalFXSlot** - the Listener will only respond to local mapping of the **GoFXSlot** action. Use this if you want to have two different FX mapped on the same surfaces, but otherwise broadcasting/lsitening to one another.
-* **SelectedTrackFX** - the Listener will respond to the **GoSelectedTrackFX** action.
+* **SelectedTrackFX** - the Listener will respond to the **GoAssociatedZone SelectedTrackFX** action.
 * **FocusedFX** - the Listener will map FocusedFX based on the broadcast surface.
 * **FocusedFXParam** - the Listener will map FocusedFXParam based on the broadcaster.
 * **Modifiers** - the Listener will respond to Modifiers set on the broadcast surface.
