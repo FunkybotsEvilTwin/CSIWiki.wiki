@@ -159,6 +159,8 @@
 * [[MetronomeSecondaryVolume|Other Actions#metronome-actions]]
 * [[ToggleRestrictTextLength|Other Actions#togglerestricttextlength]]
 * [[ToggleUseLocalModifiers|Other Actions#toggleuselocalmodifiers]]
+* [[CSINameDisplay|Other Actions#csinamedisplay-csiversiondisplay]]
+* [[CSIVersionDisplay|Other Actions#csinamedisplay-csiversiondisplay]]
 
 ### Modifiers
 * [[Shift|Modifiers#global-modifiers]]
