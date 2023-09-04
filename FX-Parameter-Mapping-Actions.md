@@ -24,6 +24,7 @@ CSI allows you to map plugin parameters to your control surface. See [[FX-Mappin
 * [[TCPFXParamValueDisplay|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
 * [[JSFXParam|FX Parameter Mapping Actions#jsfxparam]] 
 * [[RemapAutoZone|FX Parameter Mapping Actions#remapautozone]]
+* [[AutoMapFX|FX Parameter Mapping Actions#automapfx]]
 
 ## FXParam
 FXParam is the CSI action to control a plugin parameter. Let's say we've followed the steps in  [[Finding FXParam Numbers|FX-and-Instrument-Mapping#finding-fxparam-numbers]] and we can see that ReaComp's parameter list looks something like this...
@@ -411,3 +412,10 @@ Press the Edit button to edit the display text.
 To reorder the item you can press the U [up] and D [down] buttons. With a row selected, you can also drag outside the list box to reorder -- you cannot drag inside the list box due to some list box limitations. If you are on a Mac, you can also use the keyboard left/right arrow keys (currently, this doesn't appear to work on PC).
 
 Press Save to apply the changes.
+
+## AutoMapFX
+When the **AutoMapFX** is engaged, an fx.zon will be produced for the focused FX in Reaper. The FX parameters will simply be mapped in sequential order to the widgets defined in your SurfaceFXLayout and FXLayouts files. See [[FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window|FX-Mapping:-Automapping,-Learn-Mode,-and-Remap-Window#auto-mapping]] for more details.
+```
+Zone "Buttons"
+    Aux                         AutoMapFX
+```
