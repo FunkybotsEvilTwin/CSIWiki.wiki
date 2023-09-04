@@ -17,6 +17,8 @@ CSI allows you to map plugin parameters to your control surface. See [[FX-Mappin
 * [[FXOfflineDisplay|FX Parameter Mapping Actions#togglefxoffline-fxofflinedisplay]]
 * [[FXGainReductionMeter|FX Parameter Mapping Actions#FXGainReductionMeter]]
 * [[GoFXSlot|FX-Parameter-Mapping-Actions#gofxslot]]
+* [[ShowFXSlot|FX-Parameter-Mapping-Actions#showfxslot-hidefxslot]]
+* [[HideFXSlot|FX-Parameter-Mapping-Actions#showfxslot-hidefxslot]]
 * [[ToggleAutoFocusedFXMapping|FX-Parameter-Mapping-Actions#toggleautofxmapping-toggleautofocusedfxmapping]]
 * [[ToggleAutoFXMapping|FX-Parameter-Mapping-Actions#toggleautofxmapping-toggleautofocusedfxmapping]]
 * [[TCPFXParam|FX-Parameter-Mapping-Actions#tcpfxparam-tcpfxparamvaluedisplay-tcpfxparamnamedisplay]]
@@ -120,6 +122,7 @@ Zone "TrackFXMenu"
         DisplayUpper|       	FXMenuNameDisplay
         DisplayLower|           FXBypassDisplay
         Rotary|             	NoAction
+        RotaryPush|             ShowFXSlot
         RotaryPush|         	GoFXSlot
 	Mute| 			ToggleFXBypass
         Left	            	TrackFXMenuBank -1
@@ -134,12 +137,36 @@ Zone "TrackFXMenu"
         DisplayUpper|       	FXMenuNameDisplay
         DisplayLower|           FXBypassDisplay
         Rotary|             	NoAction
-        RotaryPush|         	GoFXSlot
+        RotaryPush|             ShowFXSlot
+        RotaryPush|             GoFXSlot
 	Mute| 			ToggleFXBypass
         Left	            	TrackFXMenuBank -1
         Right	           	TrackFXMenuBank 1
 ZoneEnd
 ```
+
+## ShowFXSlot, HideFXSlot
+**ShowFXSlot** will float the GUI for the corresponding FX slot on the surface. When paired with GoFXSlot as shown below, activating the FX slot on your surface will both map the FX on the surface and open the GUI on screen.
+```
+Zone "TrackFXMenu"
+        DisplayUpper|       	FXMenuNameDisplay
+        DisplayLower|           FXBypassDisplay
+        Rotary|             	NoAction
+        RotaryPush|             ShowFXSlot
+        RotaryPush|             GoFXSlot
+	Mute| 			ToggleFXBypass
+        Left	            	TrackFXMenuBank -1
+        Right	           	TrackFXMenuBank 1
+ZoneEnd
+```
+
+**HideFXSlot** will similarly close the GUI. This can be paired with the OnZoneDeactivation [[virtual widget|Virtual Widgets]] to automatically close the GUI when the FX mapping is disabled as shown below.
+```
+Zone FXEpilogue
+     OnZoneDeactivation 	HideFXSlot
+     Plugin      		ClearFXSlot	
+ZoneEnd
+``` 
 
 ## ToggleFXBypass
 Use this action in a SelectedTrackFXMenu or TrackFXMenu zone to assign toggling the FX Slot to a button.
