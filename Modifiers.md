@@ -50,10 +50,10 @@ Widget Alt
 WidgetEnd  
 ````     
 
-Now you can use them like this in any of your zone files, but for consistency, we should all put our modifiers in the "Buttons|" Zone, which is typically included in the "Home" Zone:
+Now you can use them like this in any of your zone files, but for consistency, we should all put our modifiers in the "Buttons" Zone, which is typically included in the "Home" Zone:
 
 ````   
-Zone "Buttons|"
+Zone "Buttons"
  	Shift Shift
         Option Option
         Control Control
@@ -70,7 +70,7 @@ ZoneEnd
 Additionally, any widget can be defined to act as a modifier...
 
 ````   
-Zone "Buttons|"
+Zone "Buttons"
  	Zoom            Shift
 	Rewind 		Rewind
 	Shift+Rewind	Reaper 40042	//go to start of project
