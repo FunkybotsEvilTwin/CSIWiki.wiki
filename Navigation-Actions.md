@@ -57,7 +57,7 @@ Zone "Buttons"
 ZoneEnd
 ```
 
-If you would like all surfaces on your [[Page|Pages]] to return home with a single CSI action, you can use the AllSurfacesGoHome action to return all Home at once.
+If you would like all surfaces on your [[Page|Control-Surface-Settings#pages]] to return home with a single CSI action, you can use the AllSurfacesGoHome action to return all Home at once.
 ```
 Zone "Buttons"
     F1                           AllSurfacesGoHome
@@ -181,7 +181,7 @@ ZoneEnd
 ```
 
 ## GoPage, NextPage, PageNameDisplay
-If using multiple [[Pages]], the buttons on surface can be assigned to switch between Pages. Use the CSI **GoPage** action to jump between Pages in CSI. Use **NextPage** to cycle between Pages. In the below example, I have a Page called Home and another called Mix. Those Pages will point to different zone folders that are configured to function differently based on the page. See [[Pages]] for more details about when and how to use Pages in CSI, for now we'll just focus on the actions to change pages.
+If using multiple [[Pages|Control-Surface-Settings#pages]], the buttons on surface can be assigned to switch between Pages. Use the CSI **GoPage** action to jump between Pages in CSI. Use **NextPage** to cycle between Pages. In the below example, I have a Page called Home and another called Mix. Those Pages will point to different zone folders that are configured to function differently based on the page. See [[Pages|Control-Surface-Settings#pages]] for more details about when and how to use Pages in CSI, for now we'll just focus on the actions to change pages.
 
 On my Home page, I may want to utilize the "Channel" button on my surface to enter the Mix Page. Note: this "Buttons.zon" exists on the "HomePage" Page, and is different than the "Buttons.zon" on the "Mix" Page.
 
@@ -211,7 +211,7 @@ MainDisplay     PageNameDisplay
 ```
 
 ## ToggleSynchPageBanking
-This action will toggle whether or not surface banking stays in sync when you change [[Pages|Pages]] in CSI. Example: if your surface is banked to show channels 25 to 32 on your HomePage, then you switch to a second page, do you want to maintain the banking position? This is enabled by default. This action will toggle the behavior.
+This action will toggle whether or not surface banking stays in sync when you change [[Pages|Control-Surface-Settings#pages]] in CSI. Example: if your surface is banked to show channels 25 to 32 on your HomePage, then you switch to a second page, do you want to maintain the banking position? This is enabled by default. This action will toggle the behavior.
 ```
 Zone "Buttons"
      F8     ToggleSynchPageBanking
