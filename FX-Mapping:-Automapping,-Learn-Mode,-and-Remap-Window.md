@@ -46,7 +46,7 @@ Click to select an item.
 
 Double-click or press the Edit button to go into more advanced options.
 
-To reorder the item you can drag or press the Up and Down buttons. 
+To reorder the item you can drag or, if you're on Windows, press the Up and Down buttons near the top of the screen (not shown here as they're not needed on Mac). Another note for Windows users: you can only select the row by clicking in the first column with the widget name. Mac users can click anywhere in the row.
 
 Press Save to apply the changes.
 
