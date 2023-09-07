@@ -271,7 +271,7 @@ VUMeter        FXGainReductionMeter
 ```
 
 ## ToggleEnableFocusedFXMapping
-CSI version 2 will have FocusedFX mapping enabled by default. This means if you have a fx.zon file for a particular FX/instrument plugin, and open the GUI in Reaper, that mapping will become activated on your surface by default. You can toggle this behavior off and on by assigning a button to the ToggleEnableFocusedFXMapping action as shown below:
+FocusedFX mapping is enabled by default. This means if you have a fx.zon file for a particular FX/instrument plugin, and open the GUI in Reaper, that mapping will become activated on your surface as the default behavior. You can toggle this behavior off and on by assigning a button to the ToggleEnableFocusedFXMapping action as shown below:
 ```
    SomeButton     ToggleEnableFocusedFXMapping
 ```
@@ -280,8 +280,6 @@ But what if you don't want FocusedFXMapping on by default?  Since the default to
 ```
 Zone Home
 OnInitialization ToggleEnableFocusedFXMapping
-OnInitialization Broadcast Home SelectedTrackSend SelectedTrackReceive SelectedTrackFXMenu TrackSend TrackReceive TrackFXMenu
-OnInitialization Receive Home SelectedTrackSend SelectedTrackReceive SelectedTrackFXMenu TrackSend TrackReceive TrackFXMenu
     IncludedZones
         "Buttons"
         "Track"
