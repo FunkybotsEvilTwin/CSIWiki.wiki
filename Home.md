@@ -37,5 +37,3 @@ PC (64 bit) and Mac systems(Catalina or later, including Apple Silicon) are supp
 * Step By Step Guides
   * [[Setting Up Your Phone or Tablet as an OSC Device in CSI ]]
   * [[How To: Creating a Touch OSC Template, .ost File, and Zone for Use in CSI]]
-* Examples
-  * [CSI Support Files](https://stash.reaper.fm/v/44740/CSI%20Support%20Files.zip)
