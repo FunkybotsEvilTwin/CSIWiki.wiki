@@ -32,12 +32,12 @@ The following CSI actions are available for controlling Reaper's track controls.
 * [[TrackOutputMeter|Track-Actions#trackoutputmeter]]
 * [[TrackOutputMeterAverageLR|Track-Actions#trackoutputmeteraveragelr]]
 * [[TrackOutputMeterMaxPeakLR|Track-Actions#trackoutputmetermaxpeaklr]]
-* [[TrackVolumeDB]]
-* [[TrackPanPercent]]
-* [[TrackPanWidthPercent]]
-* [[TrackPanLPercent]]
-* [[TrackPanRPercent]]
 * [[TrackRecordInputDisplay|Track-Actions#trackrecordinputdisplay]]
+* [[TrackVolumeDB|Track-Actions#trackvolumedb]]
+* [[TrackPanPercent|Track-Actions#trackpanpercent-trackpanwidthpercent-trackpanlpercent-trackpanrpercent]]
+* [[TrackPanWidthPercent|Track-Actions#trackpanpercent-trackpanwidthpercent-trackpanlpercent-trackpanrpercent]]
+* [[TrackPanLPercent|Track-Actions#trackpanpercent-trackpanwidthpercent-trackpanlpercent-trackpanrpercent]]
+* [[TrackPanRPercent|Track-Actions#trackpanpercent-trackpanwidthpercent-trackpanlpercent-trackpanrpercent]]
 
 ## TrackVolume, TrackVolumeDisplay
 TrackVolume is the most commonly used CSI action for controlling TrackVolume. Use this for surfaces with motorized faders or encoders. TrackVolumeDisplay will display the fader volume on your surface. The example shown below shows the syntax for TrackVolumeDisplay could be used with touch sensitive faders to only show the track volume when touching the faders (you could show the Pan level in that display the rest of the time).  
@@ -257,5 +257,27 @@ The TrackRecordInputDisplay option is meant to show you which input a given chan
 ```
 Zone "Track"
     Option+DisplayLower|     TrackRecordInputDisplay    
+ZoneEnd
+```
+
+## TrackVolumeDB
+TrackVolumeDB can be used for any network-based (e.g. OSC) surfaces that would expect literal db values on a fader widget.
+
+```
+Zone "Track"
+    Fader|     TrackVolumeDB
+ZoneEnd
+```
+
+## TrackPanPercent, TrackPanWidthPercent, TrackPanLPercent, TrackPanRPercent
+The TrackPanPercent, TrackPanWidthPercent, TrackPanLPercent, and TrackPanRPercent actions can be used for any network-based (e.g. OSC) surfaces that would expect literal pan percentage values.
+
+```
+Zone "Track"
+    Fader|               TrackVolumeDB
+    PanEncoder|          TrackPanPercent
+    Shift+PanEncoder|    TrackPanWidthPercent
+    Alt+PanEncoder|      TrackPanLPercent
+    Ctrol+PanEncoder|    TrackPanRPercent  
 ZoneEnd
 ```
