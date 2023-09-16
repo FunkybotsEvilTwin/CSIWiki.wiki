@@ -9,7 +9,9 @@ Message Generators allow you to define what MIDI messages the surface sends to C
 * [[MFTEncoder|Message-Generators#mftencoder]] - a special encoder only found on the MIDI Fighter Twister controller
 * [[Encoder7Bit|Message-Generators#encoder7bit]] - another special encoder for the X-Touch Compact and X-Touch Mini.
 * [[MotorizedFaderWithoutTouch|Message-Generators#motorizedfaderwithouttouch]] - added for the Behringer X32/xAir/MIDAS series consoles which have motirized faders with no touch sensitivity
+* [[FaderportClassicFader14Bit|Message-Generators#faderportclassicfader14bit]]
 
+Additionally, the [[Encoder Customization|Message-Generators#encoder_customization]] section of this page describes some additional features around how to set defaults, and customize encoders.
 
 ## Widgets, What Are They, How To Create One
 A "widget" is the CSI catch-all term for a control. In CSI, we name the controls on the surface, define what they're capable of, what type of control they are, and what address they use. This bundle of information is a "widget" and what will be used in our [[Zones]] for defining the mapping. MIDI widgets go in an .mst file. OSC widgets would exist in an .ost file.
@@ -268,7 +270,18 @@ Widget Fader1
 WidgetEnd
 ```
 
-## Default Encoder Customization
+## FaderportClassicFader14Bit
+The FaderportClassicFader14Bit widget exists to support the original Presonus Faderport (aka "Faderport Classic") and it's unique requirements. Below is an example of the syntax for using this widget and it's corresponding feedback processor.
+
+```
+Widget Fader1
+    FaderportClassicFader14Bit b0 00 7f b0 20 7f 
+    FB_FaderportClassicFader14Bit b0 00 7f b0 20 7f
+    Touch a0 7f 01 a0 7f 00
+WidgetEnd
+```
+
+## Encoder Customization
 CSI allows you to store default encoder customization curves, as well as default "tick" sizes (the step size for each encoder "tick") in your .mst file rather than being required to define this in each zone file. This approach is recommended to cut down on the complexity required for smooth acceleration curves in FX.zon files, which cuts down on the complexity and the amount of syntax required.
 
 ### RotaryWidgetClass and JogWheelWidgetClass
