@@ -153,16 +153,6 @@ Zone "TrackSend"
 ZoneEnd
 ```
 
-## TrackSendStereoMonoToggle
-TrackSendStereoMonoToggle will toggle the track send from mono to stereo.
-```
-Zone "SelectedTrackSend"
-    Fader|               TrackSendVolumeDB
-    Pan|                 TrackSendPanPercent
-    Select|              TrackSendStereoMonoToggle
-ZoneEnd
-````
-
 ## TrackSendVolumeDB, TrackSendPanPercent
 TrackSendVolumeDB exists in case someone wanted to develop an OSC surface that used literal DB values for the fader postion. TrackSendPanPercent works similarly, only expecting literal percentage values.
 ```
