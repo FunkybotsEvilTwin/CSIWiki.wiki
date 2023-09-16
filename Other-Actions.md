@@ -486,7 +486,7 @@ ZoneEnd
 ```
 
 ## ToggleRestrictTextLength
-ToggleRestrictTextLength is designed to automatically truncate display text to a value you define after the action. For instance, if you have an MCU display that accommodates 7 characters on the screen, you can now instruct CSI to automatically truncate any track or FX parameter names to 7 characters. CSI. CSI will use some logic to strip out some characters to try to restrict the text length in a meaningful way.
+ToggleRestrictTextLength is designed to automatically truncate display text to a value you define after the action. For instance, if you have an MCU display that accommodates 7 characters on the screen, you can now instruct CSI to automatically truncate any track or FX parameter names to 7 characters. CSI. CSI will use some logic to strip out some characters to try to restrict the text length in a meaningful way. This action also works OSC surfaces.
 
 You can set this up in your home.zon as shown below:
 ```
