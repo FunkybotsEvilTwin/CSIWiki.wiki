@@ -9,7 +9,7 @@ Message Generators allow you to define what MIDI messages the surface sends to C
 * [[MFTEncoder|Message-Generators#mftencoder]] - a special encoder only found on the MIDI Fighter Twister controller
 * [[Encoder7Bit|Message-Generators#encoder7bit]] - another special encoder for the X-Touch Compact and X-Touch Mini.
 * [[MotorizedFaderWithoutTouch|Message-Generators#motorizedfaderwithouttouch]] - added for the Behringer X32/xAir/MIDAS series consoles which have motirized faders with no touch sensitivity
-* [[FaderportClassicFader14Bit|Message-Generators#faderportclassicfader14bit]]
+* [[FaderportClassicFader14Bit|Message-Generators#faderportclassicfader14bit]] - for use with the Faderport Classic by Presonus
 
 Additionally, the [[Encoder Customization|Message-Generators#encoder_customization]] section of this page describes some additional features around how to set defaults, and customize encoders.
 
