@@ -71,6 +71,7 @@ At some point in the future, the track becomes unmuted (either by pressing the b
 * [[FB_QConProXMasterVUMeter|Feedback-Processors#FB_QConProXMasterVUMeter]] 
 * [[FB_XTouchDisplayUpper|Feedback-Processors#fb_xtouchdisplayupper-fb_xtouchxtdisplayupper]]
 * [[FB_XTouchXTDisplayUpper|Feedback-Processors#fb_xtouchdisplayupper-fb_xtouchxtdisplayupper]]
+* [[FB_FaderportClassicFader14Bit|Feedback-Processors#fb_faderportclassicfader14bit]]
 
 *Used for OSC devices.
 
@@ -654,6 +655,17 @@ ZoneEnd
 ```
 
 Note: the VU Meter is only available in FaderPort Display Types 4,5,7 and 8. Click this link to see the various FaderPort display type options: [FaderPort Display Types](https://pasteboard.co/qQTheianj9tM.jpg).
+
+## FB_FaderportClassicFader14Bit
+This is the feedback processor that allows CSI to work with the fader on the original Presonus Faderport (aka "Faderport Classic")
+
+```
+Widget Fader1
+    FaderportClassicFader14Bit b0 00 7f b0 20 7f 
+    FB_FaderportClassicFader14Bit b0 00 7f b0 20 7f
+    Touch a0 7f 01 a0 7f 00
+WidgetEnd
+```
 
 ## FB_NovationLaunchpadMiniRGB7Bit
 Use FB_NovationLaunchpadMiniRGB7Bit for controlling the RGB colors on the Novation Launchpad Mini buttons. See the example below.
