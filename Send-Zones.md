@@ -91,7 +91,6 @@ The available send zone actions are shown below.
 * [[TrackSendMute|Send-Zones#tracksendmute]]
 * [[TrackSendStereoMonoToggle|Send-Zones#tracksendstereomonotoggle]]
 * [[TrackSendInvertPolarity|Send-Zones#tracksendinvertpolarity]]
-* [[TrackSendStereoMonoToggle|Send-Zones#tracksendstereomonotoggle]]
 * [[TrackSendVolumeDB|Send-Zones#tracksendvolumedb-tracksendpanpercent]]
 * [[TrackSendPanPercent|Send-Zones#tracksendvolumedb-tracksendpanpercent]]
 
