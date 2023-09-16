@@ -91,6 +91,9 @@ The available send zone actions are shown below.
 * [[TrackSendMute|Send-Zones#tracksendmute]]
 * [[TrackSendStereoMonoToggle|Send-Zones#tracksendstereomonotoggle]]
 * [[TrackSendInvertPolarity|Send-Zones#tracksendinvertpolarity]]
+* [[TrackSendStereoMonoToggle|Send-Zones#tracksendstereomonotoggle]]
+* [[TrackSendVolumeDB|Send-Zones#tracksendvolumedb-tracksendpanpercent]]
+* [[TrackSendPanPercent|Send-Zones#tracksendvolumedb-tracksendpanpercent]]
 
 ## TrackSendNameDisplay
 Use the TrackSendNameDisplay action in a "TrackSend" or "SelectedTrackSend" zone to display the name of the send.
@@ -150,3 +153,22 @@ Zone "TrackSend"
     	Alt+Mute|                   TrackSendInvertPolarity
 ZoneEnd
 ```
+
+## TrackSendStereoMonoToggle
+TrackSendStereoMonoToggle will toggle the track send from mono to stereo.
+```
+Zone "SelectedTrackSend"
+    Fader|               TrackSendVolumeDB
+    Pan|                 TrackSendPanPercent
+    Select|              TrackSendStereoMonoToggle
+ZoneEnd
+````
+
+## TrackSendVolumeDB, TrackSendPanPercent
+TrackSendVolumeDB exists in case someone wanted to develop an OSC surface that used literal DB values for the fader postion. TrackSendPanPercent works similarly, only expecting literal percentage values.
+```
+Zone "SelectedTrackSend"
+    Fader|               TrackSendVolumeDB
+    PanEncoder|          TrackSendPanPercent
+ZoneEnd
+````
