@@ -1,3 +1,19 @@
+# 3.2.1 -- September 16, 2023
+
+## Added Support for Faderport Classic
+CSI now supports the fader on the original Presonus Faderport (aka "Faderport Classic").
+
+## ToggleRestrictTextLength for OSC
+The ToggleRestrictTextLength now applies to OSC displays (previously MIDI only).
+
+## Updates to CSI Support Files
+There have been recent updates to the CSI Support Files:
+
+* Add the Faderport Classic
+* Update the BCR2000 files, added Touch OSC setup to add iPad Displays
+* Brought MCU zone files up to latest version of CSI
+* Updated SCE-24 support files
+
 # 3.2.0 -- September 3, 2023
 A major update when it comes to simplifying FX mapping and grouping multiple surfaces in different ways.
 
