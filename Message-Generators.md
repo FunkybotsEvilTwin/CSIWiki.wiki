@@ -11,7 +11,7 @@ Message Generators allow you to define what MIDI messages the surface sends to C
 * [[MotorizedFaderWithoutTouch|Message-Generators#motorizedfaderwithouttouch]] - added for the Behringer X32/xAir/MIDAS series consoles which have motirized faders with no touch sensitivity
 * [[FaderportClassicFader14Bit|Message-Generators#faderportclassicfader14bit]] - for use with the Faderport Classic by Presonus
 
-Additionally, the [[Encoder Customization|Message-Generators#encoder_customization]] section of this page describes some additional features around how to set defaults, and customize encoders.
+Additionally, the [[Default Encoder Customization|Message-Generators#default_encoder_customization]] and [[Custom Encoder Customization|Message-Generators#custom_encoder_customization]] sections of this page describes some additional features around how to set defaults and otherwise customize encoders.
 
 ## Widgets, What Are They, How To Create One
 A "widget" is the CSI catch-all term for a control. In CSI, we name the controls on the surface, define what they're capable of, what type of control they are, and what address they use. This bundle of information is a "widget" and what will be used in our [[Zones]] for defining the mapping. MIDI widgets go in an .mst file. OSC widgets would exist in an .ost file.
@@ -281,7 +281,7 @@ Widget Fader1
 WidgetEnd
 ```
 
-## Encoder Customization
+## Default Encoder Customization
 CSI allows you to store default encoder customization curves, as well as default "tick" sizes (the step size for each encoder "tick") in your .mst file rather than being required to define this in each zone file. This approach is recommended to cut down on the complexity required for smooth acceleration curves in FX.zon files, which cuts down on the complexity and the amount of syntax required.
 
 ### RotaryWidgetClass and JogWheelWidgetClass
