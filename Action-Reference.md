@@ -42,12 +42,12 @@
 * [[TrackOutputMeter|Track-Actions#trackoutputmeter]]
 * [[TrackOutputMeterAverageLR|Track-Actions#trackoutputmeteraveragelr]]
 * [[TrackOutputMeterMaxPeakLR|Track-Actions#trackoutputmetermaxpeaklr]]
-* [[TrackVolumeDB]]
-* [[TrackPanPercent]]
-* [[TrackPanWidthPercent]]
-* [[TrackPanLPercent]]
-* [[TrackPanRPercent]]
 * [[TrackRecordInputDisplay|Track-Actions#trackrecordinputdisplay]]
+* [[TrackVolumeDB|Track-Actions#trackvolumedb]]
+* [[TrackPanPercent|Track-Actions#trackpanpercent-trackpanwidthpercent-trackpanlpercent-trackpanrpercent]]
+* [[TrackPanWidthPercent|Track-Actions#trackpanpercent-trackpanwidthpercent-trackpanlpercent-trackpanrpercent]]
+* [[TrackPanLPercent|Track-Actions#trackpanpercent-trackpanwidthpercent-trackpanlpercent-trackpanrpercent]]
+* [[TrackPanRPercent|Track-Actions#trackpanpercent-trackpanwidthpercent-trackpanlpercent-trackpanrpercent]]
 
 ### Track Sends
 * [[TrackSendVolume|Send-Zones#send-actions]]
