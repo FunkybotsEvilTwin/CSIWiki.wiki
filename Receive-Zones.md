@@ -94,6 +94,8 @@ The available Receive zone actions are shown below.
 * [[TrackReceiveMute|Receive-Zones#trackReceivemute]]
 * [[TrackReceiveStereoMonoToggle|Receive-Zones#trackReceivestereomonotoggle]]
 * [[TrackReceiveInvertPolarity|Receive-Zones#trackReceiveinvertpolarity]]
+* [[TrackReceiveVolumeDB|Receive-Zones#trackReceivevolumedb-trackReceivepanpercent]]
+* [[TrackReceivePanPercent|Receive-Zones#trackReceivevolumedb-trackReceivepanpercent]]
 
 ## TrackReceiveNameDisplay
 Use the TrackReceiveNameDisplay action in a "TrackReceive" or "SelectedTrackReceive" zone to display the name of the Receive channel.
@@ -153,3 +155,12 @@ Zone "TrackReceive"
     	Alt+Mute|                   TrackReceiveInvertPolarity
 ZoneEnd
 ```
+
+## TrackReceiveVolumeDB, TrackReceivePanPercent
+TrackReceiveVolumeDB exists in case someone wanted to develop an OSC surface that used literal DB values for the fader postion. TrackReceivePanPercent works similarly, only expecting literal percentage values.
+```
+Zone "SelectedTrackReceive"
+    Fader|               TrackReceiveVolumeDB
+    PanEncoder|          TrackReceivePanPercent
+ZoneEnd
+````
