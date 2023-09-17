@@ -31,7 +31,6 @@ PC (64 bit) and Mac systems(Catalina or later, including Apple Silicon) are supp
   * [[Stepped Parameters and Toggles|Stepped Parameters and Toggles]]
   * [[Action Reference]]
   * [[Modifiers]]
-  * [[Invoking Multiple Actions (Macro Actions)]]
 * [[Troubleshooting]]
 * [[Tips and Tricks|Tips-and-Tricks]]
 * Step By Step Guides
