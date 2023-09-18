@@ -13,6 +13,7 @@ There have been recent updates to the CSI Support Files:
 * Update the BCR2000 files, added Touch OSC setup to add iPad Displays
 * Brought MCU zone files up to latest version of CSI
 * Updated SCE-24 support files
+* Updated Faderport2.mst with release messages
 
 # 3.2.0 -- September 3, 2023
 A major update when it comes to simplifying FX mapping and grouping multiple surfaces in different ways.
