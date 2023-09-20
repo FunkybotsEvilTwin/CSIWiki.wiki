@@ -1,3 +1,7 @@
+# 3.2.2 -- September 20, 2023
+## CSI no longer presents Auto-Map/Learn dialog if FX slot is empty
+When using an FXMenu and using the GoFXSlot action, CSI will no longer present the Auto-Map/Learn dialog box if the FXSlot is empty.
+
 # 3.2.1 -- September 16, 2023
 
 ## Added Support for Faderport Classic
