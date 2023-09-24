@@ -2,8 +2,7 @@ Some widgets & surfaces (such as the "Select" buttons on the Faderport8 and Fade
 
 Here's an example of how to get the Select buttons to light up on the Presonus Faderport8/16 using CSI: 
 ```
-Zone "Channel"
-TrackNavigator
-Select| TrackUniqueSelect  { "Track" }
+Zone "Track"
+    Select|     TrackUniqueSelect  { "Track" }
 ZoneEnd
 ```
