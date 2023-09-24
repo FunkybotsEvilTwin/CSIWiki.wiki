@@ -7,7 +7,7 @@
 * [[CycleTrackAutoMode|Automation-Actions#cycletrackautomode]]
 
 ## TrackAutoMode, TrackAutoModeDisplay 
-Use the CSI Action TrackAutoMode to assign a button to each of Reaper's Track Automation Modes. This action is designed to work on the selected track(s) without the need for a navigator, allowing it to work in a typical "Buttons" zone.
+Use the CSI Action TrackAutoMode to assign a button to each of Reaper's Track Automation Modes. This action is designed to work on the selected track(s) without needing to be in a SelectedTrack zone.
 
 Here is an example of buttons mapped to each of the 5 automation modes in Reaper.
 
@@ -22,7 +22,7 @@ Zone "Buttons"
 ZoneEnd
 ```` 
 
-TrackAutoModeDisplay can be combined with a TrackNavigator or SelectedTrackNavigator to show you the current automation mode. In this example, pressing Shift+RecordArm on a given channel will cycle through the automation mode on the selected track and the corresponding display will tell us which mode it's in.
+TrackAutoModeDisplay can be combined with a Track or SelectedTrack zone to show you the current automation mode. In this example, pressing Shift+RecordArm on a given channel will cycle through the automation mode on the selected track and the corresponding display will tell us which mode it's in.
 
 ```
 Zone "Track"
