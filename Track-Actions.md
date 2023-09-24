@@ -18,8 +18,8 @@ The following CSI actions are available for controlling Reaper's track controls.
 * [[TrackMute|Track-Actions#trackmute]]
 * [[TrackRecordArm|Track-Actions#trackrecordarm]]
 * [[TrackInvertPolarity|Track-Actions#trackinvertpolarity]]
-* [[CycleTrackInputMonitor|Track-Actions#cycletrackinputmonitor]]
-* [[TrackInputMonitorDisplay|Track-Actions#trackinputmonitordisplay]]
+* [[CycleTrackInputMonitor|Track-Actions#cycletrackinputmonitor-trackinputmonitordisplay]]
+* [[TrackInputMonitorDisplay|Track-Actions#cycletrackinputmonitor-trackinputmonitordisplay]]
 * [[TrackNameDisplay|Track-Actions#tracknamedisplay]]
 * [[TrackNumberDisplay|Track-Actions#tracknumberdisplay]]
 * [[TrackVolumeDisplay|Track-Actions#trackvolume-trackvolumedisplay]]
@@ -187,6 +187,15 @@ TrackInvertPolarity will invert the polarity of the track. This action provides 
 Zone "Track"
      Shift+RecordArm|     TrackInvertPolarity
 ZoneEnd
+```
+
+## CycleTrackInputMonitor, TrackInputMonitorDisplay
+Use CycleTrackInputMonitor to cycle through the various input monitoring modes in Reaper. TrackInputMonitorDisplay is the corresponding display action allowing you to see the current mode.
+
+```
+Zone "Track"
+Option+Arm|             CycleTrackInputMonitor
+Option+DisplayLower|    TrackInputMonitorDisplay
 ```
 
 ## TrackNameDisplay
