@@ -144,7 +144,7 @@ Your .zon files should look like this -- they are shown together below but each 
 Zone Home
      IncludedZones
           "Buttons"
-          "SelectedChannel"
+          "SelectedTrack"
      IncludedZonesEnd
 ZoneEnd
 
@@ -155,8 +155,7 @@ Zone "Buttons"
      Stop		Stop
 ZoneEnd
 
-Zone "SelectedChannel"
-     SelectedTrackNavigator
+Zone "SelectedTrack"
      Fader1                    TrackVolume
      Rotary1                   TrackPan
      DisplayUpper1       TrackNameDisplay
