@@ -1156,11 +1156,11 @@ Below, we also see the Global modifier being used on the automation buttons to i
     Global+Group                GlobalAutoMode 5   
 ```
 
-## New Action: ClearAllModifiers
+## New Action: ClearModifiers
 This action was designed to allow a way to easily clear all CSI global modifiers (e.g. Shift, Alt, Option, Control) with a single button press or automatically based on a certain trigger using [[Virtual Widgets]]. This action will not clear the Toggle modifier (or Touch - which makes sense if you're currently touching something). One example use-case for this new action: a user may want to clear all modifiers whenever the Home Zone is activated as shown below...
 ```
 Zone "Home"
-    OnZoneActivation     ClearAllModifiers
+    OnZoneActivation     ClearModifiers
      IncludedZones
           "Buttons"
           "SelectedTrack"
