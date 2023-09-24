@@ -21,11 +21,10 @@ Nos402 from the Reaper forums posted this trick which allows you to set the hard
 
 ![](https://i.imgur.com/4YF68mH.png)
 
-Save that cycle action, and locate it in Reaper's Action List. Select it and Copy the Command ID. Now, we just have to add it to your [surface].zon file inside a zone with a selected track navigator similar to what's shown below. In my case, I'm using a one channel surface and have this linked to the Control modifier when used with the RecordArm button. Your Cycle Action number will likely differ than mine so be sure to copy yours from the Reaper Action List:
+Save that cycle action, and locate it in Reaper's Action List. Select it and Copy the Command ID. Now, we just have to add it to your [surface].zon file inside a zone with a SelectedTrack zone similar to what's shown below. In my case, I'm using a one channel surface and have this linked to the Control modifier when used with the RecordArm button. Your Cycle Action number will likely differ than mine so be sure to copy yours from the Reaper Action List:
 
 ```
-Zone "SelectedChannel"
-     SelectedTrackNavigator
+Zone "SelectedTrack"
      Control+RecordArm1                 Reaper _S&M_CYCLACTION_12
 ZoneEnd
 ```
