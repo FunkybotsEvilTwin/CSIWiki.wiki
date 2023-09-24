@@ -431,7 +431,6 @@ In this FX zone, there are 3 Character modes, whose parameter values correspond 
 
 ```
 Zone "VST: Sonsig Rev-A (Relab Development)"
-FocusedFXNavigator
 Encoder1 FXParam "3" "Character" [ 0.0 0.5 1.0 ]
 Encoder2 FXParam "4" "Ensemble" [ 0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0 ]
 Encoder3 FXParam "0" "Bypass" [ 0.0 1.0 ]
