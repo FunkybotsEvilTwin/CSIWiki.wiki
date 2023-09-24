@@ -479,7 +479,6 @@ ZoneEnd
 In this example, from an FX.zon, the MFTwister button will turn green when the effect is on, and red when bypassed. If you wanted green in the off state and red in the on state, you'd flip the order of the first-three numbers and second-three.
 ````
 Zone "VST: AR-1 (Kush Audio)"
-FocusedFXNavigator 
 Toggle+ButtonB8 FXParam 0 "Bypass" { 90 255 0 255 50 0 } 
 ZoneEnd
 ```` 
@@ -715,7 +714,6 @@ Also, make sure you specify Left (0) and Right (1) in the.zon file.
 
 ```` 
 Zone "MasterTrack"
-MasterTRackNavigator
     MasterChannelMeterLeft TrackOutputMeter  0
     MasterChannelMeterRight TrackOutputMeter  1
 ZoneEnd
