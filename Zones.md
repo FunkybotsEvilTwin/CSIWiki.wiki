@@ -153,7 +153,7 @@ ZoneEnd
 The Home.zon would also include any [[Broadcast and Listen|Control-Surface-Settings#advanced-settings-broadcast-and-listen]] messages and is also a great place to define actions assigned to [[Virtual Widgets]].
 
 ## FX Zones
-FX zone file names can be whatever you'd like them to, but the FX zone name in the .zon file itself must match the plugin name in Reaper exactly. See [FX Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/FX-Zones) for more information on how to create an FX.zon.
+FX zone file names can be whatever you'd like them to, but the FX zone name in the .zon file itself must match the plugin name in Reaper exactly. See [Manual FX Mapping](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Manual) for more information on how to create an FX.zon.
 
 ## SubZones
 SubZones are custom zones that can be called up from their parent zone. They have no fixed naming convention like the AssociatedZones. If your SubZone name includes a space, wrapping the name in quotes is required (e.g. if your zone name is "Mix Zone"), however, it's a common CSI practice to include quotes in all zone names, though technically not required. 
@@ -188,7 +188,7 @@ ZoneEnd
 
 If you have multiple SubZones, you can go directly from SubZone to SubZone, as long as each SubZone is contained within the same enclosing Zone. Example: you can have "Zoom", "Marker", and "Scroll" SubZones, and navigate directly from SubZone to SubZone without needing to return home.
 
-SubZones are also commonly used in FX, for example, where a mastering suite plugin may have lots of different sections and more automation than you have on your surface. In those instances, you could create a "compressor" SubZone, and a "limiter" SubZone, etc.
+SubZones are also commonly used in FX, for example, where a mastering suite plugin may have lots of different sections and more automation than you have on your surface. In those instances, you could create a "compressor" SubZone, and a "limiter" SubZone, etc. See [FX SubZones](https://github.com/GeoffAWaddington/CSI30Wiki/wiki/FX-Mapping:-Manual#fx-subzones) for more information.
 
 ## A Slightly More Useful Example
 
