@@ -702,11 +702,11 @@ If you have one of these surfaces, your widgets should look like this in the .ms
 
 ```` 
 Widget MasterChannelMeterLeft
-	FB_QConProXMasterVUMeter
+	FB_QConProXMasterVUMeter 0
 WidgetEnd
 
 Widget MasterChannelMeterRight
-	FB_QConProXMasterVUMeter
+	FB_QConProXMasterVUMeter 1
 WidgetEnd
 ```` 
 
