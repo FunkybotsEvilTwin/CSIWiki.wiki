@@ -1,3 +1,6 @@
+# Important -- under construction -- this Wiki may not be accurate for the next while
+
+
 The Control Surface Integrator (CSI) is a Reaper plugin that aims to let you integrate your hardware control surfaces into Reaper with a much higher level of control than is possible out of the box. If you're prepared to put in the effort to customize your configuration, you will be able to integrate one or more MIDI, MCU, or OSC, control surfaces into a single virtual surface.
 
 This wiki serves as the official documentation for the [CSI project for Reaper](https://forum.cockos.com/showthread.php?t=278718).
