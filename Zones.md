@@ -46,16 +46,12 @@ This makes it easier to borrow other people's zones and add them to your setup. 
 
 **Tip:** within each **\CSI\Zones\[Surface]** folder, it's probably a best practice to create an "FX Zones" sub-folder if you plan on mapping FX. This way, your surface zone files can all live together in the root of the folder, and all of your fx zones can exist in the **\CSI\Zones\[Surface]\FX Zones** folder, away from the surface files. Not a requirement, but will help keep things tidy.
 
-## Associated Zones
-Associated Zones are zones with a defined purpose. Where applicable, when these zones are active, they will provide feedback to the surface (i.e. a button will light up). The name of the zone must match the below list exactly, and unless specified otherwise, these must be defined in the AssociatedZone list within your home.zon. 
+## GoZones
+Go Zones are zones with a defined purpose. Where applicable, when these zones are active, they will provide feedback to the surface (i.e. a button will light up). The name of the zone must match the below list exactly, and unless specified otherwise, these must be defined in the GoZones.zon file. 
 
-The Associated Zone types are:
+The GoZone types are:
 
-* **Home**- This zone is required and is the 'starting state' for CSI
-* **Buttons**- This zone is generally used for assigning buttons to CSI and Reaper actions
-* **Track**- Used when you want to control multiple channels across multiple widgets (e.g. 8 faders assigned to 8 channels)
 * **SelectedTrack**- Used for controlling the selected track in Reaper (commonly used for 1 fader surfaces)
-* **MasterTrack**- This is for assigning the master track fader to your surface
 * **MasterTrackFXMenu**- This is for assigning FX on the master track. Note: there is no Reaper API which would allow CSI to access Monitor FX so these cannot currently be mapped.
 * **SelectedTrackFXMenu**- Used for activating FX.zon files - shows the FX slots of the selected channel
 * **SelectedTrackSend**- Used for controlling the various sends on the selected channel
@@ -63,9 +59,11 @@ The Associated Zone types are:
 * **TrackFXMenu**- Used for activating FX.zon files - shows the same FX Slot across multiple channels
 * **TrackSend**- Used for controlling the same Send slot across multiple channels
 * **TrackReceive**- Used for controlling the same Receive slot across multiple channels  
-* **Custom** - This is a specialty AssociatedZone type allowing you to have a custom AssociatedZone. Its scope is limited to the SelectedTrack.
-* **LearnFXParams**- Used to enter the Learn Mode for FX
-* **SelectedTrackFX**- This AssociatedZone does not need to be defined in the AssociatedZone list in the Home zone. It works to enable any FX on the selected track you have a mapping for and relies on the fx.zon.
+* **SelectedTrackTCPFX**- ????
+* **VCA**- ????
+* **Folder**- ????
+
+You can also add any Zone you would like to GoZones.zon, and you can include a Navigator as a parameter.
 
 ## Activating Zones
 Depending on the type of zone you want to activate, there are few methods to accomplish this task. If you're looking to activate one of the zone types with a fixed name, there are dedicated CSI actions for each type...
@@ -73,53 +71,55 @@ Depending on the type of zone you want to activate, there are few methods to acc
 ```
 Zone you want to activiate...   ActionName...
 Home                            GoHome
-SelectedTrackFXMenu             GoAssociatedZone SelectedTrackFXMenu
-SelectedTrackSend               GoAssociatedZone SelectedTrackSend
-SelectedTrackReceive            GoAssociatedZone SelectedTrackReceive
-TrackFXMenu                     GoAssociatedZone TrackFXMenu
-TrackReceive                    GoAssociatedZone TrackReceive
-TrackSend                       GoAssociatedZone TrackSend
-MasterTrackFXMenu               GoAssociatedZone MasterTrackFXMenu
-SelectedTrackTCPFX              GoAssociatedZone SelectedTrackTCPFX
-SelectedTrackFX                 GoAssociatedZone SelectedTrackFX
-LearnFXParams	                GoAssociatedZone LearnFXParams
+SelectedTrackFXMenu             GoZone SelectedTrackFXMenu
+SelectedTrackSend               GoZone SelectedTrackSend
+SelectedTrackReceive            GoZone SelectedTrackReceive
+TrackFXMenu                     GoZone TrackFXMenu
+TrackReceive                    GoZone TrackReceive
+TrackSend                       GoZone TrackSend
+MasterTrackFXMenu               GoZone MasterTrackFXMenu
+SelectedTrackTCPFX              GoZone SelectedTrackTCPFX
+SelectedTrackFX                 GoZone SelectedTrackFX
+LearnFXParams	                GoZone LearnFXParams
 ```
 
-Here's what that looks like in a Buttons.zon
+Here's what that looks like in a Home.zon
 ````
     Track                       GoHome
     MidiTracks                  Reaper _S&M_WNCLS4          // Closes all(!) FX chain windows
     MidiTracks                  Reaper _S&M_WNCLS3          // Closes all(!) floating FX windows  
-    Global+Track                GoAssociatedZone SelectedTracks			                 
-    Pan                         GoAssociatedZone Folder
-    Global+Pan                  GoAssociatedZone VCA	                 
-    EQ                          GoAssociatedZone SelectedTrackReceive
-    Global+EQ                   GoAssociatedZone TrackReceive
-    Send                        GoAssociatedZone SelectedTrackSend
-    Global+Send                 GoAssociatedZone TrackSend	
-    Plugin                      GoAssociatedZone SelectedTrackFXMenu
-    Global+Plugin               GoAssociatedZone TrackFXMenu			                 
-    Instrument                  GoAssociatedZone LearnFXParams
+    Global+Track                GoZone SelectedTracks			                 
+    Pan                         GoZone Folder
+    Global+Pan                  GoZone VCA	                 
+    EQ                          GoZone SelectedTrackReceive
+    Global+EQ                   GoZone TrackReceive
+    Send                        GoZone SelectedTrackSend
+    Global+Send                 GoZone TrackSend	
+    Plugin                      GoZone SelectedTrackFXMenu
+    Global+Plugin               GoZone TrackFXMenu			                 
+    Instrument                  GoZone LearnFXParams
 
-    Inputs                      GoAssociatedZone SelectedTrackTCPFX
-    AudioTracks                 GoAssociatedZone MasterTrackFXMenu
+    Inputs                      GoZone SelectedTrackTCPFX
+    AudioTracks                 GoZone MasterTrackFXMenu
 
-    F6                          GoAssociatedZone SelectedTrackFX
+    F6                          GoZone SelectedTrackFX
 ````
 
-## Home Zone, IncludedZones, AssociatedZones
-Every surface in CSI requires a Home zone. This sets the default state for your surface via IncludedZones and AssociatedZones, which we will explain shortly. If you require one surface to sync up with, or dictate the behavior of another, you'd define the required [[Broadcast and Listen|Control-Surface-Settings#advanced-settings-broadcast-and-listen]] behavior in the Home.zon. It's also not uncommon to include actions assigned to [[Virtual Widgets]] in the Home zone to set the state of the surface when initializing the surface or "going" Home.
+## Home Zone, IncludedZones, GoZones
+Every surface in CSI requires a Home zone. This sets the default state for your surface via IncludedZones and GoZones, which we will explain shortly. If you require one surface to sync up with, or dictate the behavior of another, you'd define the required [[Broadcast and Listen|Control-Surface-Settings#advanced-settings-broadcast-and-listen]] behavior in the Home.zon. It's also not uncommon to include actions assigned to [[Virtual Widgets]] in the Home zone to set the state of the surface when initializing the surface or "going" Home.
 
-The types of zones defined in "IncludedZones" will dictate the starting (or "home") state of the surface. Example: it's common to have a Track zone combined with a Master Track and Buttons zone in an MCU-style surface because we want the faders, rotaries and buttons all functional and defined in a predictable way when going Home. Additionally, CSI version 2 introduced the concept of AssociatedZones. These are zones like Sends, Receives, and FX Menus that are not activated as part of the home.zon, but will be called from this zone. Example: when I activate the Send zone, I want the Sends mapped to faders and rotaries until I go Home again where they control tracks - that makes the Send zone a typical use-case for AssociatedZones. AssociatedZones behave like radio buttons, with only one being activated at a given time. 
+The types of zones defined in "IncludedZones" will dictate the starting (or "home") state of the surface. Example: it's common to have a Track zone combined with a Master Track zone in an MCU-style surface because we want the faders, rotaries and buttons all functional and defined in a predictable way when going Home. Additionally, CSI version 7 introduced the concept of GoZones. These are zones like Sends, Receives, and FX Menus that are not activated as part of the home.zon, but will be called from this zone. Example: when I activate the Send zone, I want the Sends mapped to faders and rotaries until I go Home again where they control tracks - that makes the Send zone a typical use-case for GoZones. GoZones behave like radio buttons, with only one being activated at a given time. 
 
-Below is an example of a typical MCU-style home.zon. The "Track" zone will use the displays and widgets when the Home zone is active, but if you want to call up an FX menu, Sends, or Receives to then takeover over some of the widgets, they need to be listed as AssociatedZones as shown below. When configured like this, the AssociatedZones function as "radio-button" style zones, where only one can be active at a given time (example: SelectedTrackSends or SelectedTrackReceives - not both simultaneously).
+Below is an example of a typical MCU-style home.zon. The "Track" zone will use the displays and widgets when the Home zone is active, but if you want to call up an FX menu, Sends, or Receives to then takeover over some of the widgets, they need to be listed as GoZones as shown below. When configured like this, the GoZones function as "radio-button" style zones, where only one can be active at a given time (example: SelectedTrackSends or SelectedTrackReceives - not both simultaneously).
 ```
 Zone Home
     IncludedZones
-       Buttons
        Track
        MasterTrack
     IncludedZonesEnd
+
+Change this to GoZone.zon entries
+
     AssociatedZones
        SelectedTracks
        SelectedTrackSend
@@ -135,10 +135,12 @@ Zone Home
        LearnFXParams
        Custom
     AssociatedZonesEnd
+
+
 ZoneEnd
 ```
 
-On the other hand, here's an example of a home.zon where the Track zone, SelectedTrackFXMenu, and SelectedTrackSend zones are all activate in the home.zon itself. For this particular device/use-case, RowA of the surface covers the Track zone, RowB covers the SelectedTrackFXMenu, and RowC covers SelectedTrackSend and I wanted all 3 active simultaneously which is why we have all 3 listed as IncludedZones in the Home.zon versus AssociatedZones in the prior example.
+On the other hand, here's an example of a home.zon where the Track zone, SelectedTrackFXMenu, and SelectedTrackSend zones are all activate in the home.zon itself. For this particular device/use-case, RowA of the surface covers the Track zone, RowB covers the SelectedTrackFXMenu, and RowC covers SelectedTrackSend and I wanted all 3 active simultaneously which is why we have all 3 listed as IncludedZones in the Home.zon versus GoZones in the prior example.
 ```
 Zone "Home"
     IncludedZones
@@ -192,10 +194,10 @@ SubZones are also commonly used in FX, for example, where a mastering suite plug
 
 ## A Slightly More Useful Example
 
-As great as it is to get that first action happening when you press a Surface button, let’s look at a slightly more interesting example. A common surface setup might include a Buttons.zon that has various CSI and Reaper actions that can be called up from the surface. Some of these buttons may even call other zones. Here's an excerpt of a Buttons.zon:
+As great as it is to get that first action happening when you press a Surface button, let’s look at a slightly more interesting example. A common surface setup will include a home.zon that has various CSI and Reaper actions that can be called up from the surface. Some of these buttons may even call other zones. Here's an excerpt of a Home.zon:
 
 ````
-Zone "Buttons"
+Zone "Home"
     Track                       Reaper 1156	// Toggle item grouping override
     Pan                         Reaper 1155	// Cycle ripple editing mode
     EQ                          Reaper 40070	// Move envelope points with media items
@@ -279,7 +281,7 @@ When triggering custom actions or using actions whose meanings may otherwise not
 Here is an example from a .zon file that uses both types of comments.
 
 ````
-Zone "Buttons"
+Zone "Home"
 
 / Using the GlobalView button to activate the Home zone and then run the actions to close the floating FX windows.
     GlobalView                  GoHome
