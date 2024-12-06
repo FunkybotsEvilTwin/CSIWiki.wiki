@@ -22,8 +22,8 @@ Within CSI you can define one or more [[Pages|Control-Surface-Settings#pages]], 
 ### Surfaces
 Each Surface within your Page is represented by 2 major pieces:
 
-* The Surface Template file: [[mst/ost file|Defining Control Surface Capabilities]]
-  * The MIDI Surface Template (.mst) and OSC Surface Template (.ost) files define the control surface capabilities
+* The Surface Template file: [[Defining Control Surface Capabilities]]
+  * The Surface Template (Surface.txt) file defines the control surface capabilities
   * Each control (a.k.a. [[Message Generators]]) and/or Display on the surface is represented as a "Widget"
   * Each Widget defines what messages CSI expects to receive from the surface and
   * [[Feedback Processors]] in the Widget tell CSI which messages to send to the surface
